@@ -1,0 +1,116 @@
+{
+  "id": "ep01_mist_vision",
+  "art": "2",
+  "field": "2-mov",
+  "matte": "2-mask",
+  "camera": {
+    "image": "ep01_mist_vision",
+    "total_duration_s": 8,
+    "beat": "冷闪中看清高速上的倒地者，视线沿车道逼近唯一的直立者，最后才读到清剿区警示。",
+    "reason": "无声记忆没有物理撞击。用雾中一次冷闪切入，保留两侧人头和前景手臂，停镜让文字接管视线。",
+    "initial": {
+      "uv": [
+        0.5,
+        0.5
+      ],
+      "z": 1.015,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "start": 0,
+        "end": 1.1,
+        "shot": "drift",
+        "curve": "float",
+        "uv": [
+          0.498,
+          0.497
+        ],
+        "z": 1.025,
+        "hold": 0.5,
+        "focus": "雾中车灯与横倒的人形",
+        "cue": "都杀了",
+        "reason": "0.30 秒漂移速度峰值与冷闪同步，短暂停住辨认现场。"
+      },
+      {
+        "start": 1.1,
+        "end": 8,
+        "shot": "push",
+        "curve": "ramp",
+        "uv": [
+          0.465,
+          0.462
+        ],
+        "z": 1.1,
+        "hold": 2.3,
+        "focus": "车道中唯一站立的人",
+        "cue": "雾里仍有一人站立",
+        "reason": "由慢转快再刹停，左边留足倒地者头部空间。5.7 秒后只留环境运动和警示。"
+      }
+    ]
+  },
+  "effects": [
+    {
+      "preset": "fog",
+      "name": "雾",
+      "source": "cocos2d-x v4 CCParticleExamples.cpp ParticleSmoke 25±10, life 4",
+      "renderer": "EffectAsset",
+      "count": 0,
+      "speed": 9,
+      "life": 4,
+      "startSize": 60,
+      "angleVar": 0,
+      "alpha": 0.42,
+      "direction": "right",
+      "color": [
+        207,
+        218,
+        234
+      ],
+      "intensity": "light",
+      "density_pct": 76,
+      "angle": 0,
+      "factor": 0.38,
+      "totalParticles": 0
+    },
+    {
+      "preset": "lightning",
+      "name": "闪电闪光",
+      "source": "Weather Overlays (Unity Asset Store), lightning concept, original GLSL",
+      "renderer": "EffectAsset",
+      "count": 0,
+      "speed": 0,
+      "life": 0,
+      "startSize": 0,
+      "angleVar": 0,
+      "alpha": 0.6,
+      "direction": "down",
+      "color": [
+        183,
+        211,
+        246
+      ],
+      "trigger_at": 0.3,
+      "bolt": -1,
+      "intensity": "light",
+      "density_pct": 63,
+      "angle": 270,
+      "factor": 0.315,
+      "totalParticles": 0
+    }
+  ],
+  "caption": {
+    "text": "[Unnatural Aberrant Outbreak · High-Risk Purge Zone]",
+    "start": 5.7,
+    "fade": 0.85,
+    "lines": [
+      "[Unnatural Aberrant Outbreak",
+      "· High-Risk Purge Zone]"
+    ],
+    "center": [
+      0.71,
+      0.9
+    ]
+  }
+}

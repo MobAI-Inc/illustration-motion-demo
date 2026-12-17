@@ -1,0 +1,257 @@
+{
+  "id": "ep18_fever_into_rose",
+  "title": "热流入玫瑰",
+  "camera": {
+    "story": 2,
+    "beat": "第二缕高热送入血玫瑰，Jasper 一声没出。",
+    "reason": "顺热流追到第一轮花心亮峰，回弹后上移读忍痛反应。",
+    "initial": {
+      "uv": [
+        0.414,
+        0.414
+      ],
+      "z": 1.25,
+      "roll": 0,
+      "rack": 0
+    },
+    "total_duration_s": 8,
+    "segments": [
+      {
+        "shot": "parallax",
+        "shot_type": "parallax",
+        "curve": "settle",
+        "start": 0,
+        "end": 1.27,
+        "hold": 0,
+        "t_start_s": 0,
+        "t_end_s": 1.27,
+        "hold_s": 0,
+        "uv_start": [
+          0.414,
+          0.414
+        ],
+        "z_start": 1.25,
+        "uv": [
+          0.55,
+          0.376
+        ],
+        "uv_end": [
+          0.55,
+          0.376
+        ],
+        "z": 1.38,
+        "z_end": 1.38,
+        "roll": 0,
+        "rack": 0,
+        "focus": "指尖 → 花心",
+        "cue": "指尖 → 花心"
+      },
+      {
+        "shot": "snap",
+        "shot_type": "snap",
+        "curve": "overshoot",
+        "start": 1.27,
+        "end": 2.16,
+        "hold": 0.45,
+        "t_start_s": 1.27,
+        "t_end_s": 2.16,
+        "hold_s": 0.45,
+        "uv_start": [
+          0.55,
+          0.376
+        ],
+        "z_start": 1.38,
+        "uv": [
+          0.52,
+          0.33
+        ],
+        "uv_end": [
+          0.52,
+          0.33
+        ],
+        "z": 1.64,
+        "z_end": 1.64,
+        "roll": 0,
+        "rack": 0,
+        "focus": "血玫瑰",
+        "cue": "血玫瑰"
+      },
+      {
+        "shot": "push",
+        "shot_type": "push",
+        "curve": "float",
+        "start": 2.16,
+        "end": 8,
+        "hold": 1.65,
+        "t_start_s": 2.16,
+        "t_end_s": 8,
+        "hold_s": 1.65,
+        "uv_start": [
+          0.52,
+          0.33
+        ],
+        "z_start": 1.64,
+        "uv": [
+          0.505,
+          0.286
+        ],
+        "uv_end": [
+          0.505,
+          0.286
+        ],
+        "z": 1.8,
+        "z_end": 1.8,
+        "roll": 0,
+        "rack": 0,
+        "focus": "下颌与汗珠",
+        "cue": "下颌与汗珠"
+      }
+    ]
+  },
+  "flow": {
+    "size": [
+      720,
+      1280
+    ],
+    "period_s": 8,
+    "movement": 1,
+    "shader": "flow.glsl",
+    "entry": "local",
+    "art": "art/0.png",
+    "field": "art/0-mov.png",
+    "matte": "art/0-mask.png",
+    "locked": "art/0-locked.png",
+    "regions": [
+      {
+        "name": "iris_hair",
+        "channel": "field.r",
+        "period_s": 4,
+        "amplitude_px": [
+          1.75,
+          0.6
+        ]
+      },
+      {
+        "name": "heat",
+        "channel": "field.g",
+        "transition_x": [
+          478,
+          493
+        ],
+        "period_s": 2,
+        "advection_px": [
+          4,
+          2
+        ],
+        "gain": 0.26
+      },
+      {
+        "name": "rose",
+        "channel": "field.g",
+        "transition_x": [
+          478,
+          493
+        ],
+        "period_s": 2,
+        "gain": 0.17
+      },
+      {
+        "name": "gold",
+        "channel": "matte.g",
+        "period_s": 4,
+        "gain": 0.085
+      }
+    ]
+  },
+  "particles": [
+    {
+      "preset": "ember",
+      "name": "火星",
+      "source": "cocos2d-x v4 CCParticleExamples.cpp ParticleFire 60±20, life 3",
+      "renderer": "ParticleSystem2D",
+      "count": 36,
+      "speed": 31,
+      "life": 1.12,
+      "startSize": 8,
+      "angleVar": 19,
+      "alpha": 0.73,
+      "direction": "up",
+      "color": [
+        248,
+        144,
+        104
+      ],
+      "intensity": "light",
+      "density_pct": 78,
+      "angle": 69,
+      "factor": 0.39,
+      "totalParticles": 14,
+      "origins": [
+        [
+          414,
+          383
+        ],
+        [
+          431,
+          391
+        ],
+        [
+          449,
+          392
+        ],
+        [
+          465,
+          388
+        ],
+        [
+          480,
+          384
+        ],
+        [
+          495,
+          376
+        ],
+        [
+          514,
+          374
+        ],
+        [
+          523,
+          358
+        ]
+      ]
+    },
+    {
+      "preset": "spark_burst",
+      "name": "火花爆裂 / 撞击",
+      "source": "cocos2d-x v4 CCParticleExamples.cpp ParticleExplosion 0.1s speed 70±40 + Fireworks, adapted as radial impulse",
+      "renderer": "ParticleSystem2D",
+      "count": 48,
+      "speed": 165,
+      "life": 0.48,
+      "startSize": 12,
+      "angleVar": 180,
+      "alpha": 1,
+      "direction": "float",
+      "color": [
+        251,
+        134,
+        105
+      ],
+      "trigger_at": 1.27,
+      "origins": [
+        [
+          508,
+          354
+        ]
+      ],
+      "intensity": "light",
+      "density_pct": 42,
+      "angle": 90,
+      "factor": 0.21,
+      "totalParticles": 10
+    }
+  ],
+  "cover": "art/0-cover.png",
+  "guard": "art/0-guard.png"
+}
