@@ -1,0 +1,21 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><link rel=icon href="data:,"><title>Kiss Her, Get Eaten · Cocos</title>
+<style>
+*{box-sizing:border-box}body{background:#090c12;color:#f3f4fa;margin:0;font:15px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main{display:flex;justify-content:center;align-items:center;height:100dvh}
+section{width:min(56.25dvh,100vw);aspect-ratio:9/16;position:relative;overflow:hidden;background:#07090d}
+#GameDiv{position:absolute;inset:0;width:100%!important;height:100%!important}#Cocos3dGameContainer,canvas{width:100%!important;height:100%!important;display:block}
+aside{flex-shrink:0;background:#131721;width:410px;max-height:100dvh;height:100%;overflow:auto;display:flex;flex-direction:column;padding:30px 32px;gap:24px}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:6px}
+header{margin-top:auto}em{font:italic 24px Georgia}small,time,.row,td{color:#b4bbcd;font-size:13px}
+button{font:inherit;font-size:14px;color:inherit;background:#212837;padding:10px 8px;min-height:44px;border:1px solid transparent;border-radius:7px;cursor:pointer;flex:1}
+button:hover,button:focus-visible{border-color:#c6b8ff}.on{background:#343053;color:#e0d7ff;border-color:#7261ac}#play{background:#c8b9ff;color:#171329;font-weight:600;flex:1.6}
+h1{font-size:25px;margin:6px 0}p{color:#c6cbd8;font-size:14px;margin:0;min-height:44px}b,#phase{color:#c6b7ff}strong{font-weight:500}
+article:last-of-type{min-height:174px}article{border-top:1px solid #303747;padding-top:18px}#line{display:flex;gap:4px;margin:9px 0 14px}i{height:5px;background:#363b4c;border-radius:3px;overflow:hidden}i span{display:block;height:100%;background:#bda9fb;transform-origin:left}
+table{width:100%;border-collapse:collapse;margin-top:10px}td{text-align:right;padding:5px 0}td:first-child{text-align:left}tr+tr td{color:#eef0f7}
+footer{margin-bottom:auto}main:fullscreen{background:black}main:fullscreen section{width:min(100vw,56.25dvh)}main:fullscreen aside{position:absolute;bottom:10px;background:transparent;height:auto;padding:0 18px;max-width:100%}main:fullscreen aside>:not(footer){display:none}
+@media(max-width:820px){main:not(:fullscreen){display:block;height:auto}section{width:min(100vw,56.25dvh);margin:auto}aside{width:100%;height:auto;max-height:none;padding:16px 20px;gap:16px}footer{order:-1}header{order:0}}
+@media(max-height:740px){aside{gap:12px;padding:14px 20px}article{padding-top:10px}}
+</style>
+<main id="nic127-stage"><section><div id=GameDiv><div id=Cocos3dGameContainer><canvas id=GameCanvas width=720 height=1280></canvas></div></div></section>
+</main><span id=time hidden></span>
+<script src="../frame-ui.js"></script><script src="src/polyfills.bundle.js"></script><script src="src/system.bundle.js"></script><script src="src/import-map.json" type="systemjs-importmap"></script><script src="helpers.js"></script><script src="app.js"></script></html>

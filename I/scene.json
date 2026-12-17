@@ -1,0 +1,157 @@
+{
+  "id": "I",
+  "title": "雨中对峙盲点",
+  "art": "art/0.png",
+  "cover": "art/0-cover.png",
+  "noise": "art/noise.png",
+  "camera": {
+    "story": 0,
+    "image": "ep02_blind_spot_standoff",
+    "total_duration_s": 8,
+    "beat": "蛇尾被 Owen 挡住，Iris 已站进盲点。",
+    "reason": "先拉开看清蛇无法绕过 Owen，再沿他的身体上摇读苦笑。",
+    "initial": {
+      "uv": [
+        0.554,
+        0.586
+      ],
+      "z": 1.27,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "reveal",
+        "shot_type": "reveal",
+        "curve": "float",
+        "start": 0,
+        "end": 3.8,
+        "hold": 0.6,
+        "t_start_s": 0,
+        "t_end_s": 3.8,
+        "hold_s": 0.6,
+        "uv_start": [
+          0.554,
+          0.586
+        ],
+        "z_start": 1.27,
+        "uv": [
+          0.512,
+          0.518
+        ],
+        "uv_end": [
+          0.512,
+          0.518
+        ],
+        "z": 1.065,
+        "z_end": 1.065,
+        "roll": 0,
+        "rack": 0,
+        "focus": "Owen 腿后盘蛇",
+        "cue": "拉开到双方站位，冷闪照出被封住的扫尾路线"
+      },
+      {
+        "shot": "pan",
+        "shot_type": "pan",
+        "curve": "settle",
+        "start": 3.8,
+        "end": 8,
+        "hold": 1.55,
+        "t_start_s": 3.8,
+        "t_end_s": 8,
+        "hold_s": 1.55,
+        "uv_start": [
+          0.512,
+          0.518
+        ],
+        "z_start": 1.065,
+        "uv": [
+          0.559,
+          0.404
+        ],
+        "uv_end": [
+          0.559,
+          0.404
+        ],
+        "z": 1.26,
+        "z_end": 1.26,
+        "roll": 0,
+        "rack": 0,
+        "focus": "Owen 苦笑",
+        "cue": "低嘶后抬眼，停在对视与戒指上"
+      }
+    ]
+  },
+  "flow": {
+    "entry": "frag",
+    "movement": 1,
+    "field": "art/0-mov.png",
+    "matte": "art/0-mask.png",
+    "locked": "art/0-locked.png",
+    "size": [
+      720,
+      1280
+    ],
+    "periodSeconds": {
+      "hair": 4,
+      "cloth": 5,
+      "road": 2
+    },
+    "weightsBaked": true
+  },
+  "particles": [
+    {
+      "preset": "rain",
+      "name": "雨",
+      "source": "cocos2d-x v4 CCParticleExamples.cpp ParticleRain 130±30, -90±5°, life 4.5",
+      "renderer": "EffectAsset",
+      "count": 0,
+      "speed": 805,
+      "life": 4.5,
+      "startSize": 45,
+      "angleVar": 2,
+      "alpha": 0.45,
+      "direction": "down_left",
+      "color": [
+        213,
+        233,
+        244
+      ],
+      "intensity": "medium",
+      "density_pct": 100,
+      "angle": 263.5,
+      "factor": 1.0,
+      "totalParticles": 0,
+      "lineMedian": -10.45,
+      "lineCount": 1
+    },
+    {
+      "preset": "lightning",
+      "name": "闪电闪光",
+      "source": "Weather Overlays (Unity Asset Store), lightning concept, original GLSL",
+      "renderer": "EffectAsset",
+      "count": 0,
+      "speed": 0,
+      "life": 0,
+      "startSize": 0,
+      "angleVar": 0,
+      "alpha": 0.6,
+      "direction": "down",
+      "color": [
+        185,
+        213,
+        246
+      ],
+      "trigger_at": 3.2,
+      "bolt": -1,
+      "intensity": "medium",
+      "density_pct": 100,
+      "angle": 270,
+      "factor": 1.0,
+      "totalParticles": 0,
+      "delay": 0.235,
+      "echo": 0.44
+    }
+  ],
+  "description": "斜雨掠过湿地，冷闪照出 Owen 身后的蛇圈。镜头抬到两人对视，雨势不歇。"
+}

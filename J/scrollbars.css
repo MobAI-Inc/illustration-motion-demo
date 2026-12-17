@@ -1,0 +1,30 @@
+html, aside {
+  scrollbar-width: thin;
+  scrollbar-color: #43434a #101014;
+}
+
+/* Use the WebKit thumb states where the engine supports them. */
+@supports selector(::-webkit-scrollbar) {
+  html, aside {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101014;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #43434a;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #585860;
+}
