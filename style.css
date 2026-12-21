@@ -410,17 +410,17 @@ body.immersive-fs .control-bar:hover {
 @font-face{font-family:LunaDemo;src:url(./demo-ui/LunaverseSans-Medium.ttf);font-weight:500}
 @font-face{font-family:LunaDemo;src:url(./demo-ui/LunaverseSans-SemiBold.ttf);font-weight:600}
 .demo-overlay{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden;user-select:none}
-.demo-overlay .k2d-canvas{position:absolute;left:38%;bottom:-4%;transform:translateX(-50%);width:106%;height:106%;display:block;pointer-events:none;background:transparent}
+.demo-overlay .k2d-canvas{position:absolute;left:36%;bottom:-14%;transform:translateX(-50%);width:124%;height:124%;display:block;pointer-events:none;background:transparent}
 .demo-overlay .demo-screen{position:absolute;top:0;left:0;width:786px;height:1397px;transform-origin:top left;pointer-events:none}
-.demo-overlay .gui-btn{position:absolute;background:transparent center/contain no-repeat;border-radius:50%;width:96px;height:96px;top:64px}
+.demo-overlay .gui-btn{position:absolute;background:transparent center/contain no-repeat;border-radius:50%;width:96px;height:96px;top:96px}
 .demo-overlay .gui-restart{left:24px;background-image:url(./demo-ui/story-menu-restart-v2-2x.png)}
 .demo-overlay .gui-auto{left:504px;background-image:url(./demo-ui/story-menu-play-v2-2x.png)}
 .demo-overlay .gui-volume{left:666px;background-image:url(./demo-ui/story-menu-volume-v2-2x.png)}
-.demo-overlay .gui-overlay{position:absolute;left:40px;bottom:96px;width:706px}
+.demo-overlay .gui-overlay{position:absolute;top:670px;left:40px;width:706px}
 .demo-overlay .gui-dialog{position:relative;width:100%;padding:112px 56px 40px;box-sizing:border-box;color:#121c34;z-index:1}
 .demo-overlay .gui-dialog:before{content:"";position:absolute;inset:0;border-style:solid;border-width:104px 440px 40px 126px;border-image:url(./demo-ui/dialogue-other-line-v2-8px-2x.png) 104 440 40 126 fill stretch;z-index:-1}
 .demo-overlay .gui-dialog .name{position:absolute;left:380px;top:10px;width:240px;text-align:center;padding:0;margin:0;color:inherit;font:600 40px/48px LunaDemo,-apple-system,sans-serif}
 .demo-overlay .gui-dialog .txt{color:inherit;font:500 34px/44px LunaDemo,-apple-system,sans-serif;letter-spacing:1.02px}
-.demo-overlay .gui-next{position:absolute;right:56px;bottom:48px;width:88px;height:88px;background:url(./demo-ui/story-tap-continue-2x.png) center/contain no-repeat;filter:drop-shadow(0 3px 8px #0008);animation:demoNext 1.2s ease-in-out infinite}
+.demo-overlay .gui-next{position:absolute;right:62px;bottom:88px;width:96px;height:96px;background:url(./demo-ui/story-tap-continue-2x.png) center/contain no-repeat;filter:drop-shadow(0 3px 8px #0008);animation:demoNext 1.2s ease-in-out infinite}
 @keyframes demoNext{0%,100%{transform:translateY(0);opacity:.88}50%{transform:translateY(10px);opacity:1}}
 body.demo-overlay-on .mode-pill{display:none}
