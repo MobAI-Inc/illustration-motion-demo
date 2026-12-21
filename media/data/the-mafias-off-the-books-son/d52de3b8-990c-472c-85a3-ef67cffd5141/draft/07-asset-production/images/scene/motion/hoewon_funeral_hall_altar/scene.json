@@ -1,0 +1,76 @@
+{
+ "v": 1,
+ "image": "hoewon_funeral_hall_altar",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "flicker": {
+    "factor": 0.66
+   },
+   "tint": [
+    1,
+    0.9,
+    0.76,
+    0.29
+   ],
+   "vignette": 0.15
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "smoke",
+   "totalParticles": 21,
+   "speed": 31,
+   "life": 4.8,
+   "startSize": 14,
+   "angle": 97,
+   "angleVar": 12,
+   "alpha": 0.26,
+   "direction": "up",
+   "color": [
+    227,
+    232,
+    237
+   ],
+   "origins": [
+    [
+     341,
+     687
+    ],
+    [
+     354,
+     688
+    ],
+    [
+     366,
+     687
+    ],
+    [
+     380,
+     688
+    ]
+   ]
+  },
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 22,
+   "speed": 17,
+   "life": 8,
+   "startSize": 7.5,
+   "angle": 254,
+   "angleVar": 38,
+   "alpha": 0.53,
+   "direction": "drift",
+   "color": [
+    229,
+    225,
+    207
+   ]
+  }
+ ]
+}

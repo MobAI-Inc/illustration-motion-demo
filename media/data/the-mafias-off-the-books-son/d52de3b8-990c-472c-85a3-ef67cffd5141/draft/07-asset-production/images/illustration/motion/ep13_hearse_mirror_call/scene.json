@@ -1,0 +1,105 @@
+{
+  "v": 1,
+  "image": "ep13_hearse_mirror_call",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.578,
+        0.427
+      ],
+      "z": 1.24,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "float",
+        "start": 0,
+        "end": 3.25,
+        "hold": 0.26,
+        "uv": [
+          0.469,
+          0.429
+        ],
+        "z": 1.17,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "parallax",
+        "curve": "settle",
+        "start": 3.25,
+        "end": 8,
+        "hold": 1.61,
+        "uv": [
+          0.439,
+          0.412
+        ],
+        "z": 1.23,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -0.28,
+            1
+          ],
+          "amplitude": 4.24,
+          "period": 3.17,
+          "phase": 0.57,
+          "wave": [
+            0.009,
+            0.011
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.26
+          ],
+          "amplitude": 3.45,
+          "period": 3.04,
+          "phase": 1.4,
+          "wave": [
+            0.012,
+            0.013
+          ]
+        },
+        "b": {
+          "direction": [
+            0.37,
+            1
+          ],
+          "amplitude": 3.64,
+          "period": 3.22,
+          "phase": 1.9,
+          "wave": [
+            0.01,
+            -0.004
+          ]
+        }
+      }
+    },
+    "parallax": 5
+  },
+  "particles": [],
+  "caption": null
+}

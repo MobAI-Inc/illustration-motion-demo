@@ -1,0 +1,86 @@
+{
+ "v": 1,
+ "image": "hoewon_funeral_hall_stairwell",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "fog": {
+    "bandY": 0.72,
+    "bandH": 0.2,
+    "speed": 0.68,
+    "factor": 0.14
+   },
+   "flicker": {
+    "factor": 0.28
+   },
+   "tint": [
+    0.61,
+    0.87,
+    0.83,
+    0.94
+   ],
+   "vignette": 0.22
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "smoke",
+   "totalParticles": 14,
+   "speed": 40,
+   "life": 7,
+   "startSize": 44,
+   "angle": 211,
+   "angleVar": 16,
+   "alpha": 0.144,
+   "direction": "drift",
+   "color": [
+    161,
+    182,
+    188
+   ],
+   "origins": [
+    [
+     691,
+     434
+    ],
+    [
+     676,
+     522
+    ],
+    [
+     652,
+     581
+    ],
+    [
+     590,
+     501
+    ],
+    [
+     613,
+     369
+    ]
+   ]
+  },
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 23,
+   "speed": 36,
+   "life": 7,
+   "startSize": 7,
+   "angle": 232,
+   "angleVar": 24,
+   "alpha": 0.55,
+   "direction": "drift",
+   "color": [
+    183,
+    219,
+    213
+   ]
+  }
+ ]
+}

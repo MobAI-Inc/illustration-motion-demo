@@ -1,0 +1,5 @@
+{"v":1,"image":"thorn_forest_swamp","size":[720,1280],
+"flow":{"consts":{"fog":{"factor":0.58,"bandY":0.439,"bandH":0.171,"speed":0.68},"tint":[0.81,0.89,0.87,1],"vignette":0.24}},
+"particles":[
+{"layer":"back","preset":"smoke","totalParticles":19,"speed":24,"life":6.9,"startSize":97,"angle":12,"angleVar":9,"alpha":0.18,"direction":"drift","color":[207,220,218],"origins":[[5,574],[42,643],[89,523],[161,604],[206,680],[85,777],[246,876]]},
+{"layer":"back","preset":"bubble","totalParticles":24,"speed":12,"life":2.4,"startSize":10,"angle":86,"angleVar":12,"alpha":0.61,"direction":"up","color":[207,226,207],"origins":[[45,1060],[97,1074],[149,1086],[182,1124],[224,1147],[281,1183],[335,1163],[408,1157],[487,1149],[555,1147]]}]}

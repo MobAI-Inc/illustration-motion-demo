@@ -1,0 +1,162 @@
+{
+  "v": 1,
+  "image": "ep11_balcony_castro_card",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.42469,
+        0.48611
+      ],
+      "z": 1.28,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "parallax",
+        "curve": "float",
+        "start": 0,
+        "end": 5.25,
+        "hold": 0.83,
+        "uv": [
+          0.54568,
+          0.42917
+        ],
+        "z": 1.235,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "creep",
+        "start": 5.25,
+        "end": 8,
+        "hold": 1.12,
+        "uv": [
+          0.52099,
+          0.48333
+        ],
+        "z": 1.08,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 4.5,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.27
+          ],
+          "amplitude": 5.05,
+          "period": 3.35,
+          "phase": 0.4,
+          "wave": [
+            0.005,
+            -0.009
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.85,
+            0.21
+          ],
+          "amplitude": 5.32,
+          "period": 3.49,
+          "phase": 1.28,
+          "wave": [
+            0.004,
+            -0.008
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.94,
+            0.16
+          ],
+          "amplitude": 4.05,
+          "period": 3.16,
+          "phase": 0.18,
+          "wave": [
+            0.006,
+            -0.014
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 23,
+      "speed": 12,
+      "life": 5.5,
+      "startSize": 7.7,
+      "angle": 166,
+      "angleVar": 21,
+      "alpha": 0.62,
+      "direction": "left",
+      "color": [
+        189,
+        210,
+        225
+      ],
+      "origins": [
+        [
+          492,
+          230
+        ],
+        [
+          514,
+          310
+        ],
+        [
+          428,
+          268
+        ],
+        [
+          468,
+          375
+        ],
+        [
+          478,
+          824
+        ],
+        [
+          463,
+          872
+        ],
+        [
+          428,
+          837
+        ],
+        [
+          530,
+          348
+        ],
+        [
+          501,
+          255
+        ]
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

@@ -1,0 +1,1 @@
+{"v":1,"image":"central_palace","size":[720,1280],"flow":{"consts":{"rays":{"factor":0.3,"originX":0.025,"slope":-1.06},"tint":[1,0.85,0.66,1],"vignette":0.12}},"particles":[{"layer":"back","preset":"dust","totalParticles":44,"speed":24,"life":8.3,"startSize":11,"angle":321,"angleVar":28,"alpha":0.79,"direction":"drift","color":[255,233,191]}]}

@@ -1,0 +1,4 @@
+{"v":1,"image":"wr_pharma_branch_courtyard","size":[720,1280],
+"flow":{"consts":{"rays":{"factor":0.37,"originX":0.54,"slope":0.09},"tint":[0.87,0.95,1,1],"vignette":0.08}},
+"particles":[
+{"layer":"back","preset":"dust","totalParticles":38,"speed":24,"life":8.1,"startSize":9.5,"angle":262,"angleVar":38,"alpha":0.78,"direction":"down","color":[242,250,255],"origins":[[90,242],[152,313],[178,416],[227,213],[268,371],[294,282],[321,435],[356,192],[389,349],[416,266],[462,425],[490,326],[533,229],[581,398],[617,303],[646,478],[259,512],[397,563],[553,545]]}]}

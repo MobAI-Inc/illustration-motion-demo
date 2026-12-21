@@ -1,0 +1,90 @@
+{
+  "v": 1,
+  "image": "ep18_ch_pen_palm",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.503,
+        0.528
+      ],
+      "z": 1.089,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 0,
+        "end": 8,
+        "hold": 1.92,
+        "uv": [
+          0.48,
+          0.469
+        ],
+        "z": 1.266,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -0.45,
+            1
+          ],
+          "amplitude": 4.7,
+          "period": 3.46,
+          "phase": 0.6,
+          "wave": [
+            0.006,
+            -0.003
+          ]
+        },
+        "g": {
+          "direction": [
+            0.7,
+            1
+          ],
+          "amplitude": 3.7,
+          "period": 3.39,
+          "phase": 1.6,
+          "wave": [
+            0,
+            0.008
+          ]
+        },
+        "b": {
+          "direction": [
+            -1,
+            0.22
+          ],
+          "amplitude": 3.55,
+          "period": 3.25,
+          "phase": 0,
+          "wave": [
+            0.004,
+            0.008
+          ]
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "image": "vst_london_center_vip_suite",
+ "size": [720, 1280],
+ "flow": {
+  "consts": {
+   "vignette": 0.26,
+   "tint": [
+    0.79,
+    0.87,
+    1,
+    1
+   ],
+   "fog": {
+    "factor": 0.065,
+    "bandY": 0.51,
+    "bandH": 0.22,
+    "speed": 0.46
+   }
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 29,
+   "speed": 20,
+   "life": 9,
+   "startSize": 9,
+   "angle": 284,
+   "angleVar": 24,
+   "alpha": 0.68,
+   "direction": "drift",
+   "color": [
+    255,
+    239,
+    212
+   ],
+   "origins": [
+    [66, 214],
+    [165, 335],
+    [331, 164],
+    [455, 140],
+    [589, 183],
+    [649, 237],
+    [603, 383],
+    [501, 482],
+    [680, 562],
+    [554, 723],
+    [360, 522],
+    [320, 723],
+    [130, 627],
+    [74, 464],
+    [405, 347],
+    [234, 498]
+   ]
+  }
+ ]
+}

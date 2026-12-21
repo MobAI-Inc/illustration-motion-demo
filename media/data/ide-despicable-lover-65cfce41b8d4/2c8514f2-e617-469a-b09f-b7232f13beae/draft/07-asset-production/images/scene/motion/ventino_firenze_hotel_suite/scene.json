@@ -1,0 +1,12 @@
+{
+  "v": 1, "image": "ventino_firenze_hotel_suite", "size": [720, 1280],
+  "flow": {"consts": {"tint": [1, 0.875, 0.69, 1], "vignette": 0.19}},
+  "particles": [
+    {"layer": "back", "preset": "dust", "totalParticles": 30,
+     "speed": 17, "life": 9.4, "startSize": 9.7, "angle": 224, "angleVar": 58,
+     "alpha": 0.76, "direction": "drift", "color": [255, 228, 182]},
+    {"layer": "back", "preset": "dust", "totalParticles": 13,
+     "speed": 34, "life": 8.6, "startSize": 11.5, "angle": 102, "angleVar": 24,
+     "alpha": 0.57, "direction": "up", "color": [255, 218, 163]}
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "v": 1,
+  "image": "ep22_scarf_and_pen",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.477,
+        0.561
+      ],
+      "z": 1.155,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "float",
+        "start": 0,
+        "end": 4.45,
+        "hold": 0.18,
+        "uv": [
+          0.534,
+          0.432
+        ],
+        "z": 1.28,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 4.45,
+        "end": 8,
+        "hold": 1.54,
+        "uv": [
+          0.547,
+          0.383
+        ],
+        "z": 1.49,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -0.96,
+            0.28
+          ],
+          "amplitude": 4.2,
+          "period": 3.22,
+          "phase": 0.34,
+          "wave": [
+            0.009,
+            -0.016
+          ]
+        },
+        "g": {
+          "direction": [
+            0.84,
+            0.54
+          ],
+          "amplitude": 3.6,
+          "period": 3.46,
+          "phase": 1.12,
+          "wave": [
+            -0.012,
+            -0.014
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.23,
+            -1
+          ],
+          "amplitude": 3.5,
+          "period": 3.56,
+          "phase": 0.65,
+          "wave": [
+            0.001,
+            0.002
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 21,
+      "speed": 9,
+      "life": 6.4,
+      "startSize": 16,
+      "angle": 78,
+      "angleVar": 31,
+      "alpha": 0.85,
+      "direction": "float",
+      "color": [
+        255,
+        193,
+        127
+      ],
+      "intensity": "light",
+      "density_pct": 81,
+      "origins": [
+        [
+          438,
+          259
+        ],
+        [
+          477,
+          263
+        ],
+        [
+          533,
+          233
+        ],
+        [
+          579,
+          271
+        ],
+        [
+          640,
+          344
+        ],
+        [
+          658,
+          444
+        ],
+        [
+          119,
+          399
+        ],
+        [
+          149,
+          323
+        ],
+        [
+          342,
+          208
+        ],
+        [
+          622,
+          240
+        ],
+        [
+          312,
+          571
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

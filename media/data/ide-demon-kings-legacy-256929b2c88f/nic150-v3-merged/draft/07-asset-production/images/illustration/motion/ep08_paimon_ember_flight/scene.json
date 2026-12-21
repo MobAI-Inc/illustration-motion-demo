@@ -1,0 +1,155 @@
+{
+  "v": 1,
+  "image": "ep08_paimon_ember_flight",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.532,
+        0.463
+      ],
+      "z": 1.12,
+      "roll": 1.7,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "orbit",
+        "curve": "float",
+        "start": 0,
+        "end": 4.24,
+        "hold": 0.31,
+        "uv": [
+          0.509,
+          0.451
+        ],
+        "z": 1.28,
+        "roll": 0.4,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 4.24,
+        "end": 8,
+        "hold": 1.28,
+        "uv": [
+          0.522,
+          0.432
+        ],
+        "z": 1.48,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            0.41,
+            -1
+          ],
+          "amplitude": 5.55,
+          "period": 2.86,
+          "phase": 0.8,
+          "wave": [
+            -0.022,
+            -0.005
+          ]
+        },
+        "g": {
+          "direction": [
+            1,
+            -0.23
+          ],
+          "amplitude": 4.45,
+          "period": 3.06,
+          "phase": 1.76,
+          "wave": [
+            -0.014,
+            -0.01
+          ]
+        }
+      },
+      "advect": {
+        "b": {
+          "direction": [
+            -1,
+            0.22
+          ],
+          "amplitude": 23,
+          "period": 3.15
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "magic",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 23,
+      "speed": 32,
+      "life": 3.6,
+      "startSize": 14,
+      "angle": 191,
+      "angleVar": 14,
+      "alpha": 0.83,
+      "direction": "left",
+      "color": [
+        170,
+        185,
+        205
+      ],
+      "origins": [
+        [
+          611,
+          182
+        ],
+        [
+          410,
+          147
+        ],
+        [
+          376,
+          90
+        ],
+        [
+          472,
+          166
+        ],
+        [
+          294,
+          240
+        ],
+        [
+          693,
+          280
+        ],
+        [
+          664,
+          358
+        ],
+        [
+          645,
+          429
+        ]
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

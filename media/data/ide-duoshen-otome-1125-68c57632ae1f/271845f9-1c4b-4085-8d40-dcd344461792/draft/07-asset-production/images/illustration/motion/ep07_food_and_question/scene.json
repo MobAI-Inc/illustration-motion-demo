@@ -1,0 +1,152 @@
+{
+  "v": 1,
+  "image": "ep07_food_and_question",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.624,
+        0.398
+      ],
+      "z": 1.42,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "reveal",
+        "curve": "settle",
+        "start": 0,
+        "end": 8,
+        "hold": 2.5,
+        "uv": [
+          0.521,
+          0.522
+        ],
+        "z": 1.05,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            0.17
+          ],
+          "amplitude": 4,
+          "period": 3.58,
+          "phase": 0.35,
+          "wave": [
+            0.005,
+            0.014
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.08
+          ],
+          "amplitude": 3.3,
+          "period": 3.35,
+          "phase": 1.5,
+          "wave": [
+            0.004,
+            -0.013
+          ]
+        },
+        "b": {
+          "direction": [
+            0.12,
+            1
+          ],
+          "amplitude": 3.1,
+          "period": 3.48,
+          "phase": 2.4,
+          "wave": [
+            0.009,
+            0.003
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 17,
+      "speed": 7,
+      "life": 6.6,
+      "startSize": 14,
+      "angle": 297,
+      "angleVar": 16,
+      "alpha": 0.81,
+      "direction": "down_right",
+      "color": [
+        250,
+        241,
+        225
+      ],
+      "origins": [
+        [
+          63,
+          87
+        ],
+        [
+          121,
+          151
+        ],
+        [
+          191,
+          176
+        ],
+        [
+          263,
+          191
+        ],
+        [
+          387,
+          202
+        ],
+        [
+          522,
+          164
+        ],
+        [
+          643,
+          146
+        ],
+        [
+          683,
+          221
+        ],
+        [
+          195,
+          316
+        ],
+        [
+          278,
+          303
+        ]
+      ],
+      "intensity": "light",
+      "density_pct": 100
+    }
+  ],
+  "caption": null
+}

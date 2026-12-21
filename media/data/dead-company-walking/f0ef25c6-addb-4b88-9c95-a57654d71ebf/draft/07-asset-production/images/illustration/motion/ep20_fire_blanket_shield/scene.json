@@ -1,0 +1,200 @@
+{
+  "v": 1,
+  "image": "ep20_fire_blanket_shield",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.52667,
+        0.51375
+      ],
+      "z": 1.09,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "shake",
+        "curve": "burst",
+        "end": 2.16,
+        "hold": 0.51,
+        "uv": [
+          0.48889,
+          0.545
+        ],
+        "z": 1.163,
+        "roll": -0.83,
+        "rack": 0,
+        "impact": 1.13,
+        "start": 0
+      },
+      {
+        "shot": "follow",
+        "curve": "settle",
+        "end": 8,
+        "hold": 2.08,
+        "uv": [
+          0.39333,
+          0.55875
+        ],
+        "z": 1.355,
+        "roll": 0,
+        "rack": 0,
+        "start": 2.16
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            0.67,
+            -1
+          ],
+          "amplitude": 6.4,
+          "period": 2.47,
+          "phase": 1.1,
+          "wave": [
+            0.044,
+            0.024
+          ]
+        },
+        "g": {
+          "direction": [
+            0.95,
+            -0.27
+          ],
+          "amplitude": 5,
+          "period": 3.02,
+          "phase": 0.8,
+          "wave": [
+            -0.012,
+            0.019
+          ]
+        },
+        "b": {
+          "direction": [
+            0.18,
+            -1
+          ],
+          "amplitude": 3.8,
+          "period": 3.13,
+          "phase": 2,
+          "wave": [
+            0.018,
+            0.011
+          ]
+        }
+      },
+      "advect": {
+        "r": {
+          "direction": [
+            5,
+            -21
+          ],
+          "amplitude": 21.587,
+          "period": 2.31
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "ember",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 62,
+      "speed": 58,
+      "life": 2.65,
+      "startSize": 14,
+      "angle": 72,
+      "angleVar": 29,
+      "alpha": 0.97,
+      "direction": "up",
+      "color": [
+        254,
+        226,
+        108
+      ],
+      "origins": [
+        [
+          219,
+          491
+        ],
+        [
+          309,
+          493
+        ],
+        [
+          371,
+          509
+        ],
+        [
+          451,
+          590
+        ],
+        [
+          541,
+          685
+        ],
+        [
+          568,
+          787
+        ],
+        [
+          602,
+          888
+        ],
+        [
+          640,
+          485
+        ],
+        [
+          582,
+          619
+        ]
+      ]
+    },
+    {
+      "preset": "spark_burst",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 27,
+      "speed": 109,
+      "life": 0.84,
+      "startSize": 11,
+      "angle": 43,
+      "angleVar": 34,
+      "alpha": 0.96,
+      "direction": "up",
+      "color": [
+        254,
+        191,
+        88
+      ],
+      "origins": [
+        [
+          488,
+          637
+        ],
+        [
+          502,
+          661
+        ]
+      ],
+      "trigger_at": 1.13
+    }
+  ],
+  "caption": null
+}

@@ -1,0 +1,132 @@
+{
+  "v": 1,
+  "image": "ep26_damian_side_by_side",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.51,
+        0.494
+      ],
+      "z": 1.044,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "float",
+        "start": 0,
+        "end": 8,
+        "hold": 2.12,
+        "uv": [
+          0.542,
+          0.462
+        ],
+        "z": 1.206,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -5,
+            -0.8
+          ],
+          "amplitude": 5.1,
+          "period": 3.04,
+          "wave": [
+            0.007,
+            0.016
+          ],
+          "phase": 0
+        },
+        "g": {
+          "direction": [
+            -4,
+            0.5
+          ],
+          "amplitude": 4.05,
+          "period": 3.38,
+          "wave": [
+            0.002,
+            0.01
+          ],
+          "phase": 1.24
+        },
+        "b": {
+          "direction": [
+            4.3,
+            -0.9
+          ],
+          "amplitude": 4.4,
+          "period": 3.2,
+          "wave": [
+            0.003,
+            0.013
+          ],
+          "phase": 0.68
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "magic",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 18,
+      "speed": 35,
+      "life": 2.24,
+      "startSize": 15,
+      "angle": 87,
+      "angleVar": 9,
+      "alpha": 0.84,
+      "direction": "up",
+      "color": [
+        255,
+        253,
+        255
+      ],
+      "origins": [
+        [
+          400,
+          334
+        ],
+        [
+          414,
+          304
+        ],
+        [
+          412,
+          252
+        ],
+        [
+          391,
+          359
+        ],
+        [
+          425,
+          322
+        ]
+      ],
+      "intensity": "medium",
+      "density_pct": 100
+    }
+  ],
+  "caption": null
+}

@@ -1,0 +1,102 @@
+{
+  "v": 1,
+  "image": "ep22_dawn_memorial_wall",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.488,
+        0.474
+      ],
+      "z": 1.19,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "reveal",
+        "curve": "float",
+        "end": 8,
+        "hold": 1.67,
+        "uv": [
+          0.5,
+          0.505
+        ],
+        "z": 1.022,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "fog"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            -0.31
+          ],
+          "amplitude": 4.85,
+          "period": 3.12,
+          "phase": 1,
+          "wave": [
+            0.009,
+            0.027
+          ]
+        },
+        "g": {
+          "direction": [
+            1,
+            0.25
+          ],
+          "amplitude": 4.12,
+          "period": 3.39,
+          "phase": 0.7,
+          "wave": [
+            0.004,
+            0.017
+          ]
+        },
+        "b": {
+          "direction": [
+            1,
+            0.12
+          ],
+          "amplitude": 3.89,
+          "period": 3.46,
+          "phase": 0.03,
+          "wave": [
+            0.008,
+            0.019
+          ]
+        }
+      },
+      "fog": {
+        "speed": 8.4,
+        "angle": 4,
+        "color": [
+          126,
+          145,
+          159
+        ],
+        "factor": 0.39,
+        "scale": 144
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

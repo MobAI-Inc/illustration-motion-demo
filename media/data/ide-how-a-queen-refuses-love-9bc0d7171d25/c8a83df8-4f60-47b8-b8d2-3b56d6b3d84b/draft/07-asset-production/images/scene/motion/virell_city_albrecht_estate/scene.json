@@ -1,0 +1,1 @@
+{"v":1,"image":"virell_city_albrecht_estate","size":[720,1280],"flow":{"consts":{"tint":[0.91,0.9,1,0.86],"vignette":0.51,"rays":{"factor":0.105,"originX":0.265,"slope":-0.14}}},"particles":[{"layer":"back","preset":"dust","totalParticles":31,"speed":12,"life":8.7,"startSize":9,"angle":347,"angleVar":39,"alpha":0.61,"direction":"drift","color":[231,218,197]}]}

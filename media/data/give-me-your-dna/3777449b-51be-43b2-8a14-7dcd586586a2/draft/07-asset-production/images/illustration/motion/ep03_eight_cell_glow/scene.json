@@ -1,0 +1,200 @@
+{
+  "v": 1,
+  "image": "ep03_eight_cell_glow",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.467,
+        0.514
+      ],
+      "z": 1.093,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "orbit",
+        "curve": "float",
+        "start": 0,
+        "end": 4.25,
+        "hold": 0.65,
+        "focus": "载片与时间戳",
+        "cue": "分裂峰与晚餐重合",
+        "uv": [
+          0.442,
+          0.513
+        ],
+        "z": 1.16,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "follow",
+        "curve": "settle",
+        "start": 4.25,
+        "end": 8,
+        "hold": 1.65,
+        "focus": "绿光映上眼镜",
+        "cue": "沉默",
+        "uv": [
+          0.484,
+          0.401
+        ],
+        "z": 1.29,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 0,
+    "modules": [
+      "flow",
+      "god_rays"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -0.36,
+            1
+          ],
+          "amplitude": 3.91,
+          "period": 3.58,
+          "phase": 0.32,
+          "wave": [
+            0.011,
+            0.008
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.4
+          ],
+          "amplitude": 3.15,
+          "period": 3.49,
+          "phase": 2.1,
+          "wave": [
+            0.016,
+            0.006
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.28,
+            1
+          ],
+          "amplitude": 3.03,
+          "period": 3.38,
+          "phase": 1,
+          "wave": [
+            0.008,
+            0.012
+          ]
+        }
+      },
+      "rays": {
+        "origin": [
+          120,
+          806
+        ],
+        "direction": [
+          0.49,
+          -1
+        ],
+        "width": 75,
+        "length": 251,
+        "period": 4.6,
+        "color": [
+          121,
+          255,
+          201
+        ],
+        "factor": 0.105
+      }
+    }
+  },
+  "particles": [
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "firefly",
+      "totalParticles": 49,
+      "speed": 44,
+      "life": 3.9,
+      "startSize": 21,
+      "angle": 86,
+      "angleVar": 27,
+      "alpha": 0.86,
+      "direction": "up",
+      "color": [
+        105,
+        255,
+        186
+      ],
+      "origins": [
+        [
+          109,
+          794
+        ],
+        [
+          121,
+          785
+        ],
+        [
+          69,
+          801
+        ],
+        [
+          156,
+          799
+        ],
+        [
+          205,
+          814
+        ]
+      ]
+    },
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "ember",
+      "totalParticles": 16,
+      "speed": 27,
+      "life": 2.6,
+      "startSize": 13,
+      "angle": 76,
+      "angleVar": 20,
+      "alpha": 0.81,
+      "direction": "up",
+      "color": [
+        255,
+        166,
+        74
+      ],
+      "origins": [
+        [
+          89,
+          1108
+        ],
+        [
+          47,
+          1154
+        ],
+        [
+          116,
+          1085
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

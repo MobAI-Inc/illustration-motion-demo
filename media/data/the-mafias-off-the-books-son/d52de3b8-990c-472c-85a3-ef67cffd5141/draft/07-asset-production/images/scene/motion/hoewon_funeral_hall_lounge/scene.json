@@ -1,0 +1,83 @@
+{
+ "v": 1,
+ "image": "hoewon_funeral_hall_lounge",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "flicker": {
+    "factor": 0.26
+   },
+   "tint": [
+    1,
+    0.84,
+    0.61,
+    0.88
+   ],
+   "vignette": 0.17
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 26,
+   "speed": 26,
+   "life": 10,
+   "startSize": 9,
+   "angle": 261,
+   "angleVar": 21,
+   "alpha": 0.68,
+   "direction": "down",
+   "color": [
+    255,
+    235,
+    192
+   ],
+   "origins": [
+    [
+     138,
+     206
+    ],
+    [
+     273,
+     246
+    ],
+    [
+     436,
+     187
+    ],
+    [
+     503,
+     277
+    ],
+    [
+     302,
+     341
+    ],
+    [
+     359,
+     147
+    ],
+    [
+     426,
+     451
+    ],
+    [
+     621,
+     419
+    ],
+    [
+     176,
+     527
+    ],
+    [
+     68,
+     344
+    ]
+   ]
+  }
+ ]
+}

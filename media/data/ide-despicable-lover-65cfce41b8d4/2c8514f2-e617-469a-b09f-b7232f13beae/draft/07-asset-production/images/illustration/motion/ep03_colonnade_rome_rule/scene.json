@@ -1,0 +1,173 @@
+{
+  "v": 1,
+  "image": "ep03_colonnade_rome_rule",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.49,
+        0.489
+      ],
+      "z": 1.04,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "ramp",
+        "start": 0,
+        "end": 4.95,
+        "hold": 0.52,
+        "uv": [
+          0.5,
+          0.353
+        ],
+        "z": 1.46,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "float",
+        "start": 4.95,
+        "end": 8,
+        "hold": 1.23,
+        "uv": [
+          0.536,
+          0.326
+        ],
+        "z": 1.54,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            -0.16
+          ],
+          "amplitude": 4.55,
+          "period": 3.16,
+          "phase": 0.45,
+          "wave": [
+            -0.003,
+            -0.013
+          ]
+        },
+        "g": {
+          "direction": [
+            0.94,
+            0.24
+          ],
+          "amplitude": 3.85,
+          "period": 3.48,
+          "phase": 1.4,
+          "wave": [
+            0.003,
+            -0.01
+          ]
+        },
+        "b": {
+          "direction": [
+            0.85,
+            -0.36
+          ],
+          "amplitude": 3.45,
+          "period": 3.36,
+          "phase": 0.9,
+          "wave": [
+            0.004,
+            -0.009
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 35,
+      "speed": 15,
+      "life": 6.2,
+      "startSize": 14,
+      "angle": 301,
+      "angleVar": 16,
+      "alpha": 0.9,
+      "direction": "float",
+      "color": [
+        255,
+        242,
+        223
+      ],
+      "origins": [
+        [
+          131,
+          134
+        ],
+        [
+          278,
+          152
+        ],
+        [
+          336,
+          219
+        ],
+        [
+          280,
+          299
+        ],
+        [
+          301,
+          390
+        ],
+        [
+          368,
+          328
+        ],
+        [
+          315,
+          248
+        ],
+        [
+          86,
+          270
+        ],
+        [
+          208,
+          85
+        ],
+        [
+          363,
+          149
+        ],
+        [
+          74,
+          469
+        ],
+        [
+          58,
+          709
+        ]
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "layers": {
+    "overlay": true
+  },
+  "caption": null
+}

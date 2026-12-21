@@ -1,0 +1,139 @@
+{
+  "v": 1,
+  "image": "ep04_overlay_curves",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.445,
+        0.456
+      ],
+      "z": 1.17,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "float",
+        "start": 0,
+        "end": 3.4,
+        "hold": 0.5,
+        "uv": [
+          0.436,
+          0.507
+        ],
+        "z": 1.205,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "rack",
+        "curve": "creep",
+        "start": 3.4,
+        "end": 8,
+        "hold": 1.4,
+        "uv": [
+          0.438,
+          0.533
+        ],
+        "z": 1.21,
+        "roll": 0,
+        "rack": 1
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "rack_blur"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.4
+          ],
+          "amplitude": 4.35,
+          "period": 3.41,
+          "phase": 1.1,
+          "wave": [
+            0.006,
+            0.02
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.28,
+            1
+          ],
+          "amplitude": 3.45,
+          "period": 3.56,
+          "phase": 0.2,
+          "wave": [
+            0.014,
+            0.003
+          ]
+        }
+      },
+      "rack": {
+        "to": [
+          634,
+          775,
+          145,
+          190
+        ],
+        "radius": 1.7,
+        "from": [
+          436,
+          1064,
+          133,
+          85
+        ]
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "magic",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 32,
+      "origins": [
+        [
+          123,
+          393
+        ],
+        [
+          272,
+          670
+        ],
+        [
+          303,
+          808
+        ]
+      ],
+      "direction": "up",
+      "speed": 26,
+      "life": 3.4,
+      "angle": 99,
+      "angleVar": 12,
+      "startSize": 14,
+      "alpha": 0.82,
+      "color": [
+        100,
+        241,
+        255
+      ]
+    }
+  ],
+  "caption": null
+}

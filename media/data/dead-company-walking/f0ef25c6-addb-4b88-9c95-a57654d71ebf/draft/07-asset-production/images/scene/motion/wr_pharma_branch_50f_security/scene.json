@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "image": "wr_pharma_branch_50f_security",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "flicker": {
+    "factor": 0.35
+   },
+   "tint": [
+    0.52,
+    0.94,
+    1,
+    1
+   ],
+   "vignette": 0.19
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 27,
+   "speed": 19,
+   "life": 7.4,
+   "startSize": 7,
+   "angle": 58,
+   "angleVar": 33,
+   "alpha": 0.68,
+   "direction": "drift",
+   "color": [
+    168,
+    225,
+    234
+   ]
+  }
+ ]
+}

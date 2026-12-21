@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "image": "sanho_house_interior",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "rays": {
+    "factor": 0.28,
+    "originX": 1,
+    "slope": 1.38
+   },
+   "tint": [
+    1,
+    0.71,
+    0.43,
+    1
+   ],
+   "vignette": 0.07
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 36,
+   "speed": 21,
+   "life": 9.2,
+   "startSize": 8,
+   "angle": 166,
+   "angleVar": 39,
+   "alpha": 0.68,
+   "direction": "drift",
+   "color": [
+    255,
+    208,
+    143
+   ]
+  },
+  {
+   "layer": "front",
+   "preset": "dust",
+   "totalParticles": 6,
+   "speed": 15,
+   "life": 7,
+   "startSize": 10,
+   "angle": 88,
+   "angleVar": 10,
+   "alpha": 0.46,
+   "direction": "drift",
+   "color": [
+    255,
+    222,
+    167
+   ]
+  }
+ ]
+}

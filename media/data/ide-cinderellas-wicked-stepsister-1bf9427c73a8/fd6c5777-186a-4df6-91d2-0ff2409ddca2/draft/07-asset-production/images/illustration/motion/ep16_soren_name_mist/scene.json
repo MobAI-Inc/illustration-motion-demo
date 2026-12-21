@@ -1,0 +1,104 @@
+{
+  "v": 1,
+  "image": "ep16_soren_name_mist",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.414,
+        0.529
+      ],
+      "z": 1.27,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "snap",
+        "start": 0,
+        "end": 2.7,
+        "hold": 1.03,
+        "uv": [
+          0.526,
+          0.458
+        ],
+        "z": 1.33,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 2.7,
+        "end": 8,
+        "hold": 1.93,
+        "uv": [
+          0.54,
+          0.443
+        ],
+        "z": 1.45,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            -0.31
+          ],
+          "amplitude": 6.35,
+          "period": 3.13,
+          "phase": 0.46,
+          "wave": [
+            0.0006,
+            0.0007
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            -0.14
+          ],
+          "amplitude": 4.65,
+          "period": 3.4,
+          "phase": 0.2,
+          "wave": [
+            0.003,
+            0.014
+          ]
+        },
+        "b": {
+          "direction": [
+            0.96,
+            0.28
+          ],
+          "amplitude": 3.95,
+          "period": 3.24,
+          "phase": 1.3,
+          "wave": [
+            0.01,
+            0.009
+          ]
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

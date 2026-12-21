@@ -1,0 +1,110 @@
+{
+  "v": 1,
+  "image": "ep21_scorched_brass_tag",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.526,
+        0.574
+      ],
+      "z": 1.21,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "drift",
+        "curve": "float",
+        "end": 8,
+        "hold": 1.93,
+        "uv": [
+          0.504,
+          0.461
+        ],
+        "z": 1.115,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "god_rays"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.3
+          ],
+          "amplitude": 3.9,
+          "period": 3.52,
+          "phase": 0.24,
+          "wave": [
+            0.008,
+            0.016
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.19,
+            -1
+          ],
+          "amplitude": 3.45,
+          "period": 3.57,
+          "phase": 0.6,
+          "wave": [
+            0.005,
+            0.009
+          ]
+        },
+        "b": {
+          "direction": [
+            0.24,
+            -1
+          ],
+          "amplitude": 3.08,
+          "period": 3.48,
+          "phase": 1.1,
+          "wave": [
+            -0.007,
+            0.012
+          ]
+        }
+      },
+      "rays": {
+        "origin": [
+          686,
+          153
+        ],
+        "direction": [
+          -1,
+          0.88
+        ],
+        "width": 102,
+        "length": 493,
+        "period": 7.8,
+        "color": [
+          224,
+          230,
+          233
+        ],
+        "factor": 0.18
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

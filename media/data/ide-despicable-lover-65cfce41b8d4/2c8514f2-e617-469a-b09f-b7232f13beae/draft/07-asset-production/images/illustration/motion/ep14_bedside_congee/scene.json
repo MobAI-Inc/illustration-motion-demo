@@ -1,0 +1,151 @@
+{
+  "v": 1,
+  "image": "ep14_bedside_congee",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "layers": {
+    "overlay": true
+  },
+  "camera": {
+    "initial": {
+      "uv": [
+        0.536,
+        0.571
+      ],
+      "z": 1.32,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "drift",
+        "curve": "float",
+        "start": 0,
+        "end": 8,
+        "hold": 2.13,
+        "uv": [
+          0.486,
+          0.483
+        ],
+        "z": 1.65,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1.4,
+            -0.2
+          ],
+          "amplitude": 1.4142135623730951,
+          "period": 6.2,
+          "wave": [
+            0,
+            0.018
+          ]
+        }
+      },
+      "advect": {
+        "g": {
+          "direction": [
+            2,
+            -14
+          ],
+          "amplitude": 14.14,
+          "period": 2.25
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "smoke",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 15,
+      "speed": 24,
+      "life": 2.1,
+      "startSize": 36,
+      "angle": 86,
+      "angleVar": 10,
+      "alpha": 0.29,
+      "direction": "up",
+      "color": [
+        221,
+        180,
+        139
+      ],
+      "origins": [
+        [
+          388,
+          777
+        ],
+        [
+          412,
+          780
+        ],
+        [
+          432,
+          775
+        ]
+      ],
+      "intensity": "medium"
+    },
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 22,
+      "speed": 10,
+      "life": 5.7,
+      "startSize": 15,
+      "angle": 70,
+      "angleVar": 24,
+      "alpha": 0.84,
+      "direction": "float",
+      "color": [
+        251,
+        191,
+        93
+      ],
+      "origins": [
+        [
+          60,
+          423
+        ],
+        [
+          75,
+          336
+        ],
+        [
+          116,
+          448
+        ],
+        [
+          28,
+          302
+        ],
+        [
+          105,
+          489
+        ],
+        [
+          148,
+          373
+        ]
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

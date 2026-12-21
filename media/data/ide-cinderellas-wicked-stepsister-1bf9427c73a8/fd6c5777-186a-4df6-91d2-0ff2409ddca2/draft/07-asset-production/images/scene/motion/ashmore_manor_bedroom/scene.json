@@ -1,0 +1,1 @@
+{"v":1,"image":"ashmore_manor_bedroom","size":[720,1280],"flow":{"consts":{"rays":{"factor":0.24,"originX":0,"slope":-0.37},"tint":[0.94,0.94,1,0.9],"vignette":0.23}},"particles":[{"layer":"back","preset":"dust","totalParticles":28,"speed":18,"life":8.5,"startSize":7.8,"angle":326,"angleVar":41,"alpha":0.65,"direction":"drift","color":[243,239,223]}]}

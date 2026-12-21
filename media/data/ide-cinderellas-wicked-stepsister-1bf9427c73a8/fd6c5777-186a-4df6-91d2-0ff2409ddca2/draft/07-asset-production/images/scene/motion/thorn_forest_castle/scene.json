@@ -1,0 +1,5 @@
+{"v":1,"image":"thorn_forest_castle","size":[720,1280],
+"flow":{"consts":{"rays":{"factor":0.19,"originX":0.04,"slope":-0.28},"flicker":{"factor":0.71},"fog":{"factor":0.36,"bandY":0.746,"bandH":0.142,"speed":0.48},"tint":[0.77,0.86,1,1],"vignette":0.28}},
+"particles":[
+{"layer":"back","preset":"dust","totalParticles":36,"speed":19,"life":8.4,"startSize":8.5,"angle":281,"angleVar":32,"alpha":0.65,"direction":"down","color":[223,223,215],"origins":[[23,290],[94,402],[149,246],[196,476],[53,645],[171,763],[78,858],[681,272],[643,445],[698,613],[665,803],[603,922]]},
+{"layer":"back","preset":"smoke","totalParticles":13,"speed":19,"life":6.4,"startSize":85,"angle":83,"angleVar":31,"alpha":0.14,"direction":"up","color":[193,213,234],"origins":[[93,988],[213,925],[335,1001],[459,967],[575,1004],[657,914]]}]}

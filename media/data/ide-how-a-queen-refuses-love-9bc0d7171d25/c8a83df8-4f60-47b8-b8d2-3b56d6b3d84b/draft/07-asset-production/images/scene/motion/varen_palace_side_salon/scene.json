@@ -1,0 +1,1 @@
+{"v":1,"image":"varen_palace_side_salon","size":[720,1280],"flow":{"consts":{"rays":{"factor":0.15,"originX":0.89,"slope":0.32},"flicker":{"factor":0.65},"tint":[1,0.84,0.63,0.81],"vignette":0.24}},"particles":[{"layer":"back","preset":"dust","totalParticles":37,"speed":16,"life":8.4,"startSize":10,"angle":151,"angleVar":47,"alpha":0.7,"direction":"drift","color":[255,226,180]}]}

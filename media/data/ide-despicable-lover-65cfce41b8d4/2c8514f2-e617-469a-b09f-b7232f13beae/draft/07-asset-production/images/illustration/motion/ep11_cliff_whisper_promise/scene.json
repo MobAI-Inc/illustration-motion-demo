@@ -1,0 +1,148 @@
+{
+  "v": 1,
+  "image": "ep11_cliff_whisper_promise",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.491,
+        0.505
+      ],
+      "z": 1.035,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 0,
+        "end": 8,
+        "hold": 1.65,
+        "uv": [
+          0.512,
+          0.364
+        ],
+        "z": 1.46,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 0,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.15
+          ],
+          "amplitude": 5.12,
+          "period": 3.14,
+          "phase": 0.45,
+          "wave": [
+            0.009,
+            -0.017
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.87,
+            0.1
+          ],
+          "amplitude": 4.15,
+          "period": 3.41,
+          "phase": 1.64,
+          "wave": [
+            0.015,
+            0.038
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.72,
+            0.22
+          ],
+          "amplitude": 3.73,
+          "period": 3.24,
+          "phase": 1.1,
+          "wave": [
+            0.013,
+            -0.014
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 27,
+      "speed": 18,
+      "life": 5.3,
+      "startSize": 14,
+      "angle": 70,
+      "angleVar": 20,
+      "alpha": 0.87,
+      "direction": "float",
+      "color": [
+        255,
+        254,
+        225
+      ],
+      "origins": [
+        [
+          102,
+          752
+        ],
+        [
+          141,
+          797
+        ],
+        [
+          80,
+          626
+        ],
+        [
+          125,
+          720
+        ],
+        [
+          163,
+          845
+        ],
+        [
+          64,
+          648
+        ],
+        [
+          138,
+          886
+        ],
+        [
+          96,
+          904
+        ],
+        [
+          149,
+          656
+        ]
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

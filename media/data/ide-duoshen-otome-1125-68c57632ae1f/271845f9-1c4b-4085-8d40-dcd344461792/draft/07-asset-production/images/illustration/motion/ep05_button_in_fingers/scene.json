@@ -1,0 +1,158 @@
+{
+  "v": 1,
+  "image": "ep05_button_in_fingers",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.505,
+        0.446
+      ],
+      "z": 1.145,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "float",
+        "start": 0,
+        "end": 4.65,
+        "hold": 0.35,
+        "uv": [
+          0.475,
+          0.546
+        ],
+        "z": 1.27,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 4.65,
+        "end": 8,
+        "hold": 0.95,
+        "uv": [
+          0.469,
+          0.542
+        ],
+        "z": 1.36,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            -0.24
+          ],
+          "amplitude": 6.15,
+          "period": 2.69,
+          "phase": 0.35,
+          "wave": [
+            0.009,
+            0.017
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.65,
+            -0.31
+          ],
+          "amplitude": 3.65,
+          "period": 3.42,
+          "phase": 1.76,
+          "wave": [
+            0.017,
+            0.004
+          ]
+        },
+        "b": {
+          "direction": [
+            0.24,
+            -1
+          ],
+          "amplitude": 3.22,
+          "period": 3.13,
+          "phase": 0.24,
+          "wave": [
+            0.02,
+            0.006
+          ]
+        }
+      },
+      "advect": {
+        "r": {
+          "direction": [
+            -9,
+            -20
+          ],
+          "amplitude": 21.93,
+          "period": 2.84,
+          "phase": 0.55
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "smoke",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 13,
+      "speed": 31,
+      "life": 3.2,
+      "startSize": 67,
+      "angle": 103,
+      "angleVar": 19,
+      "alpha": 0.32,
+      "direction": "up",
+      "color": [
+        129,
+        112,
+        100
+      ],
+      "origins": [
+        [
+          265,
+          772
+        ],
+        [
+          306,
+          759
+        ],
+        [
+          496,
+          780
+        ],
+        [
+          540,
+          798
+        ],
+        [
+          455,
+          759
+        ]
+      ],
+      "intensity": "medium",
+      "density_pct": 62
+    }
+  ],
+  "caption": null
+}

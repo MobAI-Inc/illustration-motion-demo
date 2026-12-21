@@ -1,0 +1,155 @@
+{
+  "v": 1,
+  "image": "ep13_manual_blush",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.417,
+        0.604
+      ],
+      "z": 1.32,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "ramp",
+        "end": 3.6,
+        "hold": 0.28,
+        "uv": [
+          0.524,
+          0.478
+        ],
+        "z": 1.22,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      },
+      {
+        "shot": "push",
+        "curve": "settle",
+        "end": 8,
+        "hold": 1.73,
+        "uv": [
+          0.542,
+          0.418
+        ],
+        "z": 1.48,
+        "roll": 0,
+        "rack": 0,
+        "start": 3.6
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            4.2,
+            -0.9
+          ],
+          "amplitude": 4.3,
+          "period": 3.12,
+          "phase": 0.65,
+          "wave": [
+            0.004,
+            0.013
+          ]
+        },
+        "g": {
+          "direction": [
+            -3.2,
+            1.55
+          ],
+          "amplitude": 3.56,
+          "period": 3.47,
+          "phase": 1.65,
+          "wave": [
+            0.008,
+            0.004
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 32,
+      "speed": 16,
+      "life": 4,
+      "startSize": 16,
+      "angle": 71,
+      "angleVar": 29,
+      "alpha": 0.87,
+      "direction": "float",
+      "color": [
+        253,
+        252,
+        197
+      ],
+      "origins": [
+        [
+          56,
+          240
+        ],
+        [
+          98,
+          301
+        ],
+        [
+          144,
+          288
+        ],
+        [
+          127,
+          199
+        ],
+        [
+          192,
+          208
+        ],
+        [
+          548,
+          260
+        ],
+        [
+          592,
+          211
+        ],
+        [
+          639,
+          229
+        ],
+        [
+          663,
+          171
+        ],
+        [
+          370,
+          281
+        ],
+        [
+          315,
+          150
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

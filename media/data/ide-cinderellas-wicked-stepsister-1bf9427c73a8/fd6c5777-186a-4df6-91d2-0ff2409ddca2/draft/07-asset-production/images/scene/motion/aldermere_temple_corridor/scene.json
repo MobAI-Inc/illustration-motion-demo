@@ -1,0 +1,1 @@
+{"v":1,"image":"aldermere_temple_corridor","size":[720,1280],"flow":{"consts":{"rays":{"factor":0.38,"originX":0.95,"slope":0.78},"tint":[1,0.94,0.76,1],"vignette":0.12}},"particles":[{"layer":"back","preset":"dust","totalParticles":43,"speed":33,"life":7.5,"startSize":9,"angle":205,"angleVar":29,"alpha":0.79,"direction":"drift","color":[255,231,160]}]}

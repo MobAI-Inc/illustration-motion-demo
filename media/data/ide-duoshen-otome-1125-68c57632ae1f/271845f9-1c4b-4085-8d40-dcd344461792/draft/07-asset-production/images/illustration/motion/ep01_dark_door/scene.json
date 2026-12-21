@@ -1,0 +1,185 @@
+{
+ "v": 1,
+ "image": "ep01_dark_door",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.46889,
+    0.48
+   ],
+   "z": 1.16,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "pan",
+    "curve": "settle",
+    "start": 0,
+    "end": 3.65,
+    "hold": 0.7,
+    "uv": [
+     0.55333,
+     0.3925
+    ],
+    "z": 1.32,
+    "roll": 0,
+    "rack": 0
+   },
+   {
+    "shot": "push",
+    "curve": "creep",
+    "start": 3.65,
+    "end": 8,
+    "hold": 1.75,
+    "uv": [
+     0.58444,
+     0.35375
+    ],
+    "z": 1.49,
+    "roll": 0,
+    "rack": 0
+   }
+  ]
+ },
+ "layers": {
+  "overlay": true
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "flow",
+   "god_rays"
+  ],
+  "consts": {
+   "displace": {
+    "r": {
+     "direction": [
+      0.98,
+      0.18
+     ],
+     "amplitude": 4.2,
+     "period": 3.36,
+     "phase": 1,
+     "wave": [
+      0.003,
+      0.016
+     ]
+    },
+    "g": {
+     "direction": [
+      -1,
+      0.14
+     ],
+     "amplitude": 3.5,
+     "period": 3.51,
+     "phase": 0.65,
+     "wave": [
+      0.002,
+      0.012
+     ]
+    },
+    "b": {
+     "direction": [
+      -1,
+      0.09
+     ],
+     "amplitude": 3.7,
+     "period": 3.54,
+     "phase": 0.85,
+     "wave": [
+      0.007,
+      0.011
+     ]
+    }
+   },
+   "rays": {
+    "origin": [
+     43,
+     399
+    ],
+    "direction": [
+     0.81,
+     0.68
+    ],
+    "width": 53,
+    "length": 228,
+    "period": 6.6,
+    "color": [
+     251,
+     201,
+     155
+    ],
+    "factor": 0.22
+   }
+  }
+ },
+ "particles": [
+  {
+   "preset": "dust",
+   "totalParticles": 21,
+   "speed": 9,
+   "life": 7,
+   "startSize": 17,
+   "angle": 69,
+   "angleVar": 30,
+   "alpha": 0.79,
+   "direction": "float",
+   "color": [
+    254,
+    204,
+    158
+   ],
+   "origins": [
+    [
+     46,
+     445
+    ],
+    [
+     88,
+     395
+    ],
+    [
+     136,
+     328
+    ],
+    [
+     77,
+     536
+    ],
+    [
+     96,
+     653
+    ],
+    [
+     128,
+     483
+    ],
+    [
+     61,
+     610
+    ],
+    [
+     149,
+     274
+    ],
+    [
+     171,
+     408
+    ],
+    [
+     102,
+     352
+    ]
+   ],
+   "intensity": "light",
+   "renderer": "ParticleSystem2D"
+  }
+ ],
+ "caption": null
+}

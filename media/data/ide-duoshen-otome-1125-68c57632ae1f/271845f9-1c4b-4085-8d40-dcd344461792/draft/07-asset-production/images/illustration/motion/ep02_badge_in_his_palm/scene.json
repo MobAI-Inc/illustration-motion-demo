@@ -1,0 +1,90 @@
+{
+ "v": 1,
+ "image": "ep02_badge_in_his_palm",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.45111,
+    0.5325
+   ],
+   "z": 1.19,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "push",
+    "curve": "creep",
+    "start": 0,
+    "end": 8,
+    "hold": 1.95,
+    "uv": [
+     0.52444,
+     0.51
+    ],
+    "z": 1.54,
+    "roll": 0,
+    "rack": 0
+   }
+  ]
+ },
+ "layers": {
+  "overlay": false
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "flow"
+  ],
+  "consts": {
+   "displace": {
+    "r": {
+     "direction": [
+      -0.41,
+      0.92
+     ],
+     "amplitude": 4.1,
+     "period": 3.6,
+     "phase": 0.31,
+     "wave": [
+      0.009,
+      0.007
+     ]
+    },
+    "g": {
+     "direction": [
+      -0.29,
+      0.96
+     ],
+     "amplitude": 3.3,
+     "period": 3.52,
+     "phase": 0.08,
+     "wave": [
+      0.008,
+      0.006
+     ]
+    },
+    "b": {
+     "direction": [
+      0.81,
+      0.45
+     ],
+     "amplitude": 3.1,
+     "period": 3.48,
+     "phase": 1.4,
+     "wave": [
+      0.006,
+      0.009
+     ]
+    }
+   }
+  }
+ },
+ "particles": [],
+ "caption": null
+}

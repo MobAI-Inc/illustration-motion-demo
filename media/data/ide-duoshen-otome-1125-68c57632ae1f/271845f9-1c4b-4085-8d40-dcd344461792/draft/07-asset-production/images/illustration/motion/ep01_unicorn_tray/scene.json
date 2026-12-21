@@ -1,0 +1,171 @@
+{
+ "v": 1,
+ "image": "ep01_unicorn_tray",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.48444,
+    0.44875
+   ],
+   "z": 1.12,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "rack",
+    "curve": "float",
+    "start": 0,
+    "end": 8,
+    "hold": 1.6,
+    "uv": [
+     0.5,
+     0.5
+    ],
+    "z": 1,
+    "roll": 0,
+    "rack": 1
+   }
+  ]
+ },
+ "layers": {
+  "overlay": true
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "flow",
+   "rack_blur"
+  ],
+  "consts": {
+   "displace": {
+    "r": {
+     "direction": [
+      0.99,
+      -0.08
+     ],
+     "amplitude": 4.3,
+     "period": 3.46,
+     "phase": 0.7,
+     "wave": [
+      0.002,
+      0.011
+     ]
+    },
+    "g": {
+     "direction": [
+      0.93,
+      0.22
+     ],
+     "amplitude": 3.6,
+     "period": 3.25,
+     "phase": 1.4,
+     "wave": [
+      0.002,
+      0.014
+     ]
+    },
+    "b": {
+     "direction": [
+      0.32,
+      -1
+     ],
+     "amplitude": 3.4,
+     "period": 3.53,
+     "phase": 0.9,
+     "wave": [
+      0.011,
+      0.004
+     ]
+    }
+   },
+   "rack": {
+    "radius": 1.7,
+    "from": [
+     449,
+     902,
+     290,
+     157
+    ],
+    "to": [
+     520,
+     290,
+     174,
+     225
+    ]
+   }
+  }
+ },
+ "particles": [
+  {
+   "preset": "dust",
+   "totalParticles": 29,
+   "speed": 13,
+   "life": 5.2,
+   "startSize": 16,
+   "angle": 74,
+   "angleVar": 34,
+   "alpha": 0.86,
+   "direction": "float",
+   "color": [
+    244,
+    217,
+    187
+   ],
+   "origins": [
+    [
+     422,
+     627
+    ],
+    [
+     594,
+     662
+    ],
+    [
+     658,
+     643
+    ],
+    [
+     509,
+     670
+    ],
+    [
+     642,
+     579
+    ],
+    [
+     552,
+     605
+    ],
+    [
+     456,
+     562
+    ],
+    [
+     622,
+     509
+    ],
+    [
+     390,
+     600
+    ],
+    [
+     576,
+     536
+    ],
+    [
+     512,
+     621
+    ]
+   ],
+   "intensity": "medium",
+   "renderer": "ParticleSystem2D"
+  }
+ ],
+ "caption": null
+}

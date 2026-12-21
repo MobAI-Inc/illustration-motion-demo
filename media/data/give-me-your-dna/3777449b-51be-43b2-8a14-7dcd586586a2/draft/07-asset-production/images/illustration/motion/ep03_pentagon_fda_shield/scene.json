@@ -1,0 +1,181 @@
+{
+  "v": 1,
+  "image": "ep03_pentagon_fda_shield",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.462,
+        0.536
+      ],
+      "z": 1.16,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "snap",
+        "curve": "snap",
+        "start": 0,
+        "end": 1.9,
+        "hold": 1.25,
+        "focus": "SAP印章",
+        "cue": "盖上豁免文件",
+        "uv": [
+          0.484,
+          0.533
+        ],
+        "z": 1.236,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "float",
+        "start": 1.9,
+        "end": 8,
+        "hold": 1.68,
+        "focus": "Helen扶眼镜",
+        "cue": "十二个月防火墙",
+        "uv": [
+          0.513,
+          0.458
+        ],
+        "z": 1.116,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 0,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            0.18
+          ],
+          "amplitude": 4.28,
+          "period": 3.31,
+          "phase": 0.5,
+          "wave": [
+            0.004,
+            0.014
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.24
+          ],
+          "amplitude": 3.67,
+          "period": 3.54,
+          "phase": 2.1,
+          "wave": [
+            0.008,
+            0.013
+          ]
+        },
+        "b": {
+          "direction": [
+            -1,
+            0.24
+          ],
+          "amplitude": 3.12,
+          "period": 3.23,
+          "phase": 1,
+          "wave": [
+            0.014,
+            0.01
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "magic",
+      "totalParticles": 58,
+      "speed": 44,
+      "life": 2.85,
+      "startSize": 21,
+      "angle": 284,
+      "angleVar": 29,
+      "alpha": 0.89,
+      "direction": "down",
+      "color": [
+        71,
+        218,
+        255
+      ],
+      "origins": [
+        [
+          119,
+          892
+        ],
+        [
+          148,
+          877
+        ],
+        [
+          205,
+          895
+        ],
+        [
+          302,
+          914
+        ],
+        [
+          416,
+          918
+        ],
+        [
+          464,
+          907
+        ],
+        [
+          467,
+          795
+        ]
+      ]
+    },
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "spark_burst",
+      "totalParticles": 45,
+      "speed": 146,
+      "life": 1.15,
+      "startSize": 22,
+      "angle": 328,
+      "angleVar": 65,
+      "alpha": 0.93,
+      "direction": "right",
+      "color": [
+        178,
+        249,
+        255
+      ],
+      "origins": [
+        [
+          377,
+          729
+        ]
+      ],
+      "trigger_at": 0.24
+    }
+  ],
+  "caption": null
+}

@@ -1,0 +1,91 @@
+{
+ "v": 1,
+ "image": "hoewon_funeral_hall_restroom_corridor",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "flicker": {
+    "factor": 0.31
+   },
+   "tint": [
+    0.79,
+    0.93,
+    1,
+    0.93
+   ],
+   "vignette": 0.125
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 30,
+   "speed": 31,
+   "life": 9,
+   "startSize": 8,
+   "angle": 279,
+   "angleVar": 23,
+   "alpha": 0.63,
+   "direction": "down",
+   "color": [
+    216,
+    235,
+    248
+   ],
+   "origins": [
+    [
+     51,
+     128
+    ],
+    [
+     194,
+     142
+    ],
+    [
+     269,
+     143
+    ],
+    [
+     422,
+     136
+    ],
+    [
+     553,
+     137
+    ],
+    [
+     634,
+     142
+    ],
+    [
+     335,
+     279
+    ],
+    [
+     406,
+     368
+    ],
+    [
+     242,
+     288
+    ],
+    [
+     379,
+     504
+    ],
+    [
+     168,
+     430
+    ],
+    [
+     514,
+     456
+    ]
+   ]
+  }
+ ]
+}

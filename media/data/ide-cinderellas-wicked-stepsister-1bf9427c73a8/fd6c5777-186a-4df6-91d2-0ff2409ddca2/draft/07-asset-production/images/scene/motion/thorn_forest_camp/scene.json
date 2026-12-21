@@ -1,0 +1,5 @@
+{"v":1,"image":"thorn_forest_camp","size":[720,1280],
+"flow":{"consts":{"fog":{"bandY":0.388,"bandH":0.158,"speed":0.76,"factor":0.46},"flicker":{"factor":0.8},"tint":[0.78,0.74,0.94,1],"vignette":0.32}},
+"particles":[
+{"layer":"back","preset":"ember","totalParticles":28,"speed":78,"life":3.25,"startSize":10,"angle":109,"angleVar":17,"alpha":0.84,"direction":"up","color":[255,169,75],"origins":[[511,835],[532,807],[550,768],[557,838],[577,801],[594,843]]},
+{"layer":"back","preset":"smoke","totalParticles":12,"speed":49,"life":5.1,"startSize":66,"angle":119,"angleVar":12,"alpha":0.14,"direction":"up","color":[189,167,161],"origins":[[523,786],[551,751],[578,789]]}]}

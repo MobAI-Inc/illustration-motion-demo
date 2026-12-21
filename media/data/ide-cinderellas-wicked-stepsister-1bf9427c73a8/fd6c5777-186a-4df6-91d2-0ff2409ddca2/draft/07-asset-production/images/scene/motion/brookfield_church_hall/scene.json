@@ -1,0 +1,1 @@
+{"v":1,"image":"brookfield_church_hall","size":[720,1280],"flow":{"consts":{"flicker":{"factor":0.66},"tint":[1,0.73,0.46,0.81],"vignette":0.21}},"particles":[{"layer":"back","preset":"dust","totalParticles":29,"speed":22,"life":6.5,"startSize":8,"angle":64,"angleVar":43,"alpha":0.67,"direction":"drift","color":[255,222,169]}]}

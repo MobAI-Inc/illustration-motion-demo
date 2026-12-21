@@ -1,0 +1,2 @@
+{"v":1,"image":"vms_langley_hq","size":[720,1280],"flow":{"consts":{"tint":[0.84,0.91,0.98,1],"vignette":0.1}},"particles":[{"layer":"back","preset":"dust","totalParticles":35,"speed":62,"life":5.6,"startSize":9,"angle":19,"angleVar":13,"alpha":0.75,"direction":"drift","color":[228,229,211],"origins":[[15,947],[62,1047],[98,1112],[186,956],[234,1019],[329,934],[391,992],[475,896],[581,944],[24,856]]},
+{"layer":"front","preset":"dust","totalParticles":6,"speed":48,"life":5,"startSize":12,"angle":102,"angleVar":13,"alpha":0.52,"direction":"up","color":[221,216,190]}]}

@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "image": "cheongsujang_motel_counter",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "flicker": {
+    "factor": 0.68
+   },
+   "tint": [
+    1,
+    0.85,
+    0.72,
+    0.74
+   ],
+   "vignette": 0.13
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 32,
+   "speed": 21,
+   "life": 7,
+   "startSize": 8,
+   "angle": 19,
+   "angleVar": 44,
+   "alpha": 0.63,
+   "direction": "drift",
+   "color": [
+    255,
+    226,
+    185
+   ]
+  },
+  {
+   "layer": "front",
+   "preset": "dust",
+   "totalParticles": 4,
+   "speed": 14,
+   "life": 6,
+   "startSize": 10,
+   "angle": 99,
+   "angleVar": 18,
+   "alpha": 0.32,
+   "direction": "drift",
+   "color": [
+    242,
+    217,
+    199
+   ]
+  }
+ ]
+}

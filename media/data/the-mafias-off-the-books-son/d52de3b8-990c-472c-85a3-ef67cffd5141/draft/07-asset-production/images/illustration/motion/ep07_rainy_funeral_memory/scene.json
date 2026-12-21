@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "image": "ep07_rainy_funeral_memory",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.40444,
+        0.455
+      ],
+      "z": 1.29,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "parallax",
+        "curve": "float",
+        "start": 0,
+        "end": 3.2,
+        "hold": 0.26,
+        "uv": [
+          0.46444,
+          0.45
+        ],
+        "z": 1.32,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "creep",
+        "start": 3.2,
+        "end": 8,
+        "hold": 1.8,
+        "uv": [
+          0.54889,
+          0.4625
+        ],
+        "z": 1.41,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "fog"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.22
+          ],
+          "amplitude": 4.95,
+          "period": 3.4,
+          "phase": 0.15,
+          "wave": [
+            0.008,
+            0.018
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.31
+          ],
+          "amplitude": 3.7,
+          "period": 3.28,
+          "phase": 1.4,
+          "wave": [
+            0.007,
+            0.024
+          ]
+        },
+        "b": {
+          "direction": [
+            -1,
+            -0.27
+          ],
+          "amplitude": 3.88,
+          "period": 3.08,
+          "phase": 0.64,
+          "wave": [
+            0.008,
+            0.028
+          ]
+        }
+      },
+      "fog": {
+        "speed": 9,
+        "angle": 169,
+        "color": [
+          119,
+          140,
+          161
+        ],
+        "factor": 0.19,
+        "scale": 142
+      }
+    },
+    "parallax": 3.25
+  },
+  "particles": [],
+  "caption": null
+}

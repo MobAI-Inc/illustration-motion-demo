@@ -1,0 +1,1 @@
+{"v":1,"image":"old_realm_palace_sky","size":[720,1280],"flow":{"consts":{"fog":{"factor":0.36,"bandY":0.582,"bandH":0.21,"speed":1.82},"tint":[0.58,0.74,1,1]}},"particles":[{"preset":"dust","layer":"back","direction":"drift","totalParticles":40,"speed":85,"life":4.8,"startSize":7.8,"angle":191,"angleVar":12,"alpha":0.81,"color":[190,220,255]}]}

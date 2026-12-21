@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "image": "wr_pharma_branch_50f_infirmary",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "rays": {
+    "originX": 0.83,
+    "slope": 0.37,
+    "factor": 0.16
+   },
+   "fog": {
+    "bandY": 0.32,
+    "bandH": 0.14,
+    "speed": 0.39,
+    "factor": 0.14
+   },
+   "tint": [
+    0.78,
+    0.89,
+    1,
+    0.95
+   ]
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 26,
+   "speed": 15,
+   "life": 9.5,
+   "startSize": 8,
+   "angle": 172,
+   "angleVar": 42,
+   "alpha": 0.65,
+   "direction": "drift",
+   "color": [
+    220,
+    234,
+    252
+   ]
+  }
+ ]
+}

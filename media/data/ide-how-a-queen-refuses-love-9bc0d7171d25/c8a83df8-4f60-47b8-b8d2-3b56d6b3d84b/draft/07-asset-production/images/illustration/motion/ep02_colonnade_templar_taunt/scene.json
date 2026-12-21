@@ -1,0 +1,182 @@
+{
+  "v": 1,
+  "image": "ep02_colonnade_templar_taunt",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.55,
+        0.46
+      ],
+      "z": 1.19,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "orbit",
+        "curve": "overshoot",
+        "start": 0,
+        "end": 3.32,
+        "hold": 0.64,
+        "uv": [
+          0.552,
+          0.412
+        ],
+        "z": 1.22,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 3.32,
+        "end": 8,
+        "hold": 1.41,
+        "uv": [
+          0.532,
+          0.401
+        ],
+        "z": 1.287,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 0,
+    "modules": [
+      "flow",
+      "god_rays"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            4.72,
+            1.05
+          ],
+          "amplitude": 4.835,
+          "period": 3.02,
+          "wave": [
+            0.002,
+            0.013
+          ],
+          "phase": 0
+        },
+        "g": {
+          "direction": [
+            4.13,
+            0.6
+          ],
+          "amplitude": 4.173,
+          "period": 3.41,
+          "wave": [
+            0.005,
+            0.008
+          ],
+          "phase": 1
+        },
+        "b": {
+          "direction": [
+            3.65,
+            -0.37
+          ],
+          "amplitude": 3.669,
+          "period": 3.26,
+          "wave": [
+            0.002,
+            0.011
+          ],
+          "phase": 1.8
+        }
+      },
+      "rays": {
+        "origin": [
+          660,
+          88
+        ],
+        "direction": [
+          -1,
+          0.65
+        ],
+        "width": 91,
+        "length": 425,
+        "period": 5.5,
+        "color": [
+          255,
+          219,
+          149
+        ],
+        "factor": 0.56
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "petal",
+      "totalParticles": 13,
+      "speed": 49,
+      "life": 5,
+      "startSize": 13,
+      "angle": 224,
+      "angleVar": 16,
+      "alpha": 0.79,
+      "direction": "down_left",
+      "color": [
+        208,
+        126,
+        85
+      ],
+      "origins": [
+        [
+          679,
+          109
+        ],
+        [
+          540,
+          134
+        ]
+      ],
+      "renderer": "ParticleSystem2D",
+      "intensity": "medium"
+    },
+    {
+      "preset": "dust",
+      "totalParticles": 38,
+      "speed": 22,
+      "life": 6,
+      "startSize": 15,
+      "angle": 190,
+      "angleVar": 27,
+      "alpha": 0.82,
+      "direction": "left",
+      "color": [
+        255,
+        226,
+        165
+      ],
+      "origins": [
+        [
+          484,
+          292
+        ],
+        [
+          394,
+          777
+        ]
+      ],
+      "renderer": "ParticleSystem2D",
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

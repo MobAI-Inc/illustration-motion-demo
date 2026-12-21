@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "image": "coastal_gas_station_office",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "flicker": {
+    "factor": 0.72
+   },
+   "tint": [
+    1,
+    0.66,
+    0.36,
+    0.73
+   ],
+   "vignette": 0.16
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "smoke",
+   "totalParticles": 19,
+   "speed": 33,
+   "life": 4.1,
+   "startSize": 18,
+   "angle": 96,
+   "angleVar": 11,
+   "alpha": 0.23,
+   "direction": "up",
+   "color": [
+    235,
+    226,
+    213
+   ],
+   "origins": [
+    [
+     486,
+     790
+    ],
+    [
+     484,
+     785
+    ]
+   ]
+  },
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 23,
+   "speed": 24,
+   "life": 7,
+   "startSize": 8,
+   "angle": 104,
+   "angleVar": 28,
+   "alpha": 0.57,
+   "direction": "drift",
+   "color": [
+    255,
+    221,
+    181
+   ]
+  }
+ ]
+}

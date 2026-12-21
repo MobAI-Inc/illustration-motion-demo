@@ -1,0 +1,104 @@
+{
+  "v": 1,
+  "image": "ep18_blast_corridor_map",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.528,
+        0.486
+      ],
+      "z": 1.111,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "ramp",
+        "start": 0,
+        "end": 4.56,
+        "hold": 0.66,
+        "uv": [
+          0.497,
+          0.569
+        ],
+        "z": 1.223,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "settle",
+        "start": 4.56,
+        "end": 8,
+        "hold": 1.1,
+        "uv": [
+          0.523,
+          0.599
+        ],
+        "z": 1.318,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            0.13
+          ],
+          "amplitude": 4.9,
+          "period": 3.45,
+          "phase": 0.35,
+          "wave": [
+            0,
+            0.009
+          ]
+        },
+        "g": {
+          "direction": [
+            0.35,
+            -1
+          ],
+          "amplitude": 3.8,
+          "period": 3.26,
+          "phase": 0.9,
+          "wave": [
+            0.008,
+            0
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.5,
+            -1
+          ],
+          "amplitude": 3.6,
+          "period": 3.49,
+          "phase": 2,
+          "wave": [
+            0,
+            0.009
+          ]
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

@@ -1,0 +1,2 @@
+{"v":1,"image":"middle_and_high_school","size":[720,1280],"flow":{"consts":{"rays":{"factor":0.165,"originX":1,"slope":0.55},"fog":{"factor":0.115,"bandY":0.48,"bandH":0.14,"speed":0.34},"tint":[1,0.76,0.5,1],"vignette":0.15}},"particles":[{"layer":"back","preset":"dust","totalParticles":38,"speed":27,"life":10,"startSize":9,"angle":284,"angleVar":20,"alpha":0.71,"direction":"drift","color":[255,209,141]},
+{"layer":"front","preset":"petal","totalParticles":4,"speed":47,"life":9,"startSize":12,"angle":277,"angleVar":9,"alpha":0.5,"direction":"down","color":[203,151,74]}]}

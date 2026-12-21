@@ -1,0 +1,169 @@
+{
+  "v": 1,
+  "image": "ep03_gold_eyed_maid",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.502,
+        0.55
+      ],
+      "z": 1.12,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "settle",
+        "start": 0,
+        "end": 3.6,
+        "hold": 0.33,
+        "uv": [
+          0.544,
+          0.45
+        ],
+        "z": 1.19,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 3.6,
+        "end": 8,
+        "hold": 1.55,
+        "uv": [
+          0.572,
+          0.421
+        ],
+        "z": 1.31,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.13
+          ],
+          "amplitude": 3.62,
+          "period": 3.58,
+          "phase": 2.1,
+          "wave": [
+            0.003,
+            0.012
+          ]
+        },
+        "g": {
+          "direction": [
+            0.95,
+            0.22
+          ],
+          "amplitude": 4.06,
+          "period": 3.33,
+          "phase": 0.5,
+          "wave": [
+            -0.006,
+            0.022
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.85,
+            -0.4
+          ],
+          "amplitude": 5.71,
+          "period": 2.88,
+          "phase": 1.25,
+          "wave": [
+            0.011,
+            0.031
+          ]
+        }
+      },
+      "advect": {
+        "b": {
+          "direction": [
+            3,
+            -13
+          ],
+          "amplitude": 13.34,
+          "period": 2.76,
+          "phase": 0.23
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 19,
+      "speed": 12,
+      "life": 4.7,
+      "startSize": 15,
+      "angle": 78,
+      "angleVar": 27,
+      "alpha": 0.82,
+      "direction": "float",
+      "color": [
+        255,
+        248,
+        182
+      ],
+      "origins": [
+        [
+          73,
+          248
+        ],
+        [
+          98,
+          320
+        ],
+        [
+          142,
+          282
+        ],
+        [
+          165,
+          187
+        ],
+        [
+          372,
+          418
+        ],
+        [
+          385,
+          330
+        ],
+        [
+          423,
+          443
+        ],
+        [
+          338,
+          262
+        ]
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

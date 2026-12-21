@@ -1,0 +1,82 @@
+{
+ "v": 1,
+ "image": "hoewon_funeral_hall_parking",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "fog": {
+    "bandY": 0.463,
+    "bandH": 0.115,
+    "speed": 1.29,
+    "factor": 0.23
+   },
+   "flicker": {
+    "factor": 0.32
+   },
+   "tint": [
+    0.81,
+    0.86,
+    1,
+    0.93
+   ],
+   "vignette": 0.13
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "smoke",
+   "totalParticles": 17,
+   "speed": 47,
+   "life": 6.3,
+   "startSize": 42,
+   "angle": 12,
+   "angleVar": 10,
+   "alpha": 0.18,
+   "direction": "drift",
+   "color": [
+    180,
+    202,
+    224
+   ],
+   "origins": [
+    [
+     2,
+     606
+    ],
+    [
+     12,
+     591
+    ],
+    [
+     40,
+     609
+    ],
+    [
+     69,
+     568
+    ]
+   ]
+  },
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 26,
+   "speed": 48,
+   "life": 5.7,
+   "startSize": 7,
+   "angle": 204,
+   "angleVar": 26,
+   "alpha": 0.58,
+   "direction": "drift",
+   "color": [
+    255,
+    222,
+    176
+   ]
+  }
+ ]
+}

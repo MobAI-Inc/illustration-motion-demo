@@ -1,0 +1,132 @@
+{
+  "v": 1,
+  "image": "ep05_garcia_eyes",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.511,
+        0.537
+      ],
+      "z": 1.107,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "rack",
+        "curve": "float",
+        "start": 0,
+        "end": 3.95,
+        "hold": 0.3,
+        "uv": [
+          0.492,
+          0.411
+        ],
+        "z": 1.266,
+        "roll": 0,
+        "rack": 1
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 3.95,
+        "end": 8,
+        "hold": 1.56,
+        "uv": [
+          0.482,
+          0.359
+        ],
+        "z": 1.49,
+        "roll": 0,
+        "rack": 1
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "rack_blur",
+      "fog"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            -0.21
+          ],
+          "amplitude": 5.1,
+          "period": 3.16,
+          "phase": 0.4,
+          "wave": [
+            0.002,
+            0.009
+          ]
+        },
+        "g": {
+          "direction": [
+            0.92,
+            0.24
+          ],
+          "amplitude": 4.2,
+          "period": 3.39,
+          "phase": 1.2,
+          "wave": [
+            0.003,
+            0.007
+          ]
+        },
+        "b": {
+          "direction": [
+            0.88,
+            0.42
+          ],
+          "amplitude": 3.9,
+          "period": 3.47,
+          "phase": 2,
+          "wave": [
+            0.004,
+            0.006
+          ]
+        }
+      },
+      "rack": {
+        "from": [
+          342,
+          384,
+          252,
+          156
+        ],
+        "to": [
+          382,
+          709,
+          183,
+          167
+        ],
+        "radius": 1.4
+      },
+      "fog": {
+        "speed": 8,
+        "angle": 5,
+        "scale": 133,
+        "color": [
+          97,
+          89,
+          88
+        ],
+        "factor": 0.21
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

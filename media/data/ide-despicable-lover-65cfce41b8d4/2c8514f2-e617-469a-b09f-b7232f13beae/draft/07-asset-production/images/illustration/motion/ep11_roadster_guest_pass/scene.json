@@ -1,0 +1,127 @@
+{
+  "v": 1,
+  "image": "ep11_roadster_guest_pass",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.431,
+        0.528
+      ],
+      "z": 1.23,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "float",
+        "start": 0,
+        "end": 5.8,
+        "hold": 0.62,
+        "uv": [
+          0.562,
+          0.488
+        ],
+        "z": 1.265,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "settle",
+        "start": 5.8,
+        "end": 8,
+        "hold": 0.95,
+        "uv": [
+          0.544,
+          0.484
+        ],
+        "z": 1.2,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "rain",
+      "fog"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            0.22
+          ],
+          "amplitude": 3.9,
+          "period": 3.5,
+          "phase": 0.2,
+          "wave": [
+            0.002,
+            0.012
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.16,
+            -1
+          ],
+          "amplitude": 3.1,
+          "period": 3.55,
+          "phase": 0.7,
+          "wave": [
+            0.009,
+            0
+          ]
+        },
+        "b": {
+          "direction": [
+            0.18,
+            -1
+          ],
+          "amplitude": 3.25,
+          "period": 3.4,
+          "phase": 1.1,
+          "wave": [
+            0.005,
+            0.002
+          ]
+        }
+      },
+      "rain": {
+        "speed": 317,
+        "angle": 266,
+        "color": [
+          174,
+          198,
+          219
+        ],
+        "factor": 0.32
+      },
+      "fog": {
+        "speed": 13,
+        "angle": 178,
+        "color": [
+          119,
+          144,
+          168
+        ],
+        "factor": 0.14,
+        "scale": 155
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

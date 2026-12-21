@@ -1,0 +1,15 @@
+{
+  "v": 1, "image": "ventino_firenze_hotel_lobby", "size": [720, 1280],
+  "flow": {"consts": {
+    "rays": {"factor": 0.32, "originX": 0.095, "slope": -0.54},
+    "tint": [1, 0.925, 0.765, 1], "vignette": 0.12
+  }},
+  "particles": [
+    {"layer": "back", "preset": "dust", "totalParticles": 36,
+     "speed": 22, "life": 7.8, "startSize": 9, "angle": 332, "angleVar": 49,
+     "alpha": 0.74, "direction": "drift", "color": [255, 240, 207]},
+    {"layer": "front", "preset": "dust", "totalParticles": 4,
+     "speed": 27, "life": 6, "startSize": 12, "angle": 277, "angleVar": 18,
+     "alpha": 0.46, "direction": "drift", "color": [255, 238, 210]}
+  ]
+}

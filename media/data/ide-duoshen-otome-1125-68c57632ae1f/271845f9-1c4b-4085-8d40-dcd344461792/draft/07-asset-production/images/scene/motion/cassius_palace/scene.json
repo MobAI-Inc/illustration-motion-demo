@@ -1,0 +1,1 @@
+{"v":1,"image":"cassius_palace","size":[720,1280],"flow":{"consts":{"rays":{"factor":0.27,"originX":0.99,"slope":0.63},"tint":[1,0.38,0.43,1],"vignette":0.17}},"particles":[{"layer":"back","preset":"dust","totalParticles":38,"speed":32,"life":6.4,"startSize":11,"angle":196,"angleVar":23,"alpha":0.71,"direction":"drift","color":[255,168,159]}]}

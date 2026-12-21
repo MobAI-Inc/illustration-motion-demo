@@ -1,0 +1,157 @@
+{
+  "v": 1,
+  "image": "ep10_liz_shields_marks",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.492,
+        0.542
+      ],
+      "z": 1.105,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "float",
+        "start": 0,
+        "end": 3.9,
+        "hold": 0.6,
+        "uv": [
+          0.538,
+          0.493
+        ],
+        "z": 1.109,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "settle",
+        "start": 3.9,
+        "end": 8,
+        "hold": 1.92,
+        "uv": [
+          0.503,
+          0.491
+        ],
+        "z": 1.03,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            0.93,
+            -0.35
+          ],
+          "amplitude": 6.15,
+          "period": 2.39,
+          "phase": 0.9,
+          "wave": [
+            0.006,
+            0.047
+          ]
+        },
+        "g": {
+          "direction": [
+            1,
+            0.13
+          ],
+          "amplitude": 3.95,
+          "period": 3.08,
+          "phase": 1.4,
+          "wave": [
+            0.008,
+            0.026
+          ]
+        },
+        "b": {
+          "direction": [
+            0.99,
+            -0.13
+          ],
+          "amplitude": 3.72,
+          "period": 3.37,
+          "phase": 0.27,
+          "wave": [
+            -0.007,
+            0.018
+          ]
+        }
+      },
+      "advect": {
+        "r": {
+          "direction": [
+            5,
+            -19
+          ],
+          "amplitude": 19.647,
+          "period": 2.52
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "ember",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 17,
+      "speed": 31,
+      "life": 2.2,
+      "startSize": 13,
+      "angle": 82,
+      "angleVar": 18,
+      "alpha": 0.91,
+      "direction": "up",
+      "color": [
+        255,
+        252,
+        202
+      ],
+      "origins": [
+        [
+          332,
+          533
+        ],
+        [
+          340,
+          520
+        ],
+        [
+          353,
+          520
+        ],
+        [
+          350,
+          497
+        ],
+        [
+          343,
+          538
+        ]
+      ],
+      "density_pct": 63,
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

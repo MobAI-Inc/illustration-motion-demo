@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "image": "ep12_doyle_standoff_choice",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.493,
+        0.548
+      ],
+      "z": 1.127,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "ramp",
+        "curve": "ramp",
+        "start": 0,
+        "end": 3.92,
+        "hold": 0.53,
+        "uv": [
+          0.548,
+          0.445
+        ],
+        "z": 1.184,
+        "roll": 1.2,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "settle",
+        "start": 3.92,
+        "end": 8,
+        "hold": 1.6,
+        "uv": [
+          0.51,
+          0.493
+        ],
+        "z": 1.06,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            0.42,
+            1
+          ],
+          "amplitude": 5.05,
+          "period": 2.94,
+          "phase": 1,
+          "wave": [
+            0.014,
+            0.05
+          ]
+        },
+        "g": {
+          "direction": [
+            1,
+            -0.26
+          ],
+          "amplitude": 3.95,
+          "period": 3.03,
+          "phase": 0.3,
+          "wave": [
+            0,
+            0.012
+          ]
+        },
+        "b": {
+          "direction": [
+            0.8,
+            -1
+          ],
+          "amplitude": 5.87,
+          "period": 2.56,
+          "phase": 0.9,
+          "wave": [
+            0.012,
+            0.028
+          ]
+        }
+      },
+      "advect": {
+        "b": {
+          "direction": [
+            0.67,
+            -1
+          ],
+          "amplitude": 14,
+          "period": 2.46
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

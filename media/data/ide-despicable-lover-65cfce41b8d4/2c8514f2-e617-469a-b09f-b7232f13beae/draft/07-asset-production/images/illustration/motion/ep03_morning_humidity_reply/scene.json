@@ -1,0 +1,173 @@
+{
+  "v": 1,
+  "image": "ep03_morning_humidity_reply",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.519,
+        0.531
+      ],
+      "z": 1.12,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "float",
+        "start": 0,
+        "end": 5.23,
+        "hold": 0.44,
+        "uv": [
+          0.492,
+          0.403
+        ],
+        "z": 1.29,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "creep",
+        "start": 5.23,
+        "end": 8,
+        "hold": 1.38,
+        "uv": [
+          0.48,
+          0.369
+        ],
+        "z": 1.4,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.19
+          ],
+          "amplitude": 5.05,
+          "period": 3.18,
+          "phase": 0.12,
+          "wave": [
+            -0.002,
+            -0.009
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.97,
+            0.29
+          ],
+          "amplitude": 4.15,
+          "period": 3.29,
+          "phase": 0.84,
+          "wave": [
+            0.003,
+            -0.012
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.76,
+            0.4
+          ],
+          "amplitude": 3.65,
+          "period": 3.45,
+          "phase": 1.25,
+          "wave": [
+            0.005,
+            -0.006
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 32,
+      "speed": 17,
+      "life": 5.1,
+      "startSize": 18,
+      "angle": 73,
+      "angleVar": 22,
+      "alpha": 0.89,
+      "direction": "float",
+      "color": [
+        215,
+        178,
+        135
+      ],
+      "origins": [
+        [
+          562,
+          282
+        ],
+        [
+          595,
+          387
+        ],
+        [
+          632,
+          494
+        ],
+        [
+          541,
+          205
+        ],
+        [
+          490,
+          147
+        ],
+        [
+          170,
+          288
+        ],
+        [
+          117,
+          376
+        ],
+        [
+          77,
+          530
+        ],
+        [
+          117,
+          603
+        ],
+        [
+          150,
+          211
+        ],
+        [
+          654,
+          309
+        ],
+        [
+          578,
+          480
+        ]
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "layers": {
+    "overlay": true
+  },
+  "caption": null
+}

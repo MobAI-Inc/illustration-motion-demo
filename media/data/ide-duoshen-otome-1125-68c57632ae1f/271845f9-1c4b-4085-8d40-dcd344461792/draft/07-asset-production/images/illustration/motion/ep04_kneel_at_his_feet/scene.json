@@ -1,0 +1,166 @@
+{
+  "v": 1,
+  "image": "ep04_kneel_at_his_feet",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.499,
+        0.502
+      ],
+      "z": 1.013,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "settle",
+        "start": 0,
+        "end": 3.1,
+        "hold": 0.15,
+        "uv": [
+          0.531,
+          0.446
+        ],
+        "z": 1.16,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "ramp",
+        "start": 3.1,
+        "end": 8,
+        "hold": 1.48,
+        "uv": [
+          0.564,
+          0.386
+        ],
+        "z": 1.39,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.17
+          ],
+          "amplitude": 4.3,
+          "period": 3.35,
+          "phase": 0.32,
+          "wave": [
+            0.006,
+            0.021
+          ]
+        },
+        "g": {
+          "direction": [
+            1,
+            0.21
+          ],
+          "amplitude": 3.6,
+          "period": 3.55,
+          "phase": 1.3,
+          "wave": [
+            0.012,
+            0.014
+          ]
+        },
+        "b": {
+          "direction": [
+            0.75,
+            -0.35
+          ],
+          "amplitude": 3.2,
+          "period": 3.46,
+          "phase": 0.8,
+          "wave": [
+            0.01,
+            0.012
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 34,
+      "speed": 14,
+      "life": 5.2,
+      "startSize": 16,
+      "angle": 212,
+      "angleVar": 28,
+      "alpha": 0.9,
+      "direction": "down_left",
+      "color": [
+        255,
+        248,
+        228
+      ],
+      "origins": [
+        [
+          678,
+          208
+        ],
+        [
+          662,
+          286
+        ],
+        [
+          682,
+          395
+        ],
+        [
+          633,
+          144
+        ],
+        [
+          381,
+          319
+        ],
+        [
+          361,
+          256
+        ],
+        [
+          299,
+          209
+        ],
+        [
+          266,
+          306
+        ],
+        [
+          213,
+          335
+        ],
+        [
+          197,
+          244
+        ]
+      ],
+      "intensity": "medium",
+      "density_pct": 65
+    }
+  ],
+  "caption": null
+}

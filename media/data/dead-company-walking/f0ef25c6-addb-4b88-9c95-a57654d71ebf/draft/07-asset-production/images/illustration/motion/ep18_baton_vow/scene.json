@@ -1,0 +1,104 @@
+{
+  "v": 1,
+  "image": "ep18_baton_vow",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.534,
+        0.51
+      ],
+      "z": 1.116,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "creep",
+        "start": 0,
+        "end": 5.92,
+        "hold": 0.62,
+        "uv": [
+          0.502,
+          0.426
+        ],
+        "z": 1.182,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "float",
+        "start": 5.92,
+        "end": 8,
+        "hold": 0.91,
+        "uv": [
+          0.496,
+          0.424
+        ],
+        "z": 1.199,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            -0.08
+          ],
+          "amplitude": 4.48,
+          "period": 3.56,
+          "phase": 0.72,
+          "wave": [
+            0.002,
+            0.006
+          ]
+        },
+        "g": {
+          "direction": [
+            0.61,
+            -1
+          ],
+          "amplitude": 3.47,
+          "period": 3.39,
+          "phase": 1.9,
+          "wave": [
+            -0.004,
+            0.004
+          ]
+        },
+        "b": {
+          "direction": [
+            1,
+            0.3
+          ],
+          "amplitude": 3.15,
+          "period": 3.23,
+          "phase": 0.55,
+          "wave": [
+            0.009,
+            0.011
+          ]
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "image": "ep09_knot_promise_fingers",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.507,
+        0.535
+      ],
+      "z": 1.133,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "rack",
+        "curve": "float",
+        "start": 0,
+        "end": 4.9,
+        "hold": 0.4,
+        "uv": [
+          0.49,
+          0.443
+        ],
+        "z": 1.21,
+        "roll": 0,
+        "rack": 1
+      },
+      {
+        "shot": "drift",
+        "curve": "settle",
+        "start": 4.9,
+        "end": 8,
+        "hold": 1.95,
+        "uv": [
+          0.484,
+          0.429
+        ],
+        "z": 1.245,
+        "roll": 0,
+        "rack": 1
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "rack_blur"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            0.1
+          ],
+          "amplitude": 4.4,
+          "period": 3.2,
+          "phase": 0.12,
+          "wave": [
+            0,
+            0.016
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.23
+          ],
+          "amplitude": 3.7,
+          "period": 3.46,
+          "phase": 1.5,
+          "wave": [
+            0.006,
+            0.009
+          ]
+        },
+        "b": {
+          "direction": [
+            0.5,
+            -1
+          ],
+          "amplitude": 3.2,
+          "period": 3.57,
+          "phase": 0.5,
+          "wave": [
+            0.009,
+            0.014
+          ]
+        }
+      },
+      "rack": {
+        "from": [
+          343,
+          416,
+          242,
+          149
+        ],
+        "to": [
+          331,
+          857,
+          174,
+          121
+        ],
+        "radius": 1.35
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

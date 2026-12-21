@@ -1,0 +1,5 @@
+{"v":1,"image":"wr_pharma_branch_basement_lab","size":[720,1280],
+"flow":{"consts":{"flicker":{"factor":0.26},"fog":{"factor":0.088,"bandY":0.62,"bandH":0.19,"speed":0.61},"tint":[0.85,0.93,1,1],"vignette":0.14}},
+"particles":[
+{"layer":"back","preset":"dust","totalParticles":26,"speed":33,"life":7.3,"startSize":9,"angle":258,"angleVar":27,"alpha":0.65,"direction":"down","color":[221,230,235],"origins":[[68,272],[133,406],[188,192],[227,351],[312,257],[360,339],[409,296],[476,364],[516,206],[599,298],[673,432],[166,551],[434,531],[567,655],[278,696]]},
+{"layer":"back","preset":"dust","totalParticles":8,"speed":19,"life":5,"startSize":11,"angle":165,"angleVar":39,"alpha":0.48,"direction":"drift","color":[212,208,199],"origins":[[589,883],[391,814],[148,782],[289,938],[664,714],[461,756]]}]}

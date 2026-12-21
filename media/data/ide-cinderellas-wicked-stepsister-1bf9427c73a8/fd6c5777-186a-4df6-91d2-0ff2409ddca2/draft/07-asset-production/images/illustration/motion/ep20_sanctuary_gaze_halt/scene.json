@@ -1,0 +1,170 @@
+{
+  "v": 1,
+  "image": "ep20_sanctuary_gaze_halt",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.509,
+        0.523
+      ],
+      "z": 1.062,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 0,
+        "end": 8,
+        "hold": 2.34,
+        "uv": [
+          0.484,
+          0.369
+        ],
+        "z": 1.408,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            -0.32
+          ],
+          "amplitude": 4.85,
+          "period": 3.32,
+          "phase": 0.16,
+          "wave": [
+            0.004,
+            -0.012
+          ]
+        },
+        "g": {
+          "direction": [
+            1,
+            0.13
+          ],
+          "amplitude": 3.78,
+          "period": 3.49,
+          "phase": 1.22,
+          "wave": [
+            0.006,
+            -0.006
+          ]
+        },
+        "b": {
+          "direction": [
+            0.96,
+            -0.21
+          ],
+          "amplitude": 4.28,
+          "period": 3.45,
+          "phase": 0.84,
+          "wave": [
+            0.003,
+            -0.007
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "snow",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 39,
+      "speed": 36,
+      "life": 5.2,
+      "startSize": 10,
+      "angle": 254,
+      "angleVar": 12,
+      "alpha": 0.86,
+      "direction": "down_left",
+      "color": [
+        237,
+        243,
+        246
+      ],
+      "origins": [
+        [
+          675,
+          65
+        ],
+        [
+          653,
+          117
+        ],
+        [
+          630,
+          146
+        ],
+        [
+          689,
+          193
+        ],
+        [
+          601,
+          237
+        ],
+        [
+          637,
+          301
+        ],
+        [
+          703,
+          343
+        ],
+        [
+          617,
+          360
+        ],
+        [
+          654,
+          403
+        ],
+        [
+          694,
+          456
+        ],
+        [
+          617,
+          504
+        ],
+        [
+          663,
+          543
+        ],
+        [
+          703,
+          588
+        ],
+        [
+          647,
+          215
+        ],
+        [
+          682,
+          275
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

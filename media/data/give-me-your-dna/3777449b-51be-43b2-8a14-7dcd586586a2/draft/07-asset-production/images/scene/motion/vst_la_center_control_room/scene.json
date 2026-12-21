@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "image": "vst_la_center_control_room",
+ "size": [720, 1280],
+ "flow": {
+  "consts": {
+   "flicker": {
+    "factor": 0.29
+   },
+   "fog": {
+    "factor": 0.095,
+    "bandY": 0.565,
+    "bandH": 0.155,
+    "speed": 0.7
+   },
+   "tint": [
+    0.39,
+    0.79,
+    1,
+    1
+   ],
+   "vignette": 0.31
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 34,
+   "speed": 18,
+   "life": 9,
+   "startSize": 8,
+   "angle": 148,
+   "angleVar": 32,
+   "alpha": 0.73,
+   "direction": "drift",
+   "color": [
+    150,
+    224,
+    255
+   ],
+   "origins": [
+    [52, 235],
+    [216, 212],
+    [347, 342],
+    [522, 209],
+    [662, 388],
+    [236, 425],
+    [170, 634],
+    [571, 720],
+    [430, 762],
+    [674, 815],
+    [335, 939],
+    [135, 794],
+    [530, 520],
+    [410, 270]
+   ]
+  }
+ ]
+}

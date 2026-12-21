@@ -1,0 +1,133 @@
+{
+  "v": 1,
+  "image": "ep13_door_vigil",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.432,
+        0.422
+      ],
+      "z": 1.25,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "drift",
+        "curve": "float",
+        "end": 8,
+        "hold": 2.62,
+        "uv": [
+          0.558,
+          0.374
+        ],
+        "z": 1.4,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            3.96,
+            0.55
+          ],
+          "amplitude": 4,
+          "period": 3.51,
+          "phase": 0.9,
+          "wave": [
+            0.005,
+            0.014
+          ]
+        },
+        "g": {
+          "direction": [
+            3.05,
+            -0.89
+          ],
+          "amplitude": 3.18,
+          "period": 3.6,
+          "phase": 0.13,
+          "wave": [
+            0.004,
+            0.007
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 22,
+      "speed": 10,
+      "life": 5.7,
+      "startSize": 17,
+      "angle": 122,
+      "angleVar": 30,
+      "alpha": 0.81,
+      "direction": "float",
+      "color": [
+        254,
+        236,
+        160
+      ],
+      "origins": [
+        [
+          83,
+          403
+        ],
+        [
+          95,
+          350
+        ],
+        [
+          52,
+          370
+        ],
+        [
+          94,
+          266
+        ],
+        [
+          137,
+          205
+        ],
+        [
+          180,
+          182
+        ],
+        [
+          209,
+          151
+        ],
+        [
+          138,
+          273
+        ],
+        [
+          79,
+          313
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

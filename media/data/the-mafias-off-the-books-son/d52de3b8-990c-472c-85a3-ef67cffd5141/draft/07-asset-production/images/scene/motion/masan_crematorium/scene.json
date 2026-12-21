@@ -1,0 +1,129 @@
+{
+ "v": 1,
+ "image": "masan_crematorium",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "fog": {
+    "factor": 0.31,
+    "bandY": 0.509,
+    "bandH": 0.095,
+    "speed": 0.83
+   },
+   "tint": [
+    0.79,
+    0.86,
+    0.92,
+    1
+   ],
+   "vignette": 0.08
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "smoke",
+   "origins": [
+    [
+     109,
+     169
+    ],
+    [
+     114,
+     164
+    ],
+    [
+     119,
+     161
+    ],
+    [
+     130,
+     151
+    ]
+   ],
+   "totalParticles": 28,
+   "speed": 59,
+   "life": 5.8,
+   "startSize": 36,
+   "angle": 32,
+   "angleVar": 9,
+   "alpha": 0.37,
+   "direction": "up",
+   "color": [
+    204,
+    209,
+    214
+   ]
+  },
+  {
+   "layer": "back",
+   "preset": "dust",
+   "origins": [
+    [
+     16,
+     372
+    ],
+    [
+     53,
+     535
+    ],
+    [
+     120,
+     477
+    ],
+    [
+     200,
+     592
+    ],
+    [
+     305,
+     718
+    ],
+    [
+     377,
+     642
+    ],
+    [
+     455,
+     704
+    ],
+    [
+     513,
+     585
+    ],
+    [
+     588,
+     653
+    ],
+    [
+     43,
+     746
+    ],
+    [
+     165,
+     780
+    ],
+    [
+     314,
+     823
+    ]
+   ],
+   "totalParticles": 21,
+   "speed": 52,
+   "life": 5,
+   "startSize": 6,
+   "angle": 12,
+   "angleVar": 17,
+   "alpha": 0.53,
+   "direction": "drift",
+   "color": [
+    214,
+    226,
+    230
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"v":1,"image":"red_dragon_cavern","size":[720,1280],"flow":{"consts":{"fog":{"factor":0.27,"bandY":0.622,"bandH":0.205,"speed":0.73},"tint":[0.71,0.83,0.92,1]}},"particles":[{"preset":"dust","layer":"back","direction":"drift","totalParticles":33,"speed":35,"life":6.7,"startSize":8.2,"angle":158,"angleVar":25,"alpha":0.72,"color":[212,235,246]}]}

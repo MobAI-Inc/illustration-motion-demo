@@ -1,0 +1,129 @@
+{
+  "v": 1,
+  "image": "ep10_noah_terrace_call",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.52593,
+        0.46944
+      ],
+      "z": 1.11,
+      "roll": 0.6,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "snap",
+        "curve": "snap",
+        "start": 0,
+        "end": 1.9,
+        "hold": 0.79,
+        "uv": [
+          0.46173,
+          0.40972
+        ],
+        "z": 1.28,
+        "roll": -0.8,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 1.9,
+        "end": 8,
+        "hold": 1.75,
+        "uv": [
+          0.42716,
+          0.35694
+        ],
+        "z": 1.5,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 0,
+    "modules": [
+      "flow",
+      "rain",
+      "lightning"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.35
+          ],
+          "amplitude": 6.15,
+          "period": 2.54,
+          "phase": 0.77,
+          "wave": [
+            0.009,
+            -0.024
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.9,
+            0.29
+          ],
+          "amplitude": 5.7,
+          "period": 2.88,
+          "phase": 2.1,
+          "wave": [
+            0.015,
+            -0.017
+          ]
+        },
+        "b": {
+          "direction": [
+            -1,
+            0.15
+          ],
+          "amplitude": 4.35,
+          "period": 3.1,
+          "phase": 0.14,
+          "wave": [
+            0.011,
+            -0.013
+          ]
+        }
+      },
+      "rain": {
+        "speed": 602,
+        "angle": 242,
+        "color": [
+          183,
+          212,
+          239
+        ],
+        "factor": 0.43
+      },
+      "lightning": {
+        "trigger_at": 0.34,
+        "duration": 0.7,
+        "echoDelay": 0.42,
+        "echoGain": 0.52,
+        "color": [
+          176,
+          228,
+          255
+        ],
+        "factor": 0.164
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

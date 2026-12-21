@@ -1,0 +1,113 @@
+{
+  "v": 1,
+  "image": "ep21_heart_crystal_kiss",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.54,
+        0.46
+      ],
+      "z": 1.14,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "creep",
+        "end": 8,
+        "hold": 2.25,
+        "uv": [
+          0.615,
+          0.397
+        ],
+        "z": 1.47,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -0.95,
+            0.27
+          ],
+          "amplitude": 4.2,
+          "period": 3.6,
+          "phase": 0.9,
+          "wave": [
+            0.005,
+            0.013
+          ]
+        },
+        "g": {
+          "direction": [
+            0.42,
+            1
+          ],
+          "amplitude": 3.55,
+          "period": 3.46,
+          "phase": 2.1,
+          "wave": [
+            0.009,
+            0.006
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "magic",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 12,
+      "speed": 19,
+      "life": 2.2,
+      "startSize": 16,
+      "angle": 69,
+      "angleVar": 28,
+      "alpha": 0.92,
+      "direction": "up",
+      "color": [
+        246,
+        78,
+        82
+      ],
+      "origins": [
+        [
+          518,
+          475
+        ],
+        [
+          547,
+          467
+        ],
+        [
+          568,
+          475
+        ],
+        [
+          581,
+          490
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

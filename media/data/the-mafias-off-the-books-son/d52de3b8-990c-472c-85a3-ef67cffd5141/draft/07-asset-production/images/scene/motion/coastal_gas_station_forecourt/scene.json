@@ -1,0 +1,90 @@
+{
+ "v": 1,
+ "image": "coastal_gas_station_forecourt",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "fog": {
+    "bandY": 0.518,
+    "bandH": 0.17,
+    "speed": 1.65,
+    "factor": 0.31
+   },
+   "flicker": {
+    "factor": 0.29
+   },
+   "tint": [
+    0.72,
+    0.85,
+    1,
+    0.91
+   ],
+   "vignette": 0.14
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "smoke",
+   "totalParticles": 17,
+   "speed": 63,
+   "life": 6,
+   "startSize": 57,
+   "angle": 171,
+   "angleVar": 8,
+   "alpha": 0.12,
+   "direction": "drift",
+   "color": [
+    164,
+    192,
+    219
+   ],
+   "origins": [
+    [
+     674,
+     656
+    ],
+    [
+     559,
+     706
+    ],
+    [
+     413,
+     627
+    ],
+    [
+     310,
+     685
+    ],
+    [
+     688,
+     575
+    ],
+    [
+     494,
+     582
+    ]
+   ]
+  },
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 24,
+   "speed": 80,
+   "life": 5,
+   "startSize": 7,
+   "angle": 186,
+   "angleVar": 14,
+   "alpha": 0.52,
+   "direction": "drift",
+   "color": [
+    198,
+    222,
+    244
+   ]
+  }
+ ]
+}

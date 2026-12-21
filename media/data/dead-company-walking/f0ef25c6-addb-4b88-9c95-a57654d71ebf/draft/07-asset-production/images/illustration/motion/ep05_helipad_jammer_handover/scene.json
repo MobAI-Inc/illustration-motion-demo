@@ -1,0 +1,135 @@
+{
+  "v": 1,
+  "image": "ep05_helipad_jammer_handover",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.49,
+        0.493
+      ],
+      "z": 1.19,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "settle",
+        "end": 3.25,
+        "hold": 0.54,
+        "uv": [
+          0.523,
+          0.461
+        ],
+        "z": 1.32,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      },
+      {
+        "shot": "pan",
+        "curve": "float",
+        "end": 8,
+        "hold": 1.65,
+        "uv": [
+          0.594,
+          0.445
+        ],
+        "z": 1.43,
+        "roll": 0,
+        "rack": 0,
+        "start": 3.25
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "god_rays",
+      "rain"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -0.6,
+            -1
+          ],
+          "amplitude": 6.26,
+          "period": 2.56,
+          "phase": 0.6,
+          "wave": [
+            0.024,
+            -0.009
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.4
+          ],
+          "amplitude": 5.58,
+          "period": 2.84,
+          "phase": 1.2,
+          "wave": [
+            0.008,
+            0.016
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.88,
+            0.34
+          ],
+          "amplitude": 5.5,
+          "period": 3.12,
+          "phase": 2.2,
+          "wave": [
+            -0.01,
+            0.013
+          ]
+        }
+      },
+      "rays": {
+        "origin": [
+          619,
+          64
+        ],
+        "direction": [
+          -0.59,
+          1
+        ],
+        "width": 119,
+        "length": 644,
+        "period": 4.65,
+        "color": [
+          215,
+          231,
+          233
+        ],
+        "factor": 0.24
+      },
+      "rain": {
+        "angle": 237,
+        "speed": 341,
+        "color": [
+          207,
+          223,
+          233
+        ],
+        "factor": 0.22
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

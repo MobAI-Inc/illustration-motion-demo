@@ -1,0 +1,179 @@
+{
+  "v": 1,
+  "image": "ep03_peptide_polarity",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.472,
+        0.427
+      ],
+      "z": 1.206,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "settle",
+        "start": 0,
+        "end": 3.55,
+        "hold": 0.74,
+        "focus": "冷静侧脸",
+        "cue": "展开光谱",
+        "uv": [
+          0.427,
+          0.406
+        ],
+        "z": 1.24,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "dutch",
+        "curve": "creep",
+        "start": 3.55,
+        "end": 8,
+        "hold": 1.1,
+        "focus": "琥珀尖峰",
+        "cue": "低于百分之三",
+        "uv": [
+          0.392,
+          0.39
+        ],
+        "z": 1.366,
+        "roll": 1.55,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.26
+          ],
+          "amplitude": 4.2,
+          "period": 3.36,
+          "phase": 0.3,
+          "wave": [
+            0.009,
+            0.021
+          ]
+        },
+        "g": {
+          "direction": [
+            0.28,
+            1
+          ],
+          "amplitude": 3.1,
+          "period": 3.53,
+          "phase": 1.6,
+          "wave": [
+            0.012,
+            -0.006
+          ]
+        },
+        "b": {
+          "direction": [
+            1,
+            0.12
+          ],
+          "amplitude": 3.7,
+          "period": 3.46,
+          "phase": 2.2,
+          "wave": [
+            0,
+            0.017
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "ember",
+      "totalParticles": 22,
+      "speed": 22,
+      "life": 2.45,
+      "startSize": 15,
+      "angle": 47,
+      "angleVar": 12,
+      "alpha": 0.9,
+      "direction": "up",
+      "color": [
+        255,
+        159,
+        53
+      ],
+      "origins": [
+        [
+          109,
+          505
+        ],
+        [
+          127,
+          518
+        ],
+        [
+          99,
+          518
+        ]
+      ]
+    },
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "firefly",
+      "totalParticles": 34,
+      "speed": 16,
+      "life": 4,
+      "startSize": 18,
+      "angle": 118,
+      "angleVar": 28,
+      "alpha": 0.78,
+      "direction": "up",
+      "color": [
+        106,
+        184,
+        255
+      ],
+      "origins": [
+        [
+          187,
+          551
+        ],
+        [
+          230,
+          526
+        ],
+        [
+          282,
+          551
+        ],
+        [
+          303,
+          602
+        ],
+        [
+          268,
+          634
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

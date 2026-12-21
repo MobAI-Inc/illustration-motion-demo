@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "image": "ep18_hidden_ember_hem",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.398,
+        0.629
+      ],
+      "z": 1.43,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "ramp",
+        "end": 4.67,
+        "hold": 0.54,
+        "uv": [
+          0.379,
+          0.367
+        ],
+        "z": 1.46,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "float",
+        "end": 8,
+        "hold": 1.5,
+        "uv": [
+          0.354,
+          0.321
+        ],
+        "z": 1.61,
+        "roll": 0,
+        "rack": 0,
+        "start": 4.67
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "fog"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            4.255,
+            0.904
+          ],
+          "amplitude": 4.35,
+          "period": 3.18,
+          "phase": 0.45,
+          "wave": [
+            0.003,
+            -0.026
+          ]
+        },
+        "g": {
+          "direction": [
+            3.48,
+            -0.998
+          ],
+          "amplitude": 3.62,
+          "period": 3.47,
+          "phase": 1.28,
+          "wave": [
+            -0.018,
+            -0.007
+          ]
+        },
+        "b": {
+          "direction": [
+            3.232,
+            -0.34
+          ],
+          "amplitude": 3.25,
+          "period": 3.58,
+          "phase": 2.32,
+          "wave": [
+            0.002,
+            -0.012
+          ]
+        }
+      },
+      "fog": {
+        "speed": 8,
+        "angle": 167,
+        "color": [
+          123,
+          157,
+          198
+        ],
+        "factor": 0.13,
+        "scale": 147
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

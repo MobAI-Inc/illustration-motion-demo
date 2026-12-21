@@ -1,0 +1,153 @@
+{
+  "v": 1,
+  "image": "ep09_loose_hemp_knot",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.51,
+        0.416
+      ],
+      "z": 1.23,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "settle",
+        "start": 0,
+        "end": 5.55,
+        "hold": 0.88,
+        "uv": [
+          0.464,
+          0.529
+        ],
+        "z": 1.274,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "float",
+        "start": 5.55,
+        "end": 8,
+        "hold": 0.65,
+        "uv": [
+          0.483,
+          0.503
+        ],
+        "z": 1.09,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            0.98,
+            -0.19
+          ],
+          "amplitude": 4.2,
+          "period": 3.32,
+          "phase": 0.32,
+          "wave": [
+            0,
+            0.021
+          ]
+        },
+        "g": {
+          "direction": [
+            0.96,
+            -0.28
+          ],
+          "amplitude": 3.48,
+          "period": 3.56,
+          "phase": 0.61,
+          "wave": [
+            0.008,
+            0.011
+          ]
+        },
+        "b": {
+          "direction": [
+            0.22,
+            -1
+          ],
+          "amplitude": 3.1,
+          "period": 3.44,
+          "phase": 2.3,
+          "wave": [
+            0.012,
+            0.009
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 17,
+      "speed": 10,
+      "life": 4.3,
+      "startSize": 12,
+      "angle": 72,
+      "angleVar": 27,
+      "alpha": 0.76,
+      "direction": "float",
+      "color": [
+        124,
+        123,
+        103
+      ],
+      "origins": [
+        [
+          379,
+          679
+        ],
+        [
+          405,
+          613
+        ],
+        [
+          436,
+          708
+        ],
+        [
+          343,
+          649
+        ],
+        [
+          457,
+          658
+        ],
+        [
+          398,
+          560
+        ],
+        [
+          368,
+          510
+        ]
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

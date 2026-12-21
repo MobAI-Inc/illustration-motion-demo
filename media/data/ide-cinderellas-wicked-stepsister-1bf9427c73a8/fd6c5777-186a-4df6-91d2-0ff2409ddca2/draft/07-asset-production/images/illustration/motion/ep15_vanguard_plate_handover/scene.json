@@ -1,0 +1,149 @@
+{
+  "v": 1,
+  "image": "ep15_vanguard_plate_handover",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.49,
+        0.472
+      ],
+      "z": 1.14,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "snap",
+        "curve": "snap",
+        "start": 0,
+        "end": 1.96,
+        "hold": 0.92,
+        "uv": [
+          0.528,
+          0.533
+        ],
+        "z": 1.24,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "float",
+        "start": 1.96,
+        "end": 8,
+        "hold": 1.74,
+        "uv": [
+          0.515,
+          0.453
+        ],
+        "z": 1.13,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.24
+          ],
+          "amplitude": 4.85,
+          "period": 3.04,
+          "phase": 0.45,
+          "wave": [
+            -0.004,
+            0.018
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.11
+          ],
+          "amplitude": 4.1,
+          "period": 3.28,
+          "phase": 1.4,
+          "wave": [
+            0,
+            0.008
+          ]
+        },
+        "b": {
+          "direction": [
+            -1,
+            -0.18
+          ],
+          "amplitude": 3.9,
+          "period": 3.38,
+          "phase": 0.35,
+          "wave": [
+            0.009,
+            0.01
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 16,
+      "speed": 9,
+      "life": 4.2,
+      "startSize": 15,
+      "angle": 198,
+      "angleVar": 22,
+      "alpha": 0.82,
+      "direction": "float",
+      "origins": [
+        [
+          309,
+          594
+        ],
+        [
+          354,
+          645
+        ],
+        [
+          384,
+          702
+        ],
+        [
+          344,
+          502
+        ],
+        [
+          299,
+          674
+        ],
+        [
+          374,
+          555
+        ]
+      ],
+      "color": [
+        246,
+        244,
+        222
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

@@ -1,0 +1,174 @@
+{
+  "v": 1,
+  "image": "ep01_blood_on_pearls",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.53,
+        0.42
+      ],
+      "z": 1.48,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "settle",
+        "start": 0,
+        "end": 3.1,
+        "hold": 0.6,
+        "uv": [
+          0.56,
+          0.466
+        ],
+        "z": 1.61,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "float",
+        "start": 3.1,
+        "end": 8,
+        "hold": 1.25,
+        "uv": [
+          0.505,
+          0.49
+        ],
+        "z": 1.09,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 0,
+    "modules": [
+      "flow",
+      "fog"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -4.8,
+            0.9
+          ],
+          "amplitude": 4.884,
+          "period": 3.27,
+          "wave": [
+            0,
+            0.009
+          ],
+          "phase": 0
+        },
+        "g": {
+          "direction": [
+            -3.9,
+            0.35
+          ],
+          "amplitude": 3.916,
+          "period": 3.48,
+          "wave": [
+            0.003,
+            0.021
+          ],
+          "phase": 1.1
+        },
+        "b": {
+          "direction": [
+            -3.4,
+            -1.1
+          ],
+          "amplitude": 3.574,
+          "period": 3.18,
+          "wave": [
+            0.008,
+            0.003
+          ],
+          "phase": 2
+        }
+      },
+      "fog": {
+        "speed": 32,
+        "angle": 174,
+        "color": [
+          156,
+          183,
+          206
+        ],
+        "factor": 0.34,
+        "scale": 104
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "ember",
+      "totalParticles": 34,
+      "speed": 45,
+      "life": 3.2,
+      "startSize": 16,
+      "angle": 68,
+      "angleVar": 21,
+      "alpha": 0.83,
+      "direction": "up",
+      "color": [
+        255,
+        155,
+        64
+      ],
+      "origins": [
+        [
+          35,
+          325
+        ],
+        [
+          576,
+          231
+        ]
+      ],
+      "renderer": "ParticleSystem2D",
+      "intensity": "medium"
+    },
+    {
+      "preset": "firefly",
+      "totalParticles": 16,
+      "speed": 12,
+      "life": 5,
+      "startSize": 16,
+      "angle": 135,
+      "angleVar": 35,
+      "alpha": 0.74,
+      "direction": "float",
+      "color": [
+        140,
+        197,
+        223
+      ],
+      "origins": [
+        [
+          38,
+          374
+        ],
+        [
+          657,
+          373
+        ]
+      ],
+      "renderer": "ParticleSystem2D",
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

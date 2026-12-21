@@ -1,0 +1,93 @@
+{
+ "v": 1,
+ "image": "hoewon_funeral_hall_reception",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "rays": {
+    "originX": 0,
+    "slope": -0.44,
+    "factor": 0.144
+   },
+   "tint": [
+    0.8,
+    0.9,
+    1,
+    1
+   ],
+   "vignette": 0.09
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 34,
+   "speed": 17,
+   "life": 8.6,
+   "startSize": 8.5,
+   "angle": 325,
+   "angleVar": 46,
+   "alpha": 0.69,
+   "direction": "drift",
+   "color": [
+    232,
+    241,
+    254
+   ],
+   "origins": [
+    [
+     34,
+     359
+    ],
+    [
+     84,
+     450
+    ],
+    [
+     111,
+     582
+    ],
+    [
+     40,
+     665
+    ],
+    [
+     152,
+     749
+    ],
+    [
+     76,
+     751
+    ],
+    [
+     218,
+     391
+    ],
+    [
+     204,
+     638
+    ],
+    [
+     291,
+     806
+    ],
+    [
+     272,
+     507
+    ],
+    [
+     16,
+     499
+    ],
+    [
+     109,
+     254
+    ]
+   ]
+  }
+ ]
+}

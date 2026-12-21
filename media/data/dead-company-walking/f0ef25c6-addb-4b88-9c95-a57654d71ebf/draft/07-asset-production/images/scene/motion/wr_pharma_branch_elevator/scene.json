@@ -1,0 +1,5 @@
+{"v":1,"image":"wr_pharma_branch_elevator","size":[720,1280],
+"flow":{"consts":{"tint":[0.95,0.98,1,1],"vignette":0.07}},
+"particles":[
+{"layer":"back","preset":"dust","totalParticles":20,"speed":21,"life":5.7,"startSize":8,"angle":285,"angleVar":35,"alpha":0.61,"direction":"down","color":[223,239,250],"origins":[[42,270],[100,319],[147,221],[204,310],[296,254],[409,269],[500,239],[578,344],[658,260],[69,486],[176,556],[486,505],[571,634],[251,426]]},
+{"layer":"back","preset":"dust","totalParticles":12,"speed":28,"life":4.6,"startSize":9,"angle":101,"angleVar":50,"alpha":0.7,"direction":"up","color":[255,230,187],"origins":[[313,1006],[397,973],[345,881],[376,817],[329,712],[389,638],[357,552],[374,454],[316,936]]}]}

@@ -1,0 +1,171 @@
+{
+  "v": 1,
+  "image": "ep13_ouroboros_eye",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.413,
+        0.449
+      ],
+      "z": 1.29,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "settle",
+        "end": 3.05,
+        "hold": 0.42,
+        "uv": [
+          0.601,
+          0.559
+        ],
+        "z": 1.43,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "end": 8,
+        "hold": 1.86,
+        "uv": [
+          0.618,
+          0.565
+        ],
+        "z": 1.52,
+        "roll": 0,
+        "rack": 0,
+        "start": 3.05
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            3.91,
+            1.13
+          ],
+          "amplitude": 4.07,
+          "period": 3.44,
+          "phase": 1.25,
+          "wave": [
+            0.005,
+            0.01
+          ]
+        },
+        "g": {
+          "direction": [
+            -3.25,
+            0.5
+          ],
+          "amplitude": 3.29,
+          "period": 3.55,
+          "phase": 0.82,
+          "wave": [
+            0.009,
+            0.003
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "spark_burst",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 8,
+      "speed": 8,
+      "life": 0.51,
+      "startSize": 18,
+      "angle": 92,
+      "angleVar": 175,
+      "alpha": 0.94,
+      "direction": "float",
+      "color": [
+        235,
+        42,
+        39
+      ],
+      "origins": [
+        [
+          510,
+          782
+        ]
+      ],
+      "trigger_at": 2.65
+    },
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 17,
+      "speed": 14,
+      "life": 4.7,
+      "startSize": 13,
+      "angle": 97,
+      "angleVar": 17,
+      "alpha": 0.8,
+      "direction": "up",
+      "color": [
+        254,
+        248,
+        157
+      ],
+      "origins": [
+        [
+          68,
+          603
+        ],
+        [
+          91,
+          529
+        ],
+        [
+          45,
+          562
+        ],
+        [
+          68,
+          458
+        ],
+        [
+          87,
+          424
+        ],
+        [
+          669,
+          577
+        ],
+        [
+          693,
+          596
+        ],
+        [
+          673,
+          505
+        ],
+        [
+          701,
+          632
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

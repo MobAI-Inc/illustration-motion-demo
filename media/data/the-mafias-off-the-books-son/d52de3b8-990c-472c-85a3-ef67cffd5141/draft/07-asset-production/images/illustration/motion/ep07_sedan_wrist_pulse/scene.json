@@ -1,0 +1,110 @@
+{
+  "v": 1,
+  "image": "ep07_sedan_wrist_pulse",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.51556,
+        0.5275
+      ],
+      "z": 1.23,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "settle",
+        "start": 0,
+        "end": 2.8,
+        "hold": 0.35,
+        "uv": [
+          0.50444,
+          0.445
+        ],
+        "z": 1.15,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "dutch",
+        "curve": "creep",
+        "start": 2.8,
+        "end": 8,
+        "hold": 1.55,
+        "uv": [
+          0.49556,
+          0.41125
+        ],
+        "z": 1.27,
+        "roll": -1.05,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect",
+      "lightning"
+    ],
+    "consts": {
+      "displace": {
+        "b": {
+          "direction": [
+            -1,
+            0.31
+          ],
+          "amplitude": 4.15,
+          "period": 3.22,
+          "phase": 0.32,
+          "wave": [
+            0.011,
+            0.018
+          ]
+        }
+      },
+      "advect": {
+        "r": {
+          "direction": [
+            -2,
+            18
+          ],
+          "amplitude": 18.111,
+          "period": 2.48
+        },
+        "g": {
+          "direction": [
+            -1,
+            22
+          ],
+          "amplitude": 22.023,
+          "period": 2.96
+        }
+      },
+      "lightning": {
+        "trigger_at": 1.2,
+        "duration": 0.64,
+        "echoDelay": 0.28,
+        "echoGain": 0.55,
+        "color": [
+          235,
+          51,
+          78
+        ],
+        "factor": 0.255
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

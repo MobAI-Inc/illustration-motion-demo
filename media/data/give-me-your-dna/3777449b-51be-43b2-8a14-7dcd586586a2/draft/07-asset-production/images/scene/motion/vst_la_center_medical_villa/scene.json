@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "image": "vst_la_center_medical_villa",
+ "size": [720, 1280],
+ "flow": {
+  "consts": {
+   "flicker": {
+    "factor": 0.25
+   },
+   "tint": [
+    1,
+    0.79,
+    0.58,
+    1
+   ],
+   "vignette": 0.24
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 26,
+   "speed": 16,
+   "life": 10,
+   "startSize": 10,
+   "angle": 66,
+   "angleVar": 38,
+   "alpha": 0.71,
+   "direction": "drift",
+   "color": [
+    255,
+    222,
+    179
+   ]
+  },
+  {
+   "layer": "front",
+   "preset": "dust",
+   "totalParticles": 4,
+   "speed": 22,
+   "life": 8,
+   "startSize": 13,
+   "angle": 96,
+   "angleVar": 14,
+   "alpha": 0.47,
+   "direction": "drift",
+   "color": [
+    255,
+    236,
+    210
+   ]
+  }
+ ]
+}

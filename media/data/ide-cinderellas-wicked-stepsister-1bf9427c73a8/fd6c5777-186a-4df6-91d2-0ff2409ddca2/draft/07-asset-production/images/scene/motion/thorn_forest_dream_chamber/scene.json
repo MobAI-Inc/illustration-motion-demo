@@ -1,0 +1,5 @@
+{"v":1,"image":"thorn_forest_dream_chamber","size":[720,1280],
+"flow":{"consts":{"rays":{"factor":0.31,"originX":0.98,"slope":0.42},"fog":{"factor":0.53,"bandY":0.812,"bandH":0.178,"speed":0.88},"flicker":{"factor":0.73},"tint":[0.75,0.84,1,1],"vignette":0.35}},
+"particles":[
+{"layer":"back","preset":"magic","totalParticles":31,"speed":29,"life":6.7,"startSize":11,"angle":146,"angleVar":29,"alpha":0.69,"direction":"drift","color":[182,213,255],"origins":[[702,298],[637,411],[682,523],[611,680],[650,832],[561,895],[501,979],[392,931],[275,1018],[169,947]]},
+{"layer":"back","preset":"smoke","totalParticles":18,"speed":42,"life":6,"startSize":108,"angle":171,"angleVar":11,"alpha":0.16,"direction":"drift","color":[217,224,244],"origins":[[708,935],[625,1074],[512,985],[366,1084],[246,975],[136,1040]]}]}

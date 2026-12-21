@@ -1,0 +1,1 @@
+{"v":1,"image":"rutherford_estate_dungeon","size":[720,1280],"flow":{"consts":{"flicker":{"factor":0.73},"tint":[1,0.76,0.48,1],"vignette":0.115}},"particles":[{"layer":"back","preset":"dust","totalParticles":29,"speed":12,"life":8,"startSize":9,"angle":93,"angleVar":56,"alpha":0.74,"direction":"drift","color":[251,205,143]}]}

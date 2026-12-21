@@ -1,0 +1,190 @@
+{
+  "v": 1,
+  "image": "ep03_cortisol_curve",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.49,
+        0.423
+      ],
+      "z": 1.26,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "shake",
+        "curve": "burst",
+        "start": 0,
+        "end": 2.45,
+        "hold": 0.75,
+        "focus": "骤停",
+        "cue": "两线交汇",
+        "uv": [
+          0.496,
+          0.435
+        ],
+        "z": 1.321,
+        "roll": 0,
+        "rack": 0,
+        "impact": 1.05
+      },
+      {
+        "shot": "dutch",
+        "curve": "creep",
+        "start": 2.45,
+        "end": 8,
+        "hold": 1.45,
+        "focus": "腕上低谷",
+        "cue": "三个月最低",
+        "uv": [
+          0.543,
+          0.512
+        ],
+        "z": 1.328,
+        "roll": -2.3,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 0,
+    "modules": [
+      "flow",
+      "god_rays"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            0.34,
+            -1
+          ],
+          "amplitude": 4.18,
+          "period": 3.29,
+          "phase": 1.4,
+          "wave": [
+            0.009,
+            0.008
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.34
+          ],
+          "amplitude": 3.45,
+          "period": 3.16,
+          "phase": 0.6,
+          "wave": [
+            0.002,
+            0.018
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.7,
+            -1
+          ],
+          "amplitude": 3.74,
+          "period": 3.56,
+          "phase": 0.2,
+          "wave": [
+            0.017,
+            0.01
+          ]
+        }
+      },
+      "rays": {
+        "origin": [
+          0,
+          330
+        ],
+        "direction": [
+          0.59,
+          1
+        ],
+        "width": 216,
+        "length": 739,
+        "period": 5.3,
+        "color": [
+          207,
+          228,
+          248
+        ],
+        "factor": 0.095
+      }
+    }
+  },
+  "particles": [
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "magic",
+      "totalParticles": 42,
+      "speed": 38,
+      "life": 2.65,
+      "startSize": 20,
+      "angle": 67,
+      "angleVar": 24,
+      "alpha": 0.89,
+      "direction": "up",
+      "color": [
+        42,
+        184,
+        255
+      ],
+      "origins": [
+        [
+          574,
+          873
+        ],
+        [
+          585,
+          853
+        ],
+        [
+          550,
+          845
+        ],
+        [
+          563,
+          830
+        ]
+      ]
+    },
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "spark_burst",
+      "totalParticles": 34,
+      "speed": 108,
+      "life": 0.87,
+      "startSize": 19,
+      "angle": 88,
+      "angleVar": 81,
+      "alpha": 0.91,
+      "direction": "up",
+      "color": [
+        255,
+        196,
+        89
+      ],
+      "origins": [
+        [
+          551,
+          836
+        ]
+      ],
+      "trigger_at": 1.05
+    }
+  ],
+  "caption": null
+}

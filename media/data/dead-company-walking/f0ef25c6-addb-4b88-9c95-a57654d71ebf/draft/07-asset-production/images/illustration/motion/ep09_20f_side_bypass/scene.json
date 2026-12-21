@@ -1,0 +1,162 @@
+{
+  "v": 1,
+  "image": "ep09_20f_side_bypass",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.484,
+        0.505
+      ],
+      "z": 1.055,
+      "roll": 0.52,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "ramp",
+        "start": 0,
+        "end": 2.65,
+        "hold": 0.26,
+        "uv": [
+          0.455,
+          0.445
+        ],
+        "z": 1.162,
+        "roll": -0.45,
+        "rack": 0
+      },
+      {
+        "shot": "pan",
+        "curve": "settle",
+        "start": 2.65,
+        "end": 8,
+        "hold": 2.23,
+        "uv": [
+          0.463,
+          0.426
+        ],
+        "z": 1.224,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            -0.3
+          ],
+          "amplitude": 5.1,
+          "period": 2.91,
+          "phase": 0.8,
+          "wave": [
+            0.004,
+            0.017
+          ]
+        },
+        "g": {
+          "direction": [
+            0.93,
+            -0.39
+          ],
+          "amplitude": 4.25,
+          "period": 3.06,
+          "phase": 0.1,
+          "wave": [
+            0.01,
+            0.018
+          ]
+        },
+        "b": {
+          "direction": [
+            0.74,
+            0.45
+          ],
+          "amplitude": 3.85,
+          "period": 3.17,
+          "phase": 1.9,
+          "wave": [
+            -0.003,
+            0.016
+          ]
+        }
+      }
+    },
+    "parallax": 2.2
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "color": [
+        201,
+        222,
+        227
+      ],
+      "origins": [
+        [
+          421,
+          312
+        ],
+        [
+          507,
+          303
+        ],
+        [
+          583,
+          329
+        ],
+        [
+          547,
+          283
+        ],
+        [
+          475,
+          319
+        ],
+        [
+          598,
+          362
+        ],
+        [
+          486,
+          272
+        ],
+        [
+          583,
+          388
+        ],
+        [
+          398,
+          300
+        ]
+      ],
+      "totalParticles": 27,
+      "startSize": 7.9,
+      "speed": 27,
+      "life": 2.65,
+      "angle": 158,
+      "angleVar": 17,
+      "alpha": 0.67,
+      "direction": "left",
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

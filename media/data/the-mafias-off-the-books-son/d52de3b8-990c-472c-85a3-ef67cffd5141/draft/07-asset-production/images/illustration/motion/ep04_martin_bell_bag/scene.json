@@ -1,0 +1,174 @@
+{
+  "v": 1,
+  "image": "ep04_martin_bell_bag",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.474,
+        0.576
+      ],
+      "z": 1.204,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "rack",
+        "curve": "float",
+        "start": 0,
+        "end": 4.33,
+        "hold": 0.73,
+        "uv": [
+          0.492,
+          0.491
+        ],
+        "z": 1.15,
+        "roll": 0,
+        "rack": 1
+      },
+      {
+        "shot": "drift",
+        "curve": "creep",
+        "start": 4.33,
+        "end": 8,
+        "hold": 1.65,
+        "uv": [
+          0.466,
+          0.46
+        ],
+        "z": 1.138,
+        "roll": 0,
+        "rack": 1
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "rack_blur"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -0.4,
+            1
+          ],
+          "amplitude": 4.1,
+          "period": 3.6,
+          "phase": 0.2,
+          "wave": [
+            0.008,
+            0.014
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.23
+          ],
+          "amplitude": 3.4,
+          "period": 3.28,
+          "phase": 1.2,
+          "wave": [
+            0,
+            0.026
+          ]
+        },
+        "b": {
+          "direction": [
+            0.39,
+            -1
+          ],
+          "amplitude": 3.1,
+          "period": 3.54,
+          "phase": 2.4,
+          "wave": [
+            0.013,
+            0
+          ]
+        }
+      },
+      "rack": {
+        "radius": 2.4,
+        "from": [
+          221,
+          589,
+          126,
+          110
+        ],
+        "to": [
+          295,
+          911,
+          142,
+          90
+        ]
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 22,
+      "intensity": "medium",
+      "density_pct": 42,
+      "speed": 10,
+      "life": 6.9,
+      "startSize": 14,
+      "angle": 246,
+      "angleVar": 34,
+      "alpha": 0.76,
+      "direction": "float",
+      "color": [
+        219,
+        202,
+        155
+      ],
+      "origins": [
+        [
+          501,
+          302
+        ],
+        [
+          538,
+          216
+        ],
+        [
+          640,
+          262
+        ],
+        [
+          605,
+          382
+        ],
+        [
+          552,
+          426
+        ],
+        [
+          677,
+          358
+        ],
+        [
+          512,
+          394
+        ],
+        [
+          629,
+          318
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

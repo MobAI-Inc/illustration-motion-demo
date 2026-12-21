@@ -1,0 +1,5 @@
+{"v":1,"image":"wr_pharma_branch_stairwell","size":[720,1280],
+"flow":{"consts":{"flicker":{"factor":0.31},"tint":[0.61,0.98,0.72,1],"vignette":0.13}},
+"particles":[
+{"layer":"back","preset":"dust","totalParticles":22,"speed":20,"life":6.8,"startSize":8,"angle":240,"angleVar":29,"alpha":0.57,"direction":"down","color":[196,230,204],"origins":[[307,268],[351,306],[416,394],[496,329],[524,393],[575,318],[653,259],[688,342],[618,480],[475,575],[369,479],[261,432],[574,660],[651,710]]},
+{"layer":"back","preset":"dust","totalParticles":10,"speed":31,"life":5.8,"startSize":9,"angle":58,"angleVar":18,"alpha":0.46,"direction":"up","color":[158,189,175],"origins":[[22,844],[86,931],[126,866],[175,768],[199,989],[273,832],[334,915],[54,705]]}]}

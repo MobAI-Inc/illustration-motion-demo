@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "image": "vst_la_center_vip_lounge",
+ "size": [720, 1280],
+ "flow": {
+  "consts": {
+   "rays": {
+    "factor": 0.41,
+    "originX": 0.93,
+    "slope": 0.85
+   },
+   "tint": [
+    1,
+    0.96,
+    0.86,
+    1
+   ],
+   "vignette": 0.12
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 39,
+   "speed": 29,
+   "life": 8,
+   "startSize": 11,
+   "angle": 212,
+   "angleVar": 21,
+   "alpha": 0.84,
+   "direction": "drift",
+   "color": [
+    255,
+    250,
+    224
+   ]
+  },
+  {
+   "layer": "front",
+   "preset": "dust",
+   "totalParticles": 6,
+   "speed": 24,
+   "life": 7,
+   "startSize": 14,
+   "angle": 260,
+   "angleVar": 12,
+   "alpha": 0.55,
+   "direction": "drift",
+   "color": [
+    255,
+    253,
+    241
+   ]
+  }
+ ]
+}

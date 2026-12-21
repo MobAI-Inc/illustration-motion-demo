@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "image": "coastal_tea_room",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "rays": {
+    "originX": 0.018,
+    "slope": -0.89,
+    "factor": 0.19
+   },
+   "tint": [
+    1,
+    0.85,
+    0.64,
+    1
+   ],
+   "vignette": 0.1
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 44,
+   "speed": 22,
+   "life": 8.5,
+   "startSize": 9,
+   "angle": 344,
+   "angleVar": 27,
+   "alpha": 0.78,
+   "direction": "drift",
+   "color": [
+    255,
+    235,
+    186
+   ]
+  },
+  {
+   "layer": "front",
+   "preset": "dust",
+   "totalParticles": 5,
+   "speed": 13,
+   "life": 6,
+   "startSize": 12,
+   "angle": 62,
+   "angleVar": 35,
+   "alpha": 0.36,
+   "direction": "drift",
+   "color": [
+    255,
+    225,
+    170
+   ]
+  }
+ ]
+}

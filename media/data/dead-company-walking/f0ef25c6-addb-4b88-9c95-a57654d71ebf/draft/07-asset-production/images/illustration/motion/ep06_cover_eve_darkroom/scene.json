@@ -1,0 +1,167 @@
+{
+  "v": 1,
+  "image": "ep06_cover_eve_darkroom",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.505,
+        0.485
+      ],
+      "z": 1.035,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "creep",
+        "end": 8,
+        "hold": 1.85,
+        "uv": [
+          0.399,
+          0.595
+        ],
+        "z": 1.37,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "god_rays"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            0.08
+          ],
+          "amplitude": 4.45,
+          "period": 3.57,
+          "phase": 1.1,
+          "wave": [
+            0.006,
+            0.011
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.31
+          ],
+          "amplitude": 3.12,
+          "period": 3.43,
+          "phase": 0.6,
+          "wave": [
+            0,
+            0.015
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.08,
+            -1
+          ],
+          "amplitude": 3.54,
+          "period": 3.6,
+          "phase": 2.1,
+          "wave": [
+            0.002,
+            0
+          ]
+        }
+      },
+      "rays": {
+        "origin": [
+          448,
+          250
+        ],
+        "direction": [
+          -0.33,
+          1
+        ],
+        "width": 69,
+        "length": 428,
+        "period": 8.2,
+        "color": [
+          169,
+          196,
+          226
+        ],
+        "factor": 0.21
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "totalParticles": 17,
+      "speed": 7,
+      "life": 6.8,
+      "startSize": 13,
+      "angle": 197,
+      "angleVar": 28,
+      "alpha": 0.75,
+      "direction": "float",
+      "color": [
+        182,
+        212,
+        239
+      ],
+      "origins": [
+        [
+          335,
+          303
+        ],
+        [
+          441,
+          390
+        ],
+        [
+          413,
+          292
+        ],
+        [
+          370,
+          462
+        ],
+        [
+          324,
+          390
+        ],
+        [
+          505,
+          258
+        ],
+        [
+          467,
+          333
+        ],
+        [
+          420,
+          234
+        ],
+        [
+          528,
+          410
+        ]
+      ],
+      "renderer": "ParticleSystem2D",
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

@@ -1,0 +1,180 @@
+{
+  "v": 1,
+  "image": "ep08_pulse_and_collarbone",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.46444,
+        0.475
+      ],
+      "z": 1.12,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "orbit",
+        "curve": "float",
+        "start": 0,
+        "end": 4.2,
+        "hold": 0.62,
+        "uv": [
+          0.54,
+          0.455
+        ],
+        "z": 1.24,
+        "roll": 0.52,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 4.2,
+        "end": 8,
+        "hold": 1.68,
+        "uv": [
+          0.54667,
+          0.46625
+        ],
+        "z": 1.33,
+        "roll": 0.15,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -0.85,
+            0.34
+          ],
+          "amplitude": 4.3,
+          "period": 3.45,
+          "phase": 0.42,
+          "wave": [
+            0.012,
+            0.009
+          ]
+        },
+        "g": {
+          "direction": [
+            0.32,
+            -1
+          ],
+          "amplitude": 3.55,
+          "period": 3.35,
+          "phase": 1.7,
+          "wave": [
+            0.009,
+            0.01
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.8,
+            0.52
+          ],
+          "amplitude": 3.3,
+          "period": 3.1,
+          "phase": 2.4,
+          "wave": [
+            0.01,
+            0.021
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "color": [
+        254,
+        223,
+        171
+      ],
+      "totalParticles": 14,
+      "speed": 9,
+      "life": 5.1,
+      "startSize": 13,
+      "angle": 104,
+      "angleVar": 14,
+      "alpha": 0.78,
+      "direction": "up",
+      "origins": [
+        [
+          376,
+          537
+        ],
+        [
+          418,
+          578
+        ],
+        [
+          344,
+          421
+        ],
+        [
+          391,
+          482
+        ],
+        [
+          370,
+          315
+        ],
+        [
+          400,
+          393
+        ],
+        [
+          388,
+          235
+        ],
+        [
+          440,
+          554
+        ],
+        [
+          427,
+          507
+        ],
+        [
+          394,
+          588
+        ],
+        [
+          359,
+          456
+        ],
+        [
+          418,
+          279
+        ],
+        [
+          624,
+          1094
+        ],
+        [
+          572,
+          1125
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

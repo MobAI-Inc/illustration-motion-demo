@@ -1,0 +1,130 @@
+{
+ "v": 1,
+ "image": "seongjin_building_office",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "rays": {
+    "factor": 0.255,
+    "originX": 0.995,
+    "slope": 1.08
+   },
+   "fog": {
+    "factor": 0.24,
+    "bandY": 0.24,
+    "bandH": 0.195,
+    "speed": 0.49
+   },
+   "tint": [
+    0.73,
+    0.84,
+    0.96,
+    1
+   ],
+   "vignette": 0.1
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "smoke",
+   "origins": [
+    [
+     166,
+     666
+    ],
+    [
+     171,
+     657
+    ],
+    [
+     176,
+     645
+    ]
+   ],
+   "totalParticles": 26,
+   "speed": 51,
+   "life": 5.9,
+   "startSize": 31,
+   "angle": 75,
+   "angleVar": 8,
+   "alpha": 0.34,
+   "direction": "up",
+   "color": [
+    207,
+    219,
+    229
+   ]
+  },
+  {
+   "layer": "back",
+   "preset": "dust",
+   "origins": [
+    [
+     704,
+     126
+    ],
+    [
+     593,
+     204
+    ],
+    [
+     650,
+     285
+    ],
+    [
+     562,
+     345
+    ],
+    [
+     490,
+     292
+    ],
+    [
+     401,
+     367
+    ],
+    [
+     365,
+     452
+    ],
+    [
+     345,
+     514
+    ],
+    [
+     541,
+     463
+    ],
+    [
+     640,
+     569
+    ],
+    [
+     585,
+     608
+    ],
+    [
+     428,
+     249
+    ]
+   ],
+   "totalParticles": 24,
+   "speed": 26,
+   "life": 7.2,
+   "startSize": 7,
+   "angle": 221,
+   "angleVar": 27,
+   "alpha": 0.55,
+   "direction": "drift",
+   "color": [
+    212,
+    229,
+    244
+   ]
+  }
+ ]
+}

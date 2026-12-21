@@ -1,0 +1,90 @@
+{
+  "v": 1,
+  "image": "ep07_scar_under_his_eye",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.484,
+        0.522
+      ],
+      "z": 1.13,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "creep",
+        "start": 0,
+        "end": 8,
+        "hold": 2.3,
+        "uv": [
+          0.535,
+          0.426
+        ],
+        "z": 1.18,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.12
+          ],
+          "amplitude": 3.9,
+          "period": 3.57,
+          "phase": 0.3,
+          "wave": [
+            0.01,
+            0.012
+          ]
+        },
+        "g": {
+          "direction": [
+            0.65,
+            1
+          ],
+          "amplitude": 3.5,
+          "period": 3.31,
+          "phase": 1,
+          "wave": [
+            0.006,
+            -0.011
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.39,
+            1
+          ],
+          "amplitude": 3.15,
+          "period": 3.49,
+          "phase": 2,
+          "wave": [
+            0.008,
+            0.008
+          ]
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

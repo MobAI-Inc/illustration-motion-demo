@@ -1,0 +1,149 @@
+{
+  "v": 1,
+  "image": "ep07_tonic_tendril",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.527,
+        0.456
+      ],
+      "z": 1.21,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 0,
+        "end": 4.93,
+        "hold": 0.88,
+        "uv": [
+          0.58,
+          0.418
+        ],
+        "z": 1.58,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "float",
+        "start": 4.93,
+        "end": 8,
+        "hold": 1.14,
+        "uv": [
+          0.545,
+          0.39
+        ],
+        "z": 1.52,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -0.95,
+            0.22
+          ],
+          "amplitude": 4,
+          "period": 3.52,
+          "phase": 0.36,
+          "wave": [
+            0.005,
+            -0.017
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.5,
+            -1
+          ],
+          "amplitude": 3.35,
+          "period": 3.46,
+          "phase": 1.33,
+          "wave": [
+            0.013,
+            -0.007
+          ]
+        },
+        "b": {
+          "direction": [
+            -1,
+            0.05
+          ],
+          "amplitude": 3.05,
+          "period": 3.56,
+          "phase": 2,
+          "wave": [
+            0.005,
+            -0.014
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 16,
+      "speed": 13,
+      "life": 3.24,
+      "startSize": 12,
+      "angle": 111,
+      "angleVar": 25,
+      "alpha": 0.86,
+      "direction": "up",
+      "color": [
+        244,
+        244,
+        245
+      ],
+      "origins": [
+        [
+          400,
+          539
+        ],
+        [
+          426,
+          523
+        ],
+        [
+          445,
+          512
+        ],
+        [
+          478,
+          538
+        ],
+        [
+          520,
+          570
+        ],
+        [
+          554,
+          638
+        ]
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

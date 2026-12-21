@@ -1,0 +1,124 @@
+{
+  "v": 1,
+  "image": "ep15_coat_hem_entryway",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.50123,
+        0.5
+      ],
+      "z": 1.014,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "ramp",
+        "start": 0,
+        "end": 4.85,
+        "hold": 3,
+        "uv": [
+          0.51111,
+          0.45
+        ],
+        "z": 1.18,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "float",
+        "start": 4.85,
+        "end": 8,
+        "hold": 1,
+        "uv": [
+          0.53827,
+          0.42917
+        ],
+        "z": 1.21,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "god_rays"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            -0.12
+          ],
+          "amplitude": 4.74,
+          "period": 3.49,
+          "phase": 1,
+          "wave": [
+            0.008,
+            -0.008
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.94,
+            0.27
+          ],
+          "amplitude": 3.73,
+          "period": 3.38,
+          "phase": 0.22,
+          "wave": [
+            0.004,
+            -0.011
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.86,
+            0.12
+          ],
+          "amplitude": 3.59,
+          "period": 3.28,
+          "phase": 1.4,
+          "wave": [
+            0.005,
+            -0.015
+          ]
+        }
+      },
+      "rays": {
+        "origin": [
+          652,
+          224
+        ],
+        "direction": [
+          -0.16,
+          1
+        ],
+        "width": 38,
+        "length": 811,
+        "period": 7.2,
+        "color": [
+          138,
+          179,
+          228
+        ],
+        "factor": 0.072
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

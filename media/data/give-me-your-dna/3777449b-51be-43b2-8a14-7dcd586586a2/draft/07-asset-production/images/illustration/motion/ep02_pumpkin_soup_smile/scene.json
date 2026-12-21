@@ -1,0 +1,207 @@
+{
+  "v": 1,
+  "image": "ep02_pumpkin_soup_smile",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.485,
+        0.459
+      ],
+      "z": 1.18,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "float",
+        "start": 0,
+        "end": 3.1,
+        "hold": 0.6,
+        "focus": "Tyler的笑",
+        "cue": "推近茶杯",
+        "uv": [
+          0.491,
+          0.474
+        ],
+        "z": 1.2,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "rack",
+        "curve": "creep",
+        "start": 3.1,
+        "end": 8,
+        "hold": 1.65,
+        "focus": "最后一勺",
+        "cue": "垂眼喝完",
+        "uv": [
+          0.541,
+          0.509
+        ],
+        "z": 1.22,
+        "roll": 0,
+        "rack": 1
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 0,
+    "modules": [
+      "flow",
+      "rack_blur",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            -0.3
+          ],
+          "amplitude": 5.9,
+          "period": 2.78,
+          "phase": 1,
+          "wave": [
+            0,
+            0.039
+          ]
+        },
+        "g": {
+          "direction": [
+            0.5,
+            -1
+          ],
+          "amplitude": 3.7,
+          "period": 3.47,
+          "phase": 0.85,
+          "wave": [
+            0.01,
+            0.016
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.5,
+            -1
+          ],
+          "amplitude": 3.25,
+          "period": 3.56,
+          "phase": 2.1,
+          "wave": [
+            0.011,
+            0.009
+          ]
+        }
+      },
+      "rack": {
+        "from": [
+          497,
+          727,
+          156,
+          110
+        ],
+        "to": [
+          233,
+          449,
+          165,
+          181
+        ],
+        "radius": 1.85
+      },
+      "advect": {
+        "r": {
+          "direction": [
+            -3,
+            -19
+          ],
+          "period": 2.65,
+          "amplitude": 19.24
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "smoke",
+      "totalParticles": 24,
+      "speed": 49,
+      "life": 2.6,
+      "startSize": 25,
+      "angle": 94,
+      "angleVar": 11,
+      "alpha": 0.77,
+      "direction": "up",
+      "color": [
+        255,
+        239,
+        216
+      ],
+      "origins": [
+        [
+          367,
+          718
+        ],
+        [
+          385,
+          726
+        ],
+        [
+          375,
+          711
+        ]
+      ]
+    },
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "ember",
+      "totalParticles": 27,
+      "speed": 25,
+      "life": 3.2,
+      "startSize": 14,
+      "angle": 84,
+      "angleVar": 19,
+      "alpha": 0.79,
+      "direction": "up",
+      "color": [
+        255,
+        190,
+        89
+      ],
+      "origins": [
+        [
+          337,
+          570
+        ],
+        [
+          409,
+          534
+        ],
+        [
+          387,
+          493
+        ],
+        [
+          359,
+          468
+        ],
+        [
+          423,
+          583
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

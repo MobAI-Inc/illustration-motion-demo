@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "image": "wr_pharma_branch_20f_research",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "flicker": {
+    "factor": 0.31
+   },
+   "fog": {
+    "bandY": 0.47,
+    "bandH": 0.135,
+    "speed": 0.72,
+    "factor": 0.15
+   },
+   "tint": [
+    0.84,
+    0.9,
+    0.96,
+    1
+   ],
+   "vignette": 0.14
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 31,
+   "speed": 26,
+   "life": 7.6,
+   "startSize": 9,
+   "angle": 292,
+   "angleVar": 24,
+   "alpha": 0.8,
+   "direction": "drift",
+   "color": [
+    247,
+    244,
+    230
+   ]
+  },
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 14,
+   "speed": 44,
+   "life": 11,
+   "startSize": 7,
+   "angle": 258,
+   "angleVar": 19,
+   "alpha": 0.69,
+   "direction": "down",
+   "color": [
+    233,
+    236,
+    239
+   ]
+  }
+ ]
+}

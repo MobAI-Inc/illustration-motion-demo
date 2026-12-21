@@ -1,0 +1,128 @@
+{
+  "v": 1,
+  "image": "ep10_lightning_jealousy",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.48148,
+        0.47917
+      ],
+      "z": 1.09,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "dutch",
+        "curve": "settle",
+        "start": 0,
+        "end": 2.75,
+        "hold": 0.49,
+        "uv": [
+          0.4963,
+          0.40139
+        ],
+        "z": 1.37,
+        "roll": -1.65,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 2.75,
+        "end": 8,
+        "hold": 2.32,
+        "uv": [
+          0.48395,
+          0.32083
+        ],
+        "z": 1.84,
+        "roll": -0.45,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "rain",
+      "lightning"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.22
+          ],
+          "amplitude": 6.1,
+          "period": 2.84,
+          "phase": 0.45,
+          "wave": [
+            0.005,
+            -0.014
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.42
+          ],
+          "amplitude": 5.65,
+          "period": 2.62,
+          "phase": 0.15,
+          "wave": [
+            0.009,
+            -0.023
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.9,
+            0.14
+          ],
+          "amplitude": 5.5,
+          "period": 3.08,
+          "phase": 0.84,
+          "wave": [
+            0.008,
+            -0.02
+          ]
+        }
+      },
+      "rain": {
+        "speed": 488,
+        "angle": 245,
+        "color": [
+          190,
+          243,
+          253
+        ],
+        "factor": 0.43
+      },
+      "lightning": {
+        "trigger_at": 1.45,
+        "duration": 0.53,
+        "echoDelay": 0.32,
+        "echoGain": 0.51,
+        "color": [
+          246,
+          255,
+          255
+        ],
+        "factor": 0.109
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

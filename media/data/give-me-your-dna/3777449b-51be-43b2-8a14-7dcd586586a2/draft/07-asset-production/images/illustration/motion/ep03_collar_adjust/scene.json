@@ -1,0 +1,196 @@
+{
+  "v": 1,
+  "image": "ep03_collar_adjust",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.546,
+        0.54
+      ],
+      "z": 1.21,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "drift",
+        "curve": "float",
+        "start": 0,
+        "end": 3.65,
+        "hold": 0.85,
+        "focus": "指节抵领",
+        "cue": "分散风险",
+        "uv": [
+          0.558,
+          0.514
+        ],
+        "z": 1.245,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "rack",
+        "curve": "float",
+        "start": 3.65,
+        "end": 8,
+        "hold": 1.55,
+        "focus": "两人眼神",
+        "cue": "没人再上这张餐桌",
+        "uv": [
+          0.528,
+          0.419
+        ],
+        "z": 1.31,
+        "roll": 0,
+        "rack": 1
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 0,
+    "modules": [
+      "flow",
+      "rack_blur"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -0.38,
+            -1
+          ],
+          "amplitude": 4.05,
+          "period": 3.6,
+          "phase": 0.9,
+          "wave": [
+            0.012,
+            0.007
+          ]
+        },
+        "g": {
+          "direction": [
+            0.23,
+            -1
+          ],
+          "amplitude": 3.1,
+          "period": 3.42,
+          "phase": 0.28,
+          "wave": [
+            0.01,
+            0.008
+          ]
+        },
+        "b": {
+          "direction": [
+            1,
+            0.38
+          ],
+          "amplitude": 3.32,
+          "period": 3.28,
+          "phase": 1.43,
+          "wave": [
+            0.011,
+            0.015
+          ]
+        }
+      },
+      "rack": {
+        "from": [
+          404,
+          401,
+          263,
+          134
+        ],
+        "to": [
+          451,
+          711,
+          163,
+          186
+        ],
+        "radius": 1.6
+      }
+    }
+  },
+  "particles": [
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "ember",
+      "totalParticles": 38,
+      "speed": 24,
+      "life": 2.7,
+      "startSize": 19,
+      "angle": 78,
+      "angleVar": 15,
+      "alpha": 0.87,
+      "direction": "up",
+      "color": [
+        255,
+        169,
+        86
+      ],
+      "origins": [
+        [
+          303,
+          716
+        ],
+        [
+          346,
+          650
+        ],
+        [
+          307,
+          672
+        ],
+        [
+          366,
+          624
+        ],
+        [
+          342,
+          688
+        ]
+      ]
+    },
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "firefly",
+      "totalParticles": 21,
+      "speed": 34,
+      "life": 2.3,
+      "startSize": 17,
+      "angle": 216,
+      "angleVar": 32,
+      "alpha": 0.85,
+      "direction": "left",
+      "color": [
+        123,
+        227,
+        255
+      ],
+      "origins": [
+        [
+          390,
+          924
+        ],
+        [
+          414,
+          886
+        ],
+        [
+          402,
+          905
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

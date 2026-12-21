@@ -1,0 +1,1 @@
+{"v":1,"image":"hermes_palace_dining_hall","size":[720,1280],"flow":{"consts":{"rays":{"factor":0.26,"originX":0.997,"slope":0.84},"tint":[1,0.93,0.8,1],"vignette":0.09}},"particles":[{"layer":"back","preset":"dust","totalParticles":39,"speed":22,"life":8.7,"startSize":12,"angle":211,"angleVar":17,"alpha":0.83,"direction":"drift","color":[255,243,213]}]}

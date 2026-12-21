@@ -1,0 +1,5 @@
+{"v":1,"image":"wr_pharma_branch_lobby","size":[720,1280],
+"flow":{"consts":{"rays":{"factor":0.21,"originX":0.99,"slope":0.61},"tint":[0.81,0.9,1,1],"vignette":0.12}},
+"particles":[
+{"layer":"back","preset":"dust","totalParticles":32,"speed":40,"life":7.9,"startSize":9,"angle":235,"angleVar":17,"alpha":0.76,"direction":"down","color":[226,237,249],"origins":[[403,279],[467,330],[508,210],[562,286],[614,197],[687,251],[463,452],[541,527],[595,408],[650,506],[712,385],[683,615],[538,648],[419,576],[364,493],[309,628]]},
+{"layer":"back","preset":"dust","totalParticles":11,"speed":29,"life":6.5,"startSize":10,"angle":281,"angleVar":22,"alpha":0.54,"direction":"down","color":[200,207,215],"origins":[[47,208],[109,246],[166,199],[211,276],[283,166],[84,394],[246,365],[338,144]]}]}

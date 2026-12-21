@@ -1,0 +1,197 @@
+{
+  "v": 1,
+  "image": "ep14_15f_door_wedge",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.492,
+        0.502
+      ],
+      "z": 1.036,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "shake",
+        "curve": "burst",
+        "start": 0,
+        "end": 1.86,
+        "hold": 0.49,
+        "uv": [
+          0.506,
+          0.538
+        ],
+        "z": 1.105,
+        "roll": -0.91,
+        "rack": 0,
+        "impact": 0.84
+      },
+      {
+        "shot": "reveal",
+        "curve": "settle",
+        "start": 1.86,
+        "end": 8,
+        "hold": 2.45,
+        "uv": [
+          0.521,
+          0.485
+        ],
+        "z": 1.066,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            -0.46
+          ],
+          "amplitude": 5.85,
+          "period": 2.76,
+          "phase": 0.2,
+          "wave": [
+            0.019,
+            -0.014
+          ]
+        },
+        "g": {
+          "direction": [
+            0.65,
+            -1
+          ],
+          "amplitude": 5.55,
+          "period": 2.91,
+          "phase": 1.65,
+          "wave": [
+            0.017,
+            0.009
+          ]
+        },
+        "b": {
+          "direction": [
+            -1,
+            -0.25
+          ],
+          "amplitude": 5.5,
+          "period": 2.63,
+          "phase": 0.38,
+          "wave": [
+            0.012,
+            0.026
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "spark_burst",
+      "totalParticles": 49,
+      "speed": 184,
+      "life": 0.76,
+      "startSize": 18,
+      "angle": 147,
+      "angleVar": 55,
+      "alpha": 0.98,
+      "direction": "up",
+      "color": [
+        230,
+        239,
+        246
+      ],
+      "origins": [
+        [
+          117,
+          1003
+        ],
+        [
+          118,
+          990
+        ],
+        [
+          122,
+          1011
+        ],
+        [
+          115,
+          982
+        ]
+      ],
+      "intensity": "medium",
+      "density_pct": 94,
+      "trigger_at": 0.84
+    },
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "dust",
+      "totalParticles": 30,
+      "speed": 38,
+      "life": 2.91,
+      "startSize": 12,
+      "angle": 293,
+      "angleVar": 16,
+      "alpha": 0.91,
+      "direction": "down_right",
+      "color": [
+        181,
+        205,
+        224
+      ],
+      "origins": [
+        [
+          35,
+          699
+        ],
+        [
+          91,
+          730
+        ],
+        [
+          54,
+          762
+        ],
+        [
+          14,
+          837
+        ],
+        [
+          82,
+          811
+        ],
+        [
+          74,
+          894
+        ],
+        [
+          136,
+          856
+        ],
+        [
+          43,
+          910
+        ]
+      ],
+      "intensity": "medium",
+      "density_pct": 58
+    }
+  ],
+  "caption": null
+}

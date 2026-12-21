@@ -1,0 +1,148 @@
+{
+  "v": 1,
+  "image": "ep10_stairwell_fire_warning",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.56,
+        0.551
+      ],
+      "z": 1.185,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "ramp",
+        "start": 0,
+        "end": 3.2,
+        "hold": 0.46,
+        "uv": [
+          0.44,
+          0.438
+        ],
+        "z": 1.282,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "settle",
+        "start": 3.2,
+        "end": 8,
+        "hold": 1.51,
+        "uv": [
+          0.493,
+          0.476
+        ],
+        "z": 1.085,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -0.7,
+            -1
+          ],
+          "amplitude": 6.1,
+          "period": 2.39,
+          "phase": 0.6,
+          "wave": [
+            0,
+            0.028
+          ]
+        },
+        "g": {
+          "direction": [
+            1,
+            0.13
+          ],
+          "amplitude": 4.35,
+          "period": 3.55,
+          "phase": 0.1,
+          "wave": [
+            0,
+            0.006
+          ]
+        },
+        "b": {
+          "direction": [
+            1,
+            -0.18
+          ],
+          "amplitude": 3.4,
+          "period": 3.26,
+          "phase": 1,
+          "wave": [
+            0.011,
+            0
+          ]
+        }
+      },
+      "advect": {
+        "r": {
+          "direction": [
+            -0.54,
+            -1
+          ],
+          "amplitude": 15,
+          "period": 2.65
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "smoke",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 12,
+      "speed": 25,
+      "life": 3.55,
+      "startSize": 35,
+      "angle": 108,
+      "angleVar": 8,
+      "alpha": 0.33,
+      "direction": "up",
+      "color": [
+        169,
+        155,
+        137
+      ],
+      "origins": [
+        [
+          652,
+          724
+        ],
+        [
+          674,
+          722
+        ],
+        [
+          684,
+          724
+        ]
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

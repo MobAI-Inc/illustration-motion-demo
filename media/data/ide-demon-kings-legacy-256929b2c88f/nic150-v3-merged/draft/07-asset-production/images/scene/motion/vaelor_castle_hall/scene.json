@@ -1,0 +1,1 @@
+{"v":1,"image":"vaelor_castle_hall","size":[720,1280],"flow":{"consts":{"rays":{"factor":0.31,"originX":0.99,"slope":0.74},"flicker":{"factor":0.67},"tint":[0.68,0.79,0.97,1]}},"particles":[{"preset":"dust","layer":"back","direction":"drift","totalParticles":42,"speed":23,"life":7.8,"startSize":7.3,"angle":207,"angleVar":25,"alpha":0.77,"color":[206,223,248]}]}

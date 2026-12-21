@@ -1,0 +1,16 @@
+{
+  "v": 1, "image": "ventino_firenze_hotel_street", "size": [720, 1280],
+  "flow": {"consts": {
+    "rays": {"factor": 0.46, "originX": 0.835, "slope": 0.39},
+    "fog": {"factor": 0.095, "bandY": 0.623, "bandH": 0.139, "speed": 0.62},
+    "tint": [1, 0.866, 0.612, 1], "vignette": 0.085
+  }},
+  "particles": [
+    {"layer": "back", "preset": "dust", "totalParticles": 41,
+     "speed": 51, "life": 5.7, "startSize": 9.5, "angle": 164, "angleVar": 31,
+     "alpha": 0.79, "direction": "drift", "color": [255, 240, 183]},
+    {"layer": "front", "preset": "petal", "totalParticles": 5,
+     "speed": 96, "life": 9, "startSize": 13, "angle": 253, "angleVar": 21,
+     "alpha": 0.58, "direction": "down", "color": [237, 192, 101]}
+  ]
+}

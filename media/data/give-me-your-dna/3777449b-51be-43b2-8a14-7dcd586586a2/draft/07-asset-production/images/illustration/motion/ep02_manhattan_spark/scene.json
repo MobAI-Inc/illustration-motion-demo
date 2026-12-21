@@ -1,0 +1,188 @@
+{
+  "v": 1,
+  "image": "ep02_manhattan_spark",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.522,
+        0.561
+      ],
+      "z": 1.23,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "parallax",
+        "curve": "float",
+        "start": 0,
+        "end": 3.8,
+        "hold": 0.65,
+        "focus": "签过的合同",
+        "cue": "基金缺口",
+        "uv": [
+          0.504,
+          0.518
+        ],
+        "z": 1.25,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "ramp",
+        "curve": "ramp",
+        "start": 3.8,
+        "end": 8,
+        "hold": 1.9,
+        "focus": "平视",
+        "cue": "玩笑消失",
+        "uv": [
+          0.462,
+          0.434
+        ],
+        "z": 1.46,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 2.6,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            0.8,
+            1
+          ],
+          "amplitude": 4.4,
+          "period": 3.12,
+          "phase": 0.6,
+          "wave": [
+            0.008,
+            -0.012
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.25,
+            1
+          ],
+          "amplitude": 3.2,
+          "period": 3.56,
+          "phase": 1.1,
+          "wave": [
+            0.009,
+            0.012
+          ]
+        },
+        "b": {
+          "direction": [
+            -1,
+            -0.15
+          ],
+          "amplitude": 3.6,
+          "period": 3.28,
+          "phase": 2.4,
+          "wave": [
+            0.02,
+            0.006
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "firefly",
+      "totalParticles": 45,
+      "speed": 16,
+      "life": 3.7,
+      "startSize": 19,
+      "angle": 87,
+      "angleVar": 13,
+      "alpha": 0.81,
+      "direction": "up",
+      "color": [
+        255,
+        203,
+        138
+      ],
+      "origins": [
+        [
+          303,
+          638
+        ],
+        [
+          354,
+          688
+        ],
+        [
+          435,
+          679
+        ],
+        [
+          392,
+          610
+        ],
+        [
+          326,
+          534
+        ],
+        [
+          316,
+          569
+        ],
+        [
+          354,
+          488
+        ]
+      ]
+    },
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "magic",
+      "totalParticles": 24,
+      "speed": 25,
+      "life": 2.6,
+      "startSize": 15,
+      "angle": 166,
+      "angleVar": 22,
+      "alpha": 0.8,
+      "direction": "left",
+      "color": [
+        126,
+        199,
+        255
+      ],
+      "origins": [
+        [
+          385,
+          787
+        ],
+        [
+          312,
+          759
+        ],
+        [
+          359,
+          746
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

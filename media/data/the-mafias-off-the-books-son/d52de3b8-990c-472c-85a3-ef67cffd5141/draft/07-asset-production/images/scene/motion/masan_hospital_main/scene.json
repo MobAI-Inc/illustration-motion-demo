@@ -1,0 +1,101 @@
+{
+ "v": 1,
+ "image": "masan_hospital_main",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "flicker": {
+    "factor": 0.25
+   },
+   "fog": {
+    "factor": 0.17,
+    "bandY": 0.81,
+    "bandH": 0.14,
+    "speed": 0.65
+   },
+   "tint": [
+    0.8,
+    0.93,
+    0.96,
+    1
+   ]
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 34,
+   "speed": 40,
+   "life": 6.3,
+   "startSize": 7,
+   "angle": 198,
+   "angleVar": 18,
+   "alpha": 0.61,
+   "direction": "drift",
+   "color": [
+    213,
+    233,
+    237
+   ]
+  },
+  {
+   "layer": "back",
+   "preset": "rain_splash",
+   "origins": [
+    [
+     37,
+     1112
+    ],
+    [
+     73,
+     1089
+    ],
+    [
+     121,
+     1101
+    ],
+    [
+     185,
+     1125
+    ],
+    [
+     338,
+     1174
+    ],
+    [
+     449,
+     1182
+    ],
+    [
+     566,
+     1167
+    ],
+    [
+     648,
+     1145
+    ],
+    [
+     691,
+     1116
+    ]
+   ],
+   "totalParticles": 9,
+   "speed": 28,
+   "life": 0.52,
+   "startSize": 8,
+   "angle": 81,
+   "angleVar": 43,
+   "alpha": 0.38,
+   "direction": "up",
+   "color": [
+    185,
+    206,
+    218
+   ]
+  }
+ ]
+}

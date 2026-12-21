@@ -1,0 +1,1 @@
+{"v":1,"image":"perkin_palace","size":[720,1280],"flow":{"consts":{"flicker":{"factor":0.68},"fog":{"factor":0.14,"bandY":0.531,"bandH":0.118,"speed":0.37},"tint":[1,0.83,0.6,1],"vignette":0.085}},"particles":[{"layer":"back","preset":"dust","totalParticles":41,"speed":26,"life":6.3,"startSize":10,"angle":113,"angleVar":49,"alpha":0.77,"direction":"drift","color":[255,227,163]}]}

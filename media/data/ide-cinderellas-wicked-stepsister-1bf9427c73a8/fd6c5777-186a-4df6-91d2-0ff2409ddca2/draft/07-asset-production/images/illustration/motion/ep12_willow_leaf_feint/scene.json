@@ -1,0 +1,179 @@
+{
+  "v": 1,
+  "image": "ep12_willow_leaf_feint",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.514,
+        0.602
+      ],
+      "z": 1.298,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "snap",
+        "curve": "snap",
+        "start": 0,
+        "end": 1.21,
+        "hold": 0.36,
+        "uv": [
+          0.524,
+          0.577
+        ],
+        "z": 1.236,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "float",
+        "start": 1.21,
+        "end": 8,
+        "hold": 2.05,
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "z": 1,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            0.13
+          ],
+          "amplitude": 5.85,
+          "period": 2.78,
+          "phase": 0.38,
+          "wave": [
+            0.016,
+            -0.015
+          ]
+        },
+        "g": {
+          "direction": [
+            0.12,
+            1
+          ],
+          "amplitude": 6.1,
+          "period": 2.44,
+          "phase": 1.4,
+          "wave": [
+            0.042,
+            0
+          ]
+        },
+        "b": {
+          "direction": [
+            -1,
+            0.06
+          ],
+          "amplitude": 4.05,
+          "period": 3.15,
+          "phase": 0.4,
+          "wave": [
+            0,
+            0.064
+          ]
+        }
+      },
+      "advect": {
+        "g": {
+          "direction": [
+            1,
+            40
+          ],
+          "amplitude": 40.012,
+          "period": 2.45
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "magic",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 22,
+      "speed": 32,
+      "life": 1.79,
+      "startSize": 14,
+      "angle": 79,
+      "angleVar": 32,
+      "alpha": 0.9,
+      "direction": "up",
+      "color": [
+        212,
+        245,
+        255
+      ],
+      "origins": [
+        [
+          339,
+          923
+        ],
+        [
+          310,
+          918
+        ],
+        [
+          357,
+          928
+        ],
+        [
+          346,
+          906
+        ]
+      ],
+      "intensity": "medium",
+      "density_pct": 100
+    },
+    {
+      "preset": "spark_burst",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 18,
+      "speed": 68,
+      "life": 0.57,
+      "startSize": 9,
+      "angle": 76,
+      "angleVar": 54,
+      "alpha": 0.83,
+      "direction": "up",
+      "color": [
+        224,
+        246,
+        255
+      ],
+      "origins": [
+        [
+          344,
+          923
+        ]
+      ],
+      "intensity": "medium",
+      "density_pct": 100,
+      "trigger_at": 0.68
+    }
+  ],
+  "caption": null
+}

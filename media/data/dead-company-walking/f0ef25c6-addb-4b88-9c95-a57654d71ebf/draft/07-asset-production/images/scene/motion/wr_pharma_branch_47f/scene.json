@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "image": "wr_pharma_branch_47f",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "fog": {
+    "bandY": 0.495,
+    "bandH": 0.16,
+    "speed": 0.62,
+    "factor": 0.17
+   },
+   "tint": [
+    0.62,
+    0.82,
+    0.92,
+    1
+   ],
+   "vignette": 0.11
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 28,
+   "speed": 23,
+   "life": 7.8,
+   "startSize": 8,
+   "angle": 192,
+   "angleVar": 28,
+   "alpha": 0.69,
+   "direction": "drift",
+   "color": [
+    181,
+    219,
+    232
+   ]
+  },
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 11,
+   "speed": 41,
+   "life": 9,
+   "startSize": 7,
+   "angle": 107,
+   "angleVar": 22,
+   "alpha": 0.57,
+   "direction": "up",
+   "color": [
+    176,
+    205,
+    221
+   ]
+  }
+ ]
+}

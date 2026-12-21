@@ -1,0 +1,125 @@
+{
+  "v": 1,
+  "image": "ep07_hourglass_warning",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.498,
+        0.514
+      ],
+      "z": 1.068,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "settle",
+        "start": 0,
+        "end": 8,
+        "hold": 2.2,
+        "uv": [
+          0.548,
+          0.562
+        ],
+        "z": 1.17,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.15
+          ],
+          "amplitude": 3.9,
+          "period": 3.55,
+          "phase": 0.7,
+          "wave": [
+            0.003,
+            -0.016
+          ]
+        },
+        "g": {
+          "direction": [
+            1,
+            0
+          ],
+          "amplitude": 3.1,
+          "period": 3.49,
+          "phase": 1.8,
+          "wave": [
+            0,
+            -0.011
+          ]
+        }
+      },
+      "advect": {
+        "b": {
+          "direction": [
+            0,
+            1
+          ],
+          "amplitude": 14,
+          "period": 2.35
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 31,
+      "speed": 69,
+      "life": 1.31,
+      "startSize": 6,
+      "angle": 270,
+      "angleVar": 1,
+      "alpha": 0.97,
+      "direction": "down",
+      "color": [
+        194,
+        208,
+        223
+      ],
+      "origins": [
+        [
+          586,
+          739
+        ],
+        [
+          587,
+          755
+        ],
+        [
+          586,
+          770
+        ],
+        [
+          587,
+          790
+        ]
+      ],
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

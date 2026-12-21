@@ -1,0 +1,141 @@
+{
+  "v": 1,
+  "image": "ep15_ending_ember_and_flight",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.59506,
+        0.49722
+      ],
+      "z": 1.28,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "snap",
+        "start": 0,
+        "end": 2.23,
+        "hold": 0.76,
+        "uv": [
+          0.50123,
+          0.51806
+        ],
+        "z": 1.09,
+        "roll": 0.85,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 2.23,
+        "end": 8,
+        "hold": 1.6,
+        "uv": [
+          0.472,
+          0.543
+        ],
+        "z": 1.22,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "fog"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            -0.24
+          ],
+          "amplitude": 5.55,
+          "period": 2.87,
+          "phase": 0.45,
+          "wave": [
+            0.005,
+            -0.016
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.95,
+            0.19
+          ],
+          "amplitude": 4.17,
+          "period": 3.04,
+          "phase": 1.2,
+          "wave": [
+            -0.004,
+            -0.018
+          ]
+        },
+        "b": {
+          "direction": [
+            -1,
+            0.11
+          ],
+          "amplitude": 4.33,
+          "period": 3.14,
+          "phase": 2.25,
+          "wave": [
+            0.006,
+            -0.013
+          ]
+        }
+      },
+      "fog": {
+        "speed": 8.4,
+        "angle": 169,
+        "color": [
+          91,
+          125,
+          171
+        ],
+        "factor": 0.078,
+        "scale": 133
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "smoke",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 6,
+      "speed": 13,
+      "life": 2.3,
+      "startSize": 22,
+      "angle": 82,
+      "angleVar": 11,
+      "alpha": 0.32,
+      "direction": "up",
+      "color": [
+        82,
+        99,
+        123
+      ],
+      "origins": [
+        [
+          658,
+          681
+        ]
+      ],
+      "intensity": "light"
+    }
+  ],
+  "caption": null
+}

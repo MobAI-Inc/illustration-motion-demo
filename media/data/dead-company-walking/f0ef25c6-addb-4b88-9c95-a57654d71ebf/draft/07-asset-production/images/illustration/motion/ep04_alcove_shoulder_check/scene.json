@@ -1,0 +1,141 @@
+{
+  "v": 1,
+  "image": "ep04_alcove_shoulder_check",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.465,
+        0.526
+      ],
+      "z": 1.11,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 0,
+        "end": 8,
+        "hold": 2.08,
+        "uv": [
+          0.489,
+          0.442
+        ],
+        "z": 1.283,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.32
+          ],
+          "amplitude": 4.2,
+          "period": 3.28,
+          "phase": 0.4,
+          "wave": [
+            0.012,
+            0.005
+          ]
+        },
+        "g": {
+          "direction": [
+            0.18,
+            -1
+          ],
+          "amplitude": 3.3,
+          "period": 3.55,
+          "phase": 1.4,
+          "wave": [
+            0,
+            0.009
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.4,
+            1
+          ],
+          "amplitude": 3.1,
+          "period": 3.38,
+          "phase": 0.2,
+          "wave": [
+            0.009,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "layers": {
+    "overlay": true
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 12,
+      "density_pct": 23,
+      "intensity": "medium",
+      "speed": 10,
+      "life": 4.4,
+      "startSize": 7,
+      "angle": 174,
+      "angleVar": 19,
+      "origins": [
+        [
+          563,
+          198
+        ],
+        [
+          493,
+          245
+        ],
+        [
+          442,
+          179
+        ],
+        [
+          539,
+          150
+        ],
+        [
+          382,
+          269
+        ],
+        [
+          427,
+          224
+        ],
+        [
+          501,
+          126
+        ]
+      ],
+      "color": [
+        123,
+        199,
+        181
+      ],
+      "alpha": 0.62,
+      "direction": "left",
+      "style": "glow"
+    }
+  ],
+  "caption": null
+}

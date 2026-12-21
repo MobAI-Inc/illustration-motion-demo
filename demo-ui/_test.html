@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>k2d test</title>
+<style>html,body{margin:0;background:
+ repeating-conic-gradient(#3a3f55 0 25%, #23283a 0 50%) 0 0/40px 40px}
+.row{display:flex;gap:10px}.c{width:360px;height:640px;position:relative}
+canvas{width:100%;height:100%;display:block}</style>
+<div class="row">
+<div class="c"><canvas id="a" width="720" height="1280"></canvas></div>
+<div class="c"><canvas id="b" width="720" height="1280"></canvas></div>
+<div class="c"><canvas id="c" width="720" height="1280"></canvas></div>
+</div>
+<script src="k2d-assets.js"></script><script src="player.js"></script>
+<script>
+const log=[];window.__errs=log;
+window.addEventListener('error',e=>log.push('error '+e.message));
+const j=async p=>{const r=await fetch(p);if(!r.ok)throw Error(r.status+' '+p);return r.json()};
+async function go(cv,who,outfit){
+ try{
+  const rig=await j(who+'-'+outfit+'.json'), face=await j(who+'.json'), stand=await j(who+'-'+outfit+'-stand.json');
+  let fb=null;
+  const p=await K.loadPortrait(document.getElementById(cv),{...face,...rig,pose:'stand',bodies:{stand},expression:undefined},e=>{fb=String(e&&e.message||e)});
+  window[cv]={ok:!!p,fb,keys:p?Object.keys(p):null};
+ }catch(e){window[cv]={ok:false,err:String(e)}}
+}
+(async()=>{await go('a','ivy_shen','florence_dawn_rebirth');await go('b','lawrence_deville','palace_dinner_velvet');await go('c','evan_lu','hotel_lobby_tailoring')})().thengo('a','ivy_shen','florence_dawn_rebirth'),go('b','lawrence_deville','palace_dinner_velvet'),go('c','evan_lu','hotel_lobby_tailoring')(()=>window.__done=true);
+</script>

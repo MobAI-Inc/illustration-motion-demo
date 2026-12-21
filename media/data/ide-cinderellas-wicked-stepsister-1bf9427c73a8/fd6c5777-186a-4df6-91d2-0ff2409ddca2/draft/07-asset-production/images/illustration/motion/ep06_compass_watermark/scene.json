@@ -1,0 +1,150 @@
+{
+  "v": 1,
+  "image": "ep06_compass_watermark",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.494,
+        0.405
+      ],
+      "z": 1.29,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "float",
+        "end": 5.62,
+        "hold": 0.31,
+        "uv": [
+          0.473,
+          0.511
+        ],
+        "z": 1.285,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      },
+      {
+        "shot": "dutch",
+        "curve": "creep",
+        "end": 8,
+        "hold": 0.86,
+        "uv": [
+          0.475,
+          0.519
+        ],
+        "z": 1.31,
+        "roll": -1.25,
+        "rack": 0,
+        "start": 5.62
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            0.14
+          ],
+          "amplitude": 4.15,
+          "period": 3.49,
+          "phase": 0.31,
+          "wave": [
+            0.002,
+            -0.012
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.52,
+            -1
+          ],
+          "amplitude": 5.85,
+          "period": 2.34,
+          "phase": 0.64,
+          "wave": [
+            0.036,
+            -0.013
+          ]
+        }
+      },
+      "advect": {
+        "g": {
+          "direction": [
+            1,
+            -10
+          ],
+          "amplitude": 10.05,
+          "period": 2.35
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 19,
+      "speed": 19,
+      "life": 3.6,
+      "startSize": 13,
+      "angle": 74,
+      "angleVar": 27,
+      "alpha": 0.86,
+      "direction": "up",
+      "color": [
+        255,
+        211,
+        135
+      ],
+      "origins": [
+        [
+          58,
+          653
+        ],
+        [
+          109,
+          595
+        ],
+        [
+          155,
+          570
+        ],
+        [
+          66,
+          528
+        ],
+        [
+          170,
+          634
+        ],
+        [
+          117,
+          488
+        ],
+        [
+          85,
+          619
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

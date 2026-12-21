@@ -1,0 +1,200 @@
+{
+  "v": 1,
+  "image": "ep02_entryway_briefcase",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.466,
+        0.548
+      ],
+      "z": 1.13,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "settle",
+        "start": 0,
+        "end": 3.4,
+        "hold": 0.55,
+        "focus": "提包的手",
+        "cue": "放下公文包",
+        "uv": [
+          0.463,
+          0.507
+        ],
+        "z": 1.135,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 3.4,
+        "end": 8,
+        "hold": 1.3,
+        "focus": "腕上曲线和笑意",
+        "cue": "十九点四十二",
+        "uv": [
+          0.477,
+          0.432
+        ],
+        "z": 1.26,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "parallax": 0,
+    "modules": [
+      "flow",
+      "god_rays"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            0.35,
+            -1
+          ],
+          "amplitude": 4,
+          "period": 3.38,
+          "phase": 0.4,
+          "wave": [
+            0.011,
+            0.007
+          ]
+        },
+        "g": {
+          "direction": [
+            1,
+            0.22
+          ],
+          "amplitude": 3.6,
+          "period": 3.53,
+          "phase": 1,
+          "wave": [
+            0,
+            0.019
+          ]
+        },
+        "b": {
+          "direction": [
+            -1,
+            0.45
+          ],
+          "amplitude": 3.1,
+          "period": 3.1,
+          "phase": 2.35,
+          "wave": [
+            0.021,
+            0
+          ]
+        }
+      },
+      "rays": {
+        "origin": [
+          83,
+          462
+        ],
+        "direction": [
+          0.75,
+          -1
+        ],
+        "width": 123,
+        "length": 490,
+        "period": 5.6,
+        "color": [
+          255,
+          192,
+          137
+        ],
+        "factor": 0.075
+      }
+    }
+  },
+  "particles": [
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "ember",
+      "totalParticles": 43,
+      "speed": 39,
+      "life": 2.9,
+      "startSize": 19,
+      "angle": 76,
+      "angleVar": 19,
+      "alpha": 0.84,
+      "direction": "up",
+      "color": [
+        255,
+        192,
+        99
+      ],
+      "origins": [
+        [
+          137,
+          622
+        ],
+        [
+          109,
+          554
+        ],
+        [
+          113,
+          581
+        ],
+        [
+          131,
+          527
+        ],
+        [
+          63,
+          585
+        ]
+      ]
+    },
+    {
+      "renderer": "ParticleSystem2D",
+      "preset": "magic",
+      "totalParticles": 29,
+      "speed": 29,
+      "life": 2.1,
+      "startSize": 21,
+      "angle": 104,
+      "angleVar": 31,
+      "alpha": 0.87,
+      "direction": "up",
+      "color": [
+        118,
+        219,
+        255
+      ],
+      "origins": [
+        [
+          394,
+          590
+        ],
+        [
+          365,
+          587
+        ],
+        [
+          411,
+          599
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

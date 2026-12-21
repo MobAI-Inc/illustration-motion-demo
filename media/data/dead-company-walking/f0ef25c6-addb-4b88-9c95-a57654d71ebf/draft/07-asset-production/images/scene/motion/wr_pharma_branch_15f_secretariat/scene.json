@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "image": "wr_pharma_branch_15f_secretariat",
+ "size": [
+  720,
+  1280
+ ],
+ "flow": {
+  "consts": {
+   "rays": {
+    "originX": 0.99,
+    "slope": 0.65,
+    "factor": 0.19
+   },
+   "tint": [
+    0.85,
+    0.94,
+    1,
+    1
+   ],
+   "vignette": 0.095
+  }
+ },
+ "particles": [
+  {
+   "layer": "back",
+   "preset": "dust",
+   "totalParticles": 36,
+   "speed": 22,
+   "life": 8,
+   "startSize": 8,
+   "angle": 207,
+   "angleVar": 36,
+   "alpha": 0.73,
+   "direction": "drift",
+   "color": [
+    231,
+    241,
+    248
+   ]
+  },
+  {
+   "layer": "front",
+   "preset": "dust",
+   "totalParticles": 5,
+   "speed": 27,
+   "life": 5,
+   "startSize": 10,
+   "angle": 263,
+   "angleVar": 17,
+   "alpha": 0.48,
+   "direction": "drift",
+   "color": [
+    223,
+    234,
+    242
+   ]
+  }
+ ]
+}
