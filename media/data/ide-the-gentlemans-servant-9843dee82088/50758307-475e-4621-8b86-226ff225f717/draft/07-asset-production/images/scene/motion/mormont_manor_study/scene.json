@@ -1,0 +1,10 @@
+{
+  "v":1,"image":"mormont_manor_study","size":[720,1280],
+  "flow":{"consts":{
+    "rays":{"factor":0.37,"originX":0.99,"slope":0.58},
+    "tint":[1,0.86,0.67,1],"vignette":0.26
+  }},
+  "particles":[
+    {"preset":"dust","layer":"back","origins":[[680,342],[585,428],[646,556],[478,463],[523,634],[355,550],[284,640],[198,527],[154,675],[419,724],[591,757],[685,681]],"totalParticles":36,"speed":15,"life":7.2,"startSize":6.6,"angle":157,"angleVar":63,"alpha":0.64,"direction":"drift","color":[247,219,177]}
+  ]
+}

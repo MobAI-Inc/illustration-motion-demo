@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "image": "ep06_mist_terra_turn",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.451,
+        0.542
+      ],
+      "z": 1.121,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "settle",
+        "start": 0,
+        "end": 4.65,
+        "hold": 0.29,
+        "uv": [
+          0.535,
+          0.423
+        ],
+        "z": 1.24,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "ramp",
+        "start": 4.65,
+        "end": 8,
+        "hold": 1.08,
+        "uv": [
+          0.554,
+          0.379
+        ],
+        "z": 1.35,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "fog",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.1
+          ],
+          "amplitude": 5.45,
+          "period": 3.15,
+          "phase": 0.4,
+          "wave": [
+            0.002,
+            -0.012
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            -0.2
+          ],
+          "amplitude": 4.45,
+          "period": 3.43,
+          "phase": 0.88,
+          "wave": [
+            0.004,
+            -0.008
+          ]
+        }
+      },
+      "fog": {
+        "speed": 26,
+        "angle": 5,
+        "color": [
+          221,
+          226,
+          232
+        ],
+        "factor": 0.44,
+        "scale": 244
+      },
+      "advect": {
+        "b": {
+          "direction": [
+            16,
+            -2
+          ],
+          "amplitude": 16.12,
+          "period": 5.7
+        }
+      }
+    },
+    "parallax": 2.3
+  },
+  "particles": [],
+  "caption": null
+}

@@ -1,0 +1,92 @@
+{
+ "v": 1,
+ "image": "ep01_window_side_eye",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.525,
+    0.494
+   ],
+   "z": 1.23,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "pan",
+    "curve": "settle",
+    "start": 0,
+    "end": 2.85,
+    "hold": 0.42,
+    "uv": [
+     0.457,
+     0.418
+    ],
+    "z": 1.27,
+    "roll": 0,
+    "rack": 0
+   },
+   {
+    "shot": "push",
+    "curve": "creep",
+    "start": 2.85,
+    "end": 8,
+    "hold": 2,
+    "uv": [
+     0.439,
+     0.368
+    ],
+    "z": 1.54,
+    "roll": 0,
+    "rack": 0
+   }
+  ]
+ },
+ "layers": {
+  "overlay": false
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "advect",
+   "rain"
+  ],
+  "consts": {
+   "advect": {
+    "r": {
+     "direction": [
+      -21.0,
+      2.4
+     ],
+     "amplitude": 21.13669794457024,
+     "period": 1.65
+    },
+    "g": {
+     "direction": [
+      -8.0,
+      1.0
+     ],
+     "amplitude": 8.06225774829855,
+     "period": 1.65
+    }
+   },
+   "rain": {
+    "color": [
+     154,
+     186,
+     229
+    ],
+    "angle": 256,
+    "speed": 83,
+    "factor": 0.64
+   }
+  }
+ },
+ "particles": [],
+ "caption": null
+}

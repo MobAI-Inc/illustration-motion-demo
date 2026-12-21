@@ -1,0 +1,156 @@
+{
+ "v": 1,
+ "image": "ep02_serpent_shield",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.515,
+    0.457
+   ],
+   "z": 1.135,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "snap",
+    "curve": "burst",
+    "start": 0,
+    "end": 1.53,
+    "hold": 0.56,
+    "uv": [
+     0.572,
+     0.416
+    ],
+    "z": 1.493,
+    "roll": 0,
+    "rack": 0,
+    "impact": 0.72
+   },
+   {
+    "shot": "follow",
+    "curve": "settle",
+    "start": 1.53,
+    "end": 8,
+    "hold": 2.14,
+    "uv": [
+     0.533,
+     0.285
+    ],
+    "z": 1.884,
+    "roll": 0,
+    "rack": 0
+   }
+  ]
+ },
+ "layers": {
+  "overlay": true
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "flow",
+   "lightning",
+   "rain"
+  ],
+  "consts": {
+   "displace": {
+    "r": {
+     "direction": [
+      -6.0,
+      0.0
+     ],
+     "amplitude": 6.0,
+     "period": 1.8925256949336104,
+     "wave": [
+      0.006,
+      0.029
+     ]
+    },
+    "g": {
+     "direction": [
+      -1.85,
+      0.0
+     ],
+     "amplitude": 1.85,
+     "period": 1.6534698176788385,
+     "wave": [
+      0.0,
+      0.031
+     ]
+    },
+    "b": {
+     "direction": [
+      -8.0,
+      0.0
+     ],
+     "amplitude": 8.0,
+     "period": 2.855993321445266,
+     "wave": [
+      0.0,
+      0.018
+     ]
+    }
+   },
+   "rain": {
+    "color": [
+     209,
+     231,
+     246
+    ],
+    "angle": 258.19,
+    "speed": 956,
+    "factor": 0.52
+   },
+   "lightning": {
+    "trigger_at": 0.74,
+    "echoDelay": 0.253,
+    "echoGain": 0.48,
+    "duration": 0.68,
+    "factor": 0.41,
+    "color": [
+     170,
+     203,
+     246
+    ]
+   }
+  }
+ },
+ "particles": [
+  {
+   "preset": "spark_burst",
+   "name": "火花爆裂 / 撞击",
+   "renderer": "ParticleSystem2D",
+   "count": 48,
+   "speed": 359,
+   "life": 0.46,
+   "startSize": 26,
+   "angleVar": 126,
+   "alpha": 1,
+   "direction": "float",
+   "color": [
+    234,
+    235,
+    246
+   ],
+   "trigger_at": 0.72,
+   "origins": [
+    [
+     459,
+     607
+    ]
+   ],
+   "intensity": "medium",
+   "density_pct": 67,
+   "angle": 29,
+   "factor": 0.67,
+   "totalParticles": 32
+  }
+ ],
+ "caption": null
+}

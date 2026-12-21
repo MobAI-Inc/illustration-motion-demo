@@ -1,0 +1,3 @@
+{"v":1,"image":"shinjuku_station","size":[720,1280],
+"flow":{"consts":{"flicker":{"factor":0.33},"fog":{"factor":0.21,"bandY":0.55,"bandH":0.14,"speed":0.83},"tint":[0.68,0.82,1,1],"vignette":0.24}},
+"particles":[{"layer":"back","preset":"smoke","origins":[[15,715],[110,734],[230,703],[324,726],[421,699],[572,716],[665,702]],"totalParticles":15,"speed":34,"life":6.2,"startSize":62,"angle":176,"angleVar":9,"alpha":0.115,"direction":"drift","color":[172,202,232]}]}

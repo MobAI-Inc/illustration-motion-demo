@@ -1,0 +1,164 @@
+{
+  "v": 1,
+  "image": "ep08_open_air_bath_embrace",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.515,
+        0.475
+      ],
+      "z": 1.15,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "reveal",
+        "curve": "float",
+        "start": 0,
+        "end": 8,
+        "hold": 1.95,
+        "uv": [
+          0.501,
+          0.5
+        ],
+        "z": 1.025,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect",
+      "fog"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            4.6,
+            -1.5
+          ],
+          "amplitude": 6.15,
+          "period": 3.08,
+          "phase": 0.8,
+          "wave": [
+            0.011,
+            0
+          ]
+        },
+        "g": {
+          "direction": [
+            4.7,
+            1
+          ],
+          "amplitude": 4.55,
+          "period": 3.25,
+          "phase": 0,
+          "wave": [
+            0,
+            0.036
+          ]
+        },
+        "b": {
+          "direction": [
+            2,
+            0.8
+          ],
+          "amplitude": 3.65,
+          "period": 3.45,
+          "phase": 0.6,
+          "wave": [
+            0,
+            0.052
+          ]
+        }
+      },
+      "advect": {
+        "r": {
+          "direction": [
+            5,
+            -22
+          ],
+          "amplitude": 22.561,
+          "period": 3.3,
+          "phase": 0
+        }
+      },
+      "fog": {
+        "speed": 12,
+        "angle": 79,
+        "color": [
+          184,
+          198,
+          217
+        ],
+        "factor": 0.21,
+        "scale": 130
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "smoke",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 23,
+      "speed": 26,
+      "life": 3.7,
+      "startSize": 94,
+      "angle": 102,
+      "angleVar": 16,
+      "alpha": 0.32,
+      "direction": "up",
+      "color": [
+        205,
+        200,
+        204
+      ],
+      "intensity": "medium",
+      "density_pct": 67,
+      "origins": [
+        [
+          117,
+          1013
+        ],
+        [
+          220,
+          1033
+        ],
+        [
+          313,
+          996
+        ],
+        [
+          439,
+          1029
+        ],
+        [
+          604,
+          1006
+        ],
+        [
+          677,
+          958
+        ],
+        [
+          59,
+          974
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

@@ -1,0 +1,243 @@
+{
+ "v": 1,
+ "image": "ep23_talisman_flare",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.514,
+    0.526
+   ],
+   "z": 1.155,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "snap",
+    "curve": "burst",
+    "start": 0,
+    "end": 2.14,
+    "hold": 0.64,
+    "uv": [
+     0.528,
+     0.582
+    ],
+    "z": 1.412,
+    "roll": 0,
+    "rack": 0,
+    "impact": 1.32
+   },
+   {
+    "shot": "follow",
+    "curve": "settle",
+    "start": 2.14,
+    "end": 8,
+    "hold": 1.68,
+    "uv": [
+     0.506,
+     0.488
+    ],
+    "z": 1.473,
+    "roll": 0,
+    "rack": 0
+   }
+  ]
+ },
+ "layers": {
+  "overlay": true
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "advect",
+   "flow"
+  ],
+  "consts": {
+   "displace": {
+    "g": {
+     "direction": [
+      8.0,
+      0.0
+     ],
+     "amplitude": 8.0,
+     "period": 3.35,
+     "wave": [
+      0.0,
+      0.042
+     ]
+    }
+   },
+   "advect": {
+    "g": {
+     "direction": [
+      12.0,
+      -36.0
+     ],
+     "amplitude": 37.94733192202055,
+     "period": 1.95
+    }
+   }
+  }
+ },
+ "particles": [
+  {
+   "preset": "ember",
+   "name": "火星",
+   "renderer": "ParticleSystem2D",
+   "count": 36,
+   "speed": 85,
+   "life": 1.84,
+   "startSize": 10,
+   "angleVar": 27,
+   "alpha": 1,
+   "direction": "up",
+   "color": [
+    255,
+    164,
+    75
+   ],
+   "intensity": "medium",
+   "density_pct": 62,
+   "angle": 69,
+   "factor": 0.62,
+   "totalParticles": 22,
+   "origins": [
+    [
+     380,
+     796
+    ],
+    [
+     392,
+     796
+    ],
+    [
+     381,
+     797
+    ],
+    [
+     393,
+     797
+    ],
+    [
+     383,
+     798
+    ],
+    [
+     395,
+     798
+    ],
+    [
+     387,
+     799
+    ],
+    [
+     399,
+     799
+    ],
+    [
+     391,
+     800
+    ],
+    [
+     383,
+     801
+    ],
+    [
+     395,
+     801
+    ],
+    [
+     388,
+     802
+    ],
+    [
+     381,
+     803
+    ],
+    [
+     393,
+     803
+    ],
+    [
+     387,
+     804
+    ],
+    [
+     380,
+     805
+    ],
+    [
+     392,
+     805
+    ],
+    [
+     384,
+     806
+    ],
+    [
+     376,
+     807
+    ],
+    [
+     388,
+     807
+    ],
+    [
+     379,
+     808
+    ],
+    [
+     391,
+     808
+    ],
+    [
+     381,
+     809
+    ],
+    [
+     393,
+     809
+    ],
+    [
+     381,
+     810
+    ]
+   ]
+  },
+  {
+   "preset": "spark_burst",
+   "name": "火花爆裂 / 撞击",
+   "renderer": "ParticleSystem2D",
+   "count": 48,
+   "speed": 376,
+   "life": 0.83,
+   "startSize": 14,
+   "angleVar": 77,
+   "alpha": 1,
+   "direction": "up",
+   "color": [
+    255,
+    198,
+    108
+   ],
+   "trigger_at": 1.32,
+   "origins": [
+    [
+     377,
+     806
+    ]
+   ],
+   "intensity": "medium",
+   "density_pct": 96,
+   "angle": 82,
+   "factor": 0.96,
+   "totalParticles": 46
+  }
+ ],
+ "caption": null
+}

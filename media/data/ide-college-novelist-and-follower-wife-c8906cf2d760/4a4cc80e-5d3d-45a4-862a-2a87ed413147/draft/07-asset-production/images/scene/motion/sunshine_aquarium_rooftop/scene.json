@@ -1,0 +1,10 @@
+{
+  "v":1,"image":"sunshine_aquarium_rooftop","size":[720,1280],
+  "flow":{"consts":{"rays":{"factor":0.35,"originX":0.51,"slope":0.27},"tint":[0.93,0.99,1,1],"vignette":0.14}},
+  "particles":[
+    {"layer":"back","preset":"bubble","totalParticles":30,"speed":34,"life":4.3,"startSize":8,"angle":89,"angleVar":5,"alpha":0.63,"direction":"up","color":[174,235,244],
+     "origins":[[432,339],[464,322],[490,293],[554,314],[590,295],[615,304],[684,268],[706,251]]},
+    {"layer":"back","preset":"rain_splash","totalParticles":15,"speed":57,"life":0.68,"startSize":7.6,"angle":78,"angleVar":39,"alpha":0.67,"direction":"up","color":[222,250,251],
+     "origins":[[9,964],[29,953],[48,961],[69,949]]}
+  ]
+}

@@ -1,0 +1,3 @@
+{"v":1,"image":"shinjuku_yuri_cafe","size":[720,1280],
+"flow":{"consts":{"tint":[1,0.87,0.68,1],"vignette":0.26}},
+"particles":[{"layer":"back","preset":"dust","origins":[[710,305],[656,424],[613,558],[685,711],[548,528],[501,620],[463,469],[392,508],[321,611],[238,657],[148,566],[102,462],[368,803],[512,847]],"totalParticles":36,"speed":20,"life":8.6,"startSize":7,"angle":203,"angleVar":51,"alpha":0.69,"direction":"drift","color":[255,231,187]}]}

@@ -1,0 +1,2 @@
+{"v":1,"image":"chiba_seaside_inn_room","size":[720,1280],"flow":{"consts":{"flicker":{"factor":0.26},"tint":[1,0.81,0.57,1],"vignette":0.23}},"particles":[
+{"layer":"back","preset":"dust","totalParticles":30,"speed":16,"life":7.6,"startSize":7.5,"angle":164,"angleVar":46,"alpha":0.6,"direction":"drift","color":[255,216,161]}]}

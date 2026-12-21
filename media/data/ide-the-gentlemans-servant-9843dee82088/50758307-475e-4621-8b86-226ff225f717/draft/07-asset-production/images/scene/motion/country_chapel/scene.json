@@ -1,0 +1,4 @@
+{"v":1,"image":"country_chapel","size":[720,1280],
+"flow":{"consts":{"rays":{"factor":0.18,"originX":0.98,"slope":0.57},"tint":[1,0.91,0.73,1],"vignette":0.21}},
+"particles":[{"layer":"back","preset":"petal","totalParticles":13,"speed":39,"life":8,"startSize":12,"angle":262,"angleVar":19,"alpha":0.67,"direction":"down","color":[255,245,218],"origins":[[40,690],[114,749],[177,713],[264,397],[332,361],[439,395],[512,692],[615,763],[689,730]]},
+{"layer":"back","preset":"dust","totalParticles":27,"speed":15,"life":8,"startSize":6.5,"angle":202,"angleVar":50,"alpha":0.55,"direction":"drift","color":[255,236,189]}]}

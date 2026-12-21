@@ -1,0 +1,86 @@
+{
+ "v": 1,
+ "image": "ep09_water_clan_empty_stele",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.549,
+    0.642
+   ],
+   "z": 1.515,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "reveal",
+    "curve": "float",
+    "start": 0,
+    "end": 8,
+    "hold": 1.8,
+    "uv": [
+     0.508,
+     0.495
+    ],
+    "z": 1.036,
+    "roll": 0,
+    "rack": 0
+   }
+  ]
+ },
+ "layers": {
+  "overlay": false
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "flow",
+   "fog",
+   "rain"
+  ],
+  "consts": {
+   "displace": {
+    "r": {
+     "direction": [
+      -0.55,
+      -1.85
+     ],
+     "amplitude": 1.9300259065618781,
+     "period": 1.649996141591278,
+     "wave": [
+      0.0,
+      0.44
+     ]
+    }
+   },
+   "rain": {
+    "color": [
+     192,
+     212,
+     236
+    ],
+    "angle": 270,
+    "speed": 914,
+    "factor": 0.54
+   },
+   "fog": {
+    "color": [
+     192,
+     211,
+     234
+    ],
+    "angle": 180,
+    "speed": 18,
+    "factor": 0.2924,
+    "scale": 108
+   }
+  }
+ },
+ "particles": [],
+ "caption": null
+}

@@ -1,0 +1,100 @@
+{
+  "v": 1,
+  "image": "ep09_gps_bruise_turning_point",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.54,
+        0.57
+      ],
+      "z": 1.21,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "ramp",
+        "start": 0,
+        "end": 2.85,
+        "hold": 0.36,
+        "uv": [
+          0.503,
+          0.421
+        ],
+        "z": 1.22,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "settle",
+        "start": 2.85,
+        "end": 8,
+        "hold": 2.15,
+        "uv": [
+          0.518,
+          0.384
+        ],
+        "z": 1.33,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 0.94,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1.65,
+            0.45
+          ],
+          "amplitude": 3.85,
+          "period": 3.24,
+          "phase": 0.1,
+          "wave": [
+            0,
+            -0.017
+          ]
+        },
+        "g": {
+          "direction": [
+            0.25,
+            -1.35
+          ],
+          "amplitude": 3.15,
+          "period": 3.38,
+          "phase": 0.6
+        },
+        "b": {
+          "direction": [
+            -1.55,
+            -2.45
+          ],
+          "amplitude": 4.6,
+          "period": 3.02,
+          "phase": 1.4,
+          "wave": [
+            -0.005,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

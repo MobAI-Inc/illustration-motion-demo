@@ -1,0 +1,139 @@
+{
+  "v": 1,
+  "image": "ep16_rain_stand_aside",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.486,
+        0.506
+      ],
+      "z": 1.026,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "dutch",
+        "curve": "creep",
+        "start": 0,
+        "end": 2.65,
+        "hold": 0.42,
+        "uv": [
+          0.473,
+          0.471
+        ],
+        "z": 1.073,
+        "roll": -0.52,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "settle",
+        "start": 2.65,
+        "end": 8,
+        "hold": 2,
+        "uv": [
+          0.5,
+          0.493
+        ],
+        "z": 1.013,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1.0,
+    "modules": [
+      "flow",
+      "rain",
+      "lightning",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.22
+          ],
+          "amplitude": 6.15,
+          "period": 2.65,
+          "phase": 0.42,
+          "wave": [
+            0.006,
+            0.009
+          ]
+        },
+        "g": {
+          "direction": [
+            -1,
+            0.09
+          ],
+          "amplitude": 4.55,
+          "period": 2.98,
+          "phase": 0.76,
+          "wave": [
+            0.004,
+            0.008
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.97,
+            0.17
+          ],
+          "amplitude": 3.95,
+          "period": 3.17,
+          "phase": 1.04,
+          "wave": [
+            0.003,
+            0.007
+          ]
+        }
+      },
+      "rain": {
+        "speed": 554,
+        "angle": 260,
+        "color": [
+          187,
+          207,
+          225
+        ],
+        "factor": 0.72
+      },
+      "lightning": {
+        "trigger_at": 0.43,
+        "duration": 0.76,
+        "echoDelay": 0.41,
+        "echoGain": 0.42,
+        "color": [
+          239,
+          245,
+          249
+        ],
+        "factor": 0.22
+      },
+      "advect": {
+        "r": {
+          "direction": [
+            -2.5,
+            0.55
+          ],
+          "amplitude": 2.56,
+          "period": 2.65
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

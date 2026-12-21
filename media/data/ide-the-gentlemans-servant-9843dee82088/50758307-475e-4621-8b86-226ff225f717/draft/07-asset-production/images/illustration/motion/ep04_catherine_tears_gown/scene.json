@@ -1,0 +1,152 @@
+{
+  "v": 1,
+  "image": "ep04_catherine_tears_gown",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.49,
+        0.537
+      ],
+      "z": 1.068,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "ramp",
+        "start": 0,
+        "end": 2.2,
+        "hold": 0.33,
+        "uv": [
+          0.51,
+          0.488
+        ],
+        "z": 1.1,
+        "roll": -1.15,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "settle",
+        "start": 2.2,
+        "end": 8,
+        "hold": 2.18,
+        "uv": [
+          0.504,
+          0.492
+        ],
+        "z": 1.046,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            5.04371,
+            2.14275
+          ],
+          "amplitude": 5.48,
+          "period": 2.84,
+          "phase": 0.67,
+          "wave": [
+            0.009,
+            0.016
+          ]
+        },
+        "g": {
+          "direction": [
+            -3.36348,
+            1.16646
+          ],
+          "amplitude": 3.56,
+          "period": 3.47,
+          "phase": 1.32,
+          "wave": [
+            0.006,
+            0.01
+          ]
+        },
+        "b": {
+          "direction": [
+            -3.98892,
+            1.03098
+          ],
+          "amplitude": 4.12,
+          "period": 3.12,
+          "phase": 1.02,
+          "wave": [
+            0.008,
+            0.015
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 20,
+      "speed": 18,
+      "life": 3.15,
+      "startSize": 8.3,
+      "angle": 72,
+      "angleVar": 18,
+      "alpha": 0.66,
+      "direction": "up",
+      "color": [
+        179,
+        135,
+        94
+      ],
+      "origins": [
+        [
+          61,
+          573
+        ],
+        [
+          102,
+          536
+        ],
+        [
+          124,
+          501
+        ],
+        [
+          68,
+          461
+        ],
+        [
+          97,
+          600
+        ],
+        [
+          148,
+          449
+        ],
+        [
+          54,
+          522
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

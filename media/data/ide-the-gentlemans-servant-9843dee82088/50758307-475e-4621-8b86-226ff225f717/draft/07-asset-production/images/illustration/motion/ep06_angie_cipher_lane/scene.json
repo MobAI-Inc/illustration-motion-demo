@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "image": "ep06_angie_cipher_lane",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.503,
+        0.512
+      ],
+      "z": 1.19,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "float",
+        "start": 0,
+        "end": 2.9,
+        "hold": 0.18,
+        "uv": [
+          0.535,
+          0.434
+        ],
+        "z": 1.23,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 2.9,
+        "end": 8,
+        "hold": 1.2,
+        "uv": [
+          0.575,
+          0.399
+        ],
+        "z": 1.32,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "fog"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -4.94291,
+            1.12805
+          ],
+          "amplitude": 5.07,
+          "period": 3.31,
+          "phase": 1,
+          "wave": [
+            0.005,
+            0.017
+          ]
+        },
+        "g": {
+          "direction": [
+            -3.97981,
+            0.56702
+          ],
+          "amplitude": 4.02,
+          "period": 3.49,
+          "phase": 0.38,
+          "wave": [
+            0.004,
+            0.012
+          ]
+        },
+        "b": {
+          "direction": [
+            -3.50221,
+            -0.87555
+          ],
+          "amplitude": 3.61,
+          "period": 3.12,
+          "phase": 0.5,
+          "wave": [
+            0.006,
+            0.022
+          ]
+        }
+      },
+      "fog": {
+        "speed": 16,
+        "angle": 173,
+        "color": [
+          225,
+          228,
+          230
+        ],
+        "factor": 0.32,
+        "scale": 178
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

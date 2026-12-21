@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "image": "ep12_door_crack_gaze",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.491,
+        0.516
+      ],
+      "z": 1.053,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "creep",
+        "start": 0,
+        "end": 5.2,
+        "hold": 0.65,
+        "uv": [
+          0.508,
+          0.476
+        ],
+        "z": 1.061,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "float",
+        "start": 5.2,
+        "end": 8,
+        "hold": 1.32,
+        "uv": [
+          0.505,
+          0.492
+        ],
+        "z": 1.033,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1.0,
+    "modules": [
+      "flow",
+      "fog"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1,
+            0.11
+          ],
+          "amplitude": 4.63,
+          "period": 3.49,
+          "phase": 0.54,
+          "wave": [
+            0.003,
+            -0.007
+          ]
+        },
+        "g": {
+          "direction": [
+            1,
+            0.22
+          ],
+          "amplitude": 3.53,
+          "period": 3.42,
+          "phase": 0.3,
+          "wave": [
+            -0.003,
+            -0.011
+          ]
+        },
+        "b": {
+          "direction": [
+            0.55,
+            -1
+          ],
+          "amplitude": 3.57,
+          "period": 3.37,
+          "phase": 1.62,
+          "wave": [
+            0.006,
+            -0.005
+          ]
+        }
+      },
+      "fog": {
+        "speed": 6,
+        "angle": 12,
+        "scale": 195,
+        "color": [
+          44,
+          62,
+          76
+        ],
+        "factor": 0.12
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

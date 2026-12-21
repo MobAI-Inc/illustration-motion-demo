@@ -1,0 +1,12 @@
+{
+  "v":1,"image":"mormont_manor_stables_woods","size":[720,1280],
+  "flow":{"consts":{
+    "fog":{"factor":0.48,"bandY":0.54,"bandH":0.25,"speed":0.67},
+    "rays":{"factor":0.16,"originX":0.94,"slope":0.21},
+    "tint":[0.79,0.86,0.95,1],"vignette":0.22
+  }},
+  "particles":[
+    {"preset":"smoke","layer":"back","origins":[[690,610],[644,734],[551,665],[713,781],[606,552],[480,594]],"totalParticles":13,"speed":23,"life":8,"startSize":105,"angle":173,"angleVar":12,"alpha":0.15,"direction":"drift","color":[183,197,213]},
+    {"preset":"dust","layer":"back","origins":[[141,119],[286,178],[439,93],[639,201],[704,347],[516,302],[367,382],[182,458],[98,565],[529,521],[675,602],[415,719],[555,811],[705,885],[249,744],[121,818]],"totalParticles":39,"speed":33,"life":8.2,"startSize":7.5,"angle":217,"angleVar":29,"alpha":0.61,"direction":"down","color":[220,230,241]}
+  ]
+}

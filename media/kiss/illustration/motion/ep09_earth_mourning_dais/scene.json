@@ -1,0 +1,98 @@
+{
+ "v": 1,
+ "image": "ep09_earth_mourning_dais",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.492,
+    0.564
+   ],
+   "z": 1.215,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "reveal",
+    "curve": "float",
+    "start": 0,
+    "end": 8,
+    "hold": 1.9,
+    "uv": [
+     0.508,
+     0.505
+    ],
+    "z": 1.035,
+    "roll": 0,
+    "rack": 0
+   }
+  ]
+ },
+ "layers": {
+  "overlay": true
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "flow",
+   "fog",
+   "rain"
+  ],
+  "consts": {
+   "displace": {
+    "r": {
+     "direction": [
+      -5.9,
+      0.0
+     ],
+     "amplitude": 5.9,
+     "period": 3.674377372619641,
+     "wave": [
+      0.011,
+      -0.024
+     ]
+    },
+    "g": {
+     "direction": [
+      -4.0,
+      0.0
+     ],
+     "amplitude": 4.0,
+     "period": 7.139983303613167,
+     "wave": [
+      0.0,
+      0.04
+     ]
+    }
+   },
+   "rain": {
+    "color": [
+     195,
+     209,
+     215
+    ],
+    "angle": 268.3961372288451,
+    "speed": 576,
+    "factor": 1
+   },
+   "fog": {
+    "color": [
+     147,
+     165,
+     176
+    ],
+    "angle": 174,
+    "speed": 23,
+    "factor": 0.157,
+    "scale": 133
+   }
+  }
+ },
+ "particles": [],
+ "caption": null
+}

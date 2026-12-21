@@ -1,0 +1,166 @@
+{
+  "v": 1,
+  "image": "ep07_train_phone_silenced",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.573,
+        0.581
+      ],
+      "z": 1.26,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "float",
+        "start": 0,
+        "end": 3.9,
+        "hold": 0.32,
+        "uv": [
+          0.53,
+          0.469
+        ],
+        "z": 1.17,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "reveal",
+        "curve": "settle",
+        "start": 3.9,
+        "end": 8,
+        "hold": 1.62,
+        "uv": [
+          0.504,
+          0.484
+        ],
+        "z": 1.035,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            3.1,
+            0.6
+          ],
+          "amplitude": 4.45,
+          "period": 3.18,
+          "phase": 0,
+          "wave": [
+            0,
+            -0.013
+          ]
+        },
+        "g": {
+          "direction": [
+            2.6,
+            -0.45
+          ],
+          "amplitude": 3.85,
+          "period": 3.34,
+          "phase": 0.4,
+          "wave": [
+            0,
+            -0.015
+          ]
+        },
+        "b": {
+          "direction": [
+            -1.25,
+            0
+          ],
+          "amplitude": 3.1,
+          "period": 3.05,
+          "phase": 0
+        }
+      },
+      "advect": {
+        "b": {
+          "direction": [
+            -17,
+            0
+          ],
+          "amplitude": 17.0,
+          "period": 2.6,
+          "phase": 0
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 19,
+      "speed": 14,
+      "life": 4.1,
+      "startSize": 15,
+      "angle": 40,
+      "angleVar": 18,
+      "alpha": 0.86,
+      "direction": "float",
+      "color": [
+        255,
+        216,
+        141
+      ],
+      "intensity": "medium",
+      "density_pct": 48,
+      "origins": [
+        [
+          16,
+          658
+        ],
+        [
+          25,
+          533
+        ],
+        [
+          87,
+          421
+        ],
+        [
+          46,
+          828
+        ],
+        [
+          62,
+          962
+        ],
+        [
+          126,
+          377
+        ],
+        [
+          187,
+          290
+        ],
+        [
+          290,
+          347
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

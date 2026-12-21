@@ -1,0 +1,104 @@
+{
+  "v": 1,
+  "image": "ep14_blindfold_whisper",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.471,
+        0.539
+      ],
+      "z": 1.105,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "float",
+        "end": 4.85,
+        "hold": 0.28,
+        "uv": [
+          0.474,
+          0.412
+        ],
+        "z": 1.27,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "creep",
+        "end": 8,
+        "hold": 1.07,
+        "uv": [
+          0.514,
+          0.384
+        ],
+        "z": 1.33,
+        "roll": 0,
+        "rack": 0,
+        "start": 4.85
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1.0,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "amplitude": 4.31,
+          "period": 3.14,
+          "direction": [
+            1,
+            -0.56
+          ],
+          "phase": 0.74,
+          "wave": [
+            0.004,
+            -0.018
+          ]
+        },
+        "g": {
+          "amplitude": 3.64,
+          "period": 3.56,
+          "direction": [
+            1,
+            0.21
+          ],
+          "phase": 0.26,
+          "wave": [
+            -0.004,
+            -0.013
+          ]
+        },
+        "b": {
+          "amplitude": 5.58,
+          "period": 2.26,
+          "direction": [
+            0.37,
+            -1
+          ],
+          "phase": 1.23,
+          "wave": [
+            0.012,
+            0.026
+          ]
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

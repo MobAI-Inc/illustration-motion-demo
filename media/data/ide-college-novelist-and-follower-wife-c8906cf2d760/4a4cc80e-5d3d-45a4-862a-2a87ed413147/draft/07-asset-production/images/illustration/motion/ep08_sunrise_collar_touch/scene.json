@@ -1,0 +1,110 @@
+{
+  "v": 1,
+  "image": "ep08_sunrise_collar_touch",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.51,
+        0.503
+      ],
+      "z": 1.09,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "float",
+        "start": 0,
+        "end": 8,
+        "hold": 3,
+        "uv": [
+          0.562,
+          0.427
+        ],
+        "z": 1.28,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "god_rays"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            5.8,
+            -1.35
+          ],
+          "amplitude": 5.4,
+          "period": 3.12,
+          "phase": 0.1,
+          "wave": [
+            0.002,
+            -0.018
+          ]
+        },
+        "g": {
+          "direction": [
+            4.3,
+            -0.75
+          ],
+          "amplitude": 4.45,
+          "period": 3.28,
+          "phase": 0.7,
+          "wave": [
+            0,
+            -0.015
+          ]
+        },
+        "b": {
+          "direction": [
+            -3.25,
+            1.4
+          ],
+          "amplitude": 3.75,
+          "period": 3.48,
+          "phase": 0,
+          "wave": [
+            0,
+            0.045
+          ]
+        }
+      },
+      "rays": {
+        "origin": [
+          662,
+          314
+        ],
+        "direction": [
+          -472,
+          201
+        ],
+        "width": 74,
+        "length": 770,
+        "period": 5.8,
+        "color": [
+          255,
+          187,
+          111
+        ],
+        "factor": 0.23
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

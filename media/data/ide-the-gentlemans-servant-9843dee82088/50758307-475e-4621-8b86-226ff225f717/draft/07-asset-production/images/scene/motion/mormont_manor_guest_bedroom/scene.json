@@ -1,0 +1,4 @@
+{"v":1,"image":"mormont_manor_guest_bedroom","size":[720,1280],
+"flow":{"consts":{"flicker":{"factor":0.25},"tint":[1,0.85,0.68,1],"vignette":0.28}},
+"particles":[{"layer":"back","preset":"dust","totalParticles":29,"speed":16,"life":8.5,"startSize":7.5,"angle":68,"angleVar":48,"alpha":0.59,"direction":"drift","color":[250,225,199]},
+{"layer":"back","preset":"dust","origins":[[7,945],[46,883],[19,1010],[92,971],[28,799]],"totalParticles":10,"speed":29,"life":6,"startSize":8,"angle":69,"angleVar":20,"alpha":0.51,"direction":"up","color":[255,185,116]}]}

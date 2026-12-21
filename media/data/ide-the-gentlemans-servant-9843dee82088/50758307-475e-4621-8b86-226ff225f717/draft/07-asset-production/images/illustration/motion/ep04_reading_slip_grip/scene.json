@@ -1,0 +1,191 @@
+{
+  "v": 1,
+  "image": "ep04_reading_slip_grip",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.489,
+        0.539
+      ],
+      "z": 1.136,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "float",
+        "start": 0,
+        "end": 5.95,
+        "hold": 1.06,
+        "uv": [
+          0.494,
+          0.401
+        ],
+        "z": 1.317,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "creep",
+        "start": 5.95,
+        "end": 8,
+        "hold": 0.96,
+        "uv": [
+          0.509,
+          0.396
+        ],
+        "z": 1.337,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            5.87886,
+            -1.70099
+          ],
+          "amplitude": 6.12,
+          "period": 3.09,
+          "phase": 0.48,
+          "wave": [
+            0.002,
+            0.012
+          ]
+        },
+        "g": {
+          "direction": [
+            4.36263,
+            -1.18231
+          ],
+          "amplitude": 4.52,
+          "period": 3.29,
+          "phase": 0.94,
+          "wave": [
+            0.004,
+            0.014
+          ]
+        },
+        "b": {
+          "direction": [
+            5.66882,
+            1.36141
+          ],
+          "amplitude": 5.83,
+          "period": 2.76,
+          "phase": 1.74,
+          "wave": [
+            0.013,
+            0.007
+          ]
+        }
+      },
+      "advect": {
+        "b": {
+          "direction": [
+            17,
+            23
+          ],
+          "amplitude": 28.6007,
+          "period": 2.97
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "snow",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 66,
+      "speed": 56,
+      "life": 4.2,
+      "startSize": 9.3,
+      "angle": 279,
+      "angleVar": 8,
+      "alpha": 0.88,
+      "direction": "down_right",
+      "color": [
+        206,
+        222,
+        235
+      ],
+      "origins": [
+        [
+          34,
+          45
+        ],
+        [
+          121,
+          39
+        ],
+        [
+          199,
+          15
+        ],
+        [
+          275,
+          33
+        ],
+        [
+          43,
+          230
+        ],
+        [
+          27,
+          403
+        ],
+        [
+          262,
+          461
+        ],
+        [
+          280,
+          512
+        ],
+        [
+          306,
+          124
+        ],
+        [
+          75,
+          118
+        ],
+        [
+          255,
+          864
+        ],
+        [
+          286,
+          943
+        ],
+        [
+          21,
+          728
+        ],
+        [
+          162,
+          87
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

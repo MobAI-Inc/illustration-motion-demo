@@ -1,0 +1,2 @@
+{"v":1,"image":"chiba_seaside_inn_beach","size":[720,1280],"flow":{"consts":{"fog":{"factor":0.32,"bandY":0.396,"bandH":0.086,"speed":1.12},"tint":[0.89,0.89,1,1],"vignette":0.13}},"particles":[
+{"layer":"back","preset":"dust","origins":[[184,540],[233,559],[286,572],[327,560],[366,590],[412,606],[453,596],[497,629],[554,646],[591,631],[638,666],[685,678],[674,567],[613,547],[567,528]],"totalParticles":36,"speed":28,"life":2.7,"startSize":7.5,"angle":151,"angleVar":26,"alpha":0.76,"direction":"drift","color":[255,235,210]}]}

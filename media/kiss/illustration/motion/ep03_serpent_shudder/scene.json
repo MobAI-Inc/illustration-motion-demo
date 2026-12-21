@@ -1,0 +1,102 @@
+{
+ "v": 1,
+ "image": "ep03_serpent_shudder",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.52,
+    0.475
+   ],
+   "z": 1.105,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "snap",
+    "curve": "burst",
+    "start": 0,
+    "end": 1.67,
+    "hold": 0.6,
+    "uv": [
+     0.535,
+     0.438
+    ],
+    "z": 1.295,
+    "roll": 0,
+    "rack": 0,
+    "impact": 0.89
+   },
+   {
+    "shot": "push",
+    "curve": "creep",
+    "start": 1.67,
+    "end": 8,
+    "hold": 1.4,
+    "uv": [
+     0.565,
+     0.394
+    ],
+    "z": 1.6,
+    "roll": 0,
+    "rack": 0
+   }
+  ]
+ },
+ "layers": {
+  "overlay": false
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "flow",
+   "lightning",
+   "rain"
+  ],
+  "consts": {
+   "displace": {
+    "r": {
+     "direction": [
+      0.0,
+      0.74
+     ],
+     "amplitude": 0.74,
+     "period": 1.9039955476301778,
+     "wave": [
+      0.023,
+      0
+     ]
+    }
+   },
+   "rain": {
+    "color": [
+     215,
+     220,
+     236
+    ],
+    "angle": 269.61,
+    "speed": 942,
+    "factor": 1
+   },
+   "lightning": {
+    "trigger_at": 0.89,
+    "echoDelay": 0.235,
+    "echoGain": 0.44,
+    "duration": 0.68,
+    "factor": 0.38,
+    "color": [
+     170,
+     204,
+     246
+    ]
+   }
+  }
+ },
+ "particles": [],
+ "caption": null
+}

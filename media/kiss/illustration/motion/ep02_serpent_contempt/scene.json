@@ -1,0 +1,112 @@
+{
+ "v": 1,
+ "image": "ep02_serpent_contempt",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.568,
+    0.426
+   ],
+   "z": 1.22,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "push",
+    "curve": "creep",
+    "start": 0,
+    "end": 3.62,
+    "hold": 0.55,
+    "uv": [
+     0.657,
+     0.346
+    ],
+    "z": 1.49,
+    "roll": 0,
+    "rack": 0
+   },
+   {
+    "shot": "pan",
+    "curve": "settle",
+    "start": 3.62,
+    "end": 8,
+    "hold": 1.97,
+    "uv": [
+     0.639,
+     0.422
+    ],
+    "z": 1.45,
+    "roll": 0,
+    "rack": 0
+   }
+  ]
+ },
+ "layers": {
+  "overlay": false
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "advect",
+   "flow",
+   "lightning",
+   "rain"
+  ],
+  "consts": {
+   "displace": {
+    "r": {
+     "direction": [
+      0.55,
+      1.95
+     ],
+     "amplitude": 2.026079958935481,
+     "period": 4.9,
+     "wave": [
+      0.0,
+      -0.004
+     ]
+    }
+   },
+   "advect": {
+    "g": {
+     "direction": [
+      -32.0,
+      4.0
+     ],
+     "amplitude": 32.2490309931942,
+     "period": 5.7
+    }
+   },
+   "rain": {
+    "color": [
+     204,
+     214,
+     236
+    ],
+    "angle": 257.69,
+    "speed": 762,
+    "factor": 0.53
+   },
+   "lightning": {
+    "trigger_at": 2.72,
+    "echoDelay": 0.235,
+    "echoGain": 0.44,
+    "duration": 0.68,
+    "factor": 0.48,
+    "color": [
+     175,
+     209,
+     246
+    ]
+   }
+  }
+ },
+ "particles": [],
+ "caption": null
+}

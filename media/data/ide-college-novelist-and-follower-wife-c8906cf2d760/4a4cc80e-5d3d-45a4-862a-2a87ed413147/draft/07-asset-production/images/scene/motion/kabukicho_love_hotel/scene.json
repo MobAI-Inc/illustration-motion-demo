@@ -1,0 +1,2 @@
+{"v":1,"image":"kabukicho_love_hotel","size":[720,1280],"flow":{"consts":{"fog":{"factor":0.2,"bandY":0.535,"bandH":0.19,"speed":0.47},"flicker":{"factor":0.3},"tint":[1,0.78,0.81,1],"vignette":0.25}},"particles":[
+{"layer":"back","preset":"dust","origins":[[60,374],[111,332],[151,462],[185,385],[205,509],[242,436],[272,358],[279,580],[342,571],[416,625],[455,536],[498,597],[531,493],[562,432],[622,551],[667,493],[689,601]],"totalParticles":31,"speed":24,"life":5.3,"startSize":7.8,"angle":121,"angleVar":68,"alpha":0.65,"direction":"up","color":[255,204,165]}]}

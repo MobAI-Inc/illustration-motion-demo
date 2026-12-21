@@ -1,0 +1,2 @@
+{"v":1,"image":"comitia_venue_terrace","size":[720,1280],"flow":{"consts":{"rays":{"factor":0.22,"originX":0.99,"slope":0.36},"tint":[1,0.94,0.83,1],"vignette":0.1}},"particles":[
+{"layer":"back","preset":"petal","origins":[[707,729],[688,824],[710,995],[662,897],[705,629],[695,474],[700,342],[674,183]],"totalParticles":15,"speed":83,"life":7.9,"startSize":18,"angle":188,"angleVar":24,"alpha":0.74,"direction":"drift","color":[255,200,169]}]}

@@ -1,0 +1,3 @@
+{"v":1,"image":"kabukicho_love_hotel_room","size":[720,1280],
+"flow":{"consts":{"tint":[1,0.79,0.63,1],"vignette":0.29}},
+"particles":[{"layer":"back","preset":"dust","origins":[[9,386],[33,512],[19,643],[89,433],[108,562],[172,704],[432,457],[523,533],[572,605],[494,711]],"totalParticles":32,"speed":19,"life":7.6,"startSize":6.8,"angle":29,"angleVar":54,"alpha":0.59,"direction":"drift","color":[255,221,183]}]}

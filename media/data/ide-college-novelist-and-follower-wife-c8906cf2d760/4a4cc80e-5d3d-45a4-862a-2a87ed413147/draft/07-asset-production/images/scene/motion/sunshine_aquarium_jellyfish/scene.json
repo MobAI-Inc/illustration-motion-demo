@@ -1,0 +1,10 @@
+{
+  "v":1,"image":"sunshine_aquarium_jellyfish","size":[720,1280],
+  "flow":{"consts":{"rays":{"factor":0.48,"originX":0.51,"slope":0.07},"flicker":{"factor":0.3},"tint":[0.48,0.86,1,1],"vignette":0.22}},
+  "particles":[
+    {"layer":"back","preset":"bubble","totalParticles":33,"speed":37,"life":5.1,"startSize":8.6,"angle":90,"angleVar":5,"alpha":0.61,"direction":"up","color":[166,229,250],
+     "origins":[[46,793],[96,729],[64,682],[297,773],[357,739],[426,782],[491,765],[650,723],[676,799]]},
+    {"layer":"back","preset":"bubble","totalParticles":24,"speed":24,"life":4.6,"startSize":6.5,"angle":84,"angleVar":11,"alpha":0.68,"direction":"up","color":[196,241,255],
+     "origins":[[92,216],[167,179],[246,161],[309,143],[396,155],[484,166],[537,178],[617,218]]}
+  ]
+}

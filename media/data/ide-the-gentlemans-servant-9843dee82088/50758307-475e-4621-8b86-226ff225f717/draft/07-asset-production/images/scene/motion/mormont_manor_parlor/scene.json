@@ -1,0 +1,4 @@
+{"v":1,"image":"mormont_manor_parlor","size":[720,1280],
+"flow":{"consts":{"rays":{"factor":0.16,"originX":0.86,"slope":0.38},"tint":[1,0.94,0.86,1],"vignette":0.21}},
+"particles":[{"layer":"back","preset":"smoke","origins":[[390,916],[398,913]],"totalParticles":9,"speed":29,"life":4,"startSize":22,"angle":101,"angleVar":11,"alpha":0.22,"direction":"up","color":[238,234,230]},
+{"layer":"back","preset":"dust","totalParticles":30,"speed":20,"life":7,"startSize":7.5,"angle":198,"angleVar":49,"alpha":0.62,"direction":"drift","color":[255,241,216]}]}

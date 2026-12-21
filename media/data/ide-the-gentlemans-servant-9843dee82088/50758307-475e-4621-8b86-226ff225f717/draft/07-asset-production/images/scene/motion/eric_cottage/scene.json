@@ -1,0 +1,4 @@
+{"v":1,"image":"eric_cottage","size":[720,1280],
+"flow":{"consts":{"flicker":{"factor":0.65},"rays":{"factor":0.21,"originX":1,"slope":0.32},"tint":[1,0.89,0.76,1],"vignette":0.34}},
+"particles":[{"layer":"back","preset":"smoke","origins":[[8,892],[22,910],[4,855]],"totalParticles":10,"speed":35,"life":5.5,"startSize":51,"angle":83,"angleVar":10,"alpha":0.17,"direction":"up","color":[171,166,159]},
+{"layer":"back","preset":"dust","totalParticles":24,"speed":15,"life":7,"startSize":7,"angle":248,"angleVar":45,"alpha":0.53,"direction":"drift","color":[236,222,199]}]}

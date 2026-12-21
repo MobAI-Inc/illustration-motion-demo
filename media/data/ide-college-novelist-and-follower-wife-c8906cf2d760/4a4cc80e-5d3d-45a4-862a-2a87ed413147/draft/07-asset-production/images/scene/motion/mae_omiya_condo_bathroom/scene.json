@@ -1,0 +1,4 @@
+{"v":1,"image":"mae_omiya_condo_bathroom","size":[720,1280],
+"flow":{"consts":{"rays":{"originX":0.99,"slope":0.16,"factor":0.29},"tint":[0.75,0.89,0.98,1],"vignette":0.32}},
+"particles":[{"layer":"back","preset":"rain_splash","origins":[[659,926],[667,927],[673,925],[681,922]],"totalParticles":13,"speed":61,"life":0.42,"startSize":4.4,"angle":99,"angleVar":68,"alpha":0.62,"direction":"up","color":[215,243,255]},
+{"layer":"back","preset":"dust","totalParticles":22,"speed":13,"life":8,"startSize":5.6,"angle":252,"angleVar":37,"alpha":0.47,"direction":"drift","color":[196,219,232]}]}

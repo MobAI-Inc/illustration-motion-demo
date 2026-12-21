@@ -1,0 +1,4 @@
+{"v":1,"image":"capital_townhouse_study","size":[720,1280],
+"flow":{"consts":{"flicker":{"factor":0.79},"tint":[1,0.73,0.43,1],"vignette":0.37}},
+"particles":[{"layer":"back","preset":"dust","totalParticles":28,"speed":20,"life":7.5,"startSize":6.5,"angle":84,"angleVar":30,"alpha":0.59,"direction":"up","color":[255,207,137],"origins":[[32,642],[102,704],[148,624],[184,753],[223,611],[265,707],[292,645],[342,743],[398,682],[459,760]]},
+{"layer":"back","preset":"smoke","totalParticles":6,"speed":17,"life":4.6,"startSize":24,"angle":98,"angleVar":12,"alpha":0.105,"direction":"up","color":[240,206,165],"origins":[[225,617],[265,639],[187,642]]}]}

@@ -1,0 +1,163 @@
+{
+  "v": 1,
+  "image": "ep01_orchid_bath_mirror",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.591,
+        0.414
+      ],
+      "z": 1.29,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "follow",
+        "curve": "settle",
+        "start": 0,
+        "end": 4.86,
+        "hold": 0.82,
+        "uv": [
+          0.594,
+          0.551
+        ],
+        "z": 1.32,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "drift",
+        "curve": "float",
+        "start": 4.86,
+        "end": 8,
+        "hold": 1.24,
+        "uv": [
+          0.55,
+          0.53
+        ],
+        "z": 1.22,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "fog",
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "fog": {
+        "speed": 14,
+        "angle": 98,
+        "scale": 197,
+        "color": [
+          140,
+          125,
+          118
+        ],
+        "factor": 0.19
+      },
+      "displace": {
+        "r": {
+          "direction": [
+            1.36,
+            0.4
+          ],
+          "amplitude": 3.2,
+          "period": 3.54,
+          "phase": 0.65,
+          "wave": [
+            0.002,
+            0.016
+          ]
+        },
+        "g": {
+          "direction": [
+            1.73,
+            0.35
+          ],
+          "amplitude": 4.15,
+          "period": 3.5,
+          "phase": 1.4,
+          "wave": [
+            0.007,
+            0.003
+          ]
+        }
+      },
+      "advect": {
+        "b": {
+          "direction": [
+            -3,
+            -16
+          ],
+          "amplitude": 16.2788,
+          "period": 3.95,
+          "phase": 0.1
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "smoke",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 14,
+      "speed": 29,
+      "life": 4.2,
+      "startSize": 79,
+      "angle": 102,
+      "angleVar": 16,
+      "alpha": 0.32,
+      "direction": "up",
+      "color": [
+        196,
+        173,
+        162
+      ],
+      "origins": [
+        [
+          357,
+          845
+        ],
+        [
+          410,
+          857
+        ],
+        [
+          375,
+          825
+        ],
+        [
+          318,
+          830
+        ],
+        [
+          278,
+          687
+        ],
+        [
+          203,
+          700
+        ],
+        [
+          123,
+          707
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

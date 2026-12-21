@@ -1,0 +1,136 @@
+{
+  "v": 1,
+  "image": "ep02_bitter_lemon_confession",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.531,
+        0.49
+      ],
+      "z": 1.21,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "drift",
+        "curve": "creep",
+        "start": 0,
+        "end": 8,
+        "hold": 2.05,
+        "uv": [
+          0.461,
+          0.467
+        ],
+        "z": 1.14,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -1.04903,
+            -3.69393
+          ],
+          "amplitude": 3.84,
+          "period": 3.53,
+          "phase": 0.3,
+          "wave": [
+            0.002,
+            0.003
+          ]
+        },
+        "g": {
+          "direction": [
+            3.11231,
+            -0.69975
+          ],
+          "amplitude": 3.19,
+          "period": 3.6,
+          "phase": 1.7,
+          "wave": [
+            0.006,
+            -0.009
+          ]
+        },
+        "b": {
+          "direction": [
+            -1.23904,
+            -5.64563
+          ],
+          "amplitude": 5.78,
+          "period": 2.74,
+          "phase": 0.4,
+          "wave": [
+            0.047,
+            0.005
+          ]
+        }
+      },
+      "advect": {
+        "b": {
+          "direction": [
+            -2,
+            -15
+          ],
+          "amplitude": 15.133,
+          "period": 2.54,
+          "phase": 0
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "ember",
+      "totalParticles": 8,
+      "speed": 19,
+      "life": 2.6,
+      "startSize": 11,
+      "angle": 78,
+      "angleVar": 15,
+      "alpha": 0.77,
+      "direction": "up",
+      "density_pct": 25,
+      "color": [
+        229,
+        123,
+        54
+      ],
+      "origins": [
+        [
+          14,
+          398
+        ],
+        [
+          43,
+          408
+        ],
+        [
+          27,
+          347
+        ]
+      ],
+      "renderer": "ParticleSystem2D",
+      "intensity": "medium"
+    }
+  ],
+  "caption": null
+}

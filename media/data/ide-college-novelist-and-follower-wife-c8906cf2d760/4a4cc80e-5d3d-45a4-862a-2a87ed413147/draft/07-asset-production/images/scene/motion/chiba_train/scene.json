@@ -1,0 +1,2 @@
+{"v":1,"image":"chiba_train","size":[720,1280],"flow":{"consts":{"rays":{"factor":0.34,"originX":0.01,"slope":-0.48},"flicker":{"factor":0.32},"tint":[1,0.75,0.53,1],"vignette":0.19}},"particles":[
+{"layer":"back","preset":"dust","totalParticles":35,"speed":34,"life":5.8,"startSize":8,"angle":345,"angleVar":31,"alpha":0.66,"direction":"drift","color":[255,206,148]}]}

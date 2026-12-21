@@ -1,0 +1,167 @@
+{
+  "v": 1,
+  "image": "ep05_shirley_back_stair",
+  "size": [
+    720,
+    1280
+  ],
+  "duration": 8,
+  "camera": {
+    "initial": {
+      "uv": [
+        0.519,
+        0.47
+      ],
+      "z": 1.106,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "drift",
+        "curve": "float",
+        "start": 0,
+        "end": 2.86,
+        "hold": 0.74,
+        "uv": [
+          0.473,
+          0.434
+        ],
+        "z": 1.225,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 2.86,
+        "end": 8,
+        "hold": 1.97,
+        "uv": [
+          0.462,
+          0.387
+        ],
+        "z": 1.513,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            4.13693,
+            1.61228
+          ],
+          "amplitude": 4.44,
+          "period": 3.32,
+          "phase": 0.64,
+          "wave": [
+            0.003,
+            0.012
+          ]
+        },
+        "g": {
+          "direction": [
+            3.47892,
+            1.4526
+          ],
+          "amplitude": 3.77,
+          "period": 3.12,
+          "phase": 0.99,
+          "wave": [
+            0.003,
+            0.012
+          ]
+        },
+        "b": {
+          "direction": [
+            2.16118,
+            -5.06847
+          ],
+          "amplitude": 5.51,
+          "period": 2.59,
+          "phase": 2,
+          "wave": [
+            0,
+            0.07
+          ]
+        }
+      },
+      "advect": {
+        "b": {
+          "direction": [
+            0.22,
+            -4
+          ],
+          "amplitude": 4.00605,
+          "period": 2.42
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 22,
+      "speed": 12.5,
+      "life": 4.9,
+      "startSize": 8.1,
+      "angle": 68,
+      "angleVar": 23,
+      "alpha": 0.72,
+      "direction": "up",
+      "color": [
+        215,
+        125,
+        33
+      ],
+      "origins": [
+        [
+          553,
+          312
+        ],
+        [
+          583,
+          449
+        ],
+        [
+          612,
+          405
+        ],
+        [
+          528,
+          265
+        ],
+        [
+          562,
+          197
+        ],
+        [
+          604,
+          318
+        ],
+        [
+          494,
+          225
+        ],
+        [
+          598,
+          529
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

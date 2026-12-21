@@ -1,0 +1,3 @@
+{"v":1,"image":"stella_apartment","size":[720,1280],
+"flow":{"consts":{"rays":{"factor":0.21,"originX":0.09,"slope":-0.23},"tint":[0.64,0.8,1,1],"vignette":0.17}},
+"particles":[{"layer":"back","preset":"dust","origins":[[18,796],[73,750],[137,777],[199,739],[270,805],[309,675],[229,564],[99,591],[179,458],[62,355],[231,301]],"totalParticles":27,"speed":16,"life":7.3,"startSize":5.7,"angle":69,"angleVar":41,"alpha":0.53,"direction":"up","color":[181,218,250]}]}

@@ -1,0 +1,4 @@
+{"v":1,"image":"capital_townhouse_cellar","size":[720,1280],
+"flow":{"consts":{"flicker":{"factor":0.71},"rays":{"factor":0.28,"originX":0.99,"slope":0.52},"tint":[0.65,0.8,1,1],"vignette":0.43}},
+"particles":[{"layer":"back","preset":"rain_splash","totalParticles":29,"speed":158,"life":2.4,"startSize":12,"angle":260,"angleVar":5,"alpha":0.54,"direction":"down","color":[166,202,232],"origins":[[553,157],[581,190],[602,218],[624,177],[652,225],[671,210],[692,252],[714,278]]},
+{"layer":"back","preset":"smoke","totalParticles":11,"speed":23,"life":7,"startSize":78,"angle":172,"angleVar":12,"alpha":0.13,"direction":"drift","color":[146,176,200],"origins":[[645,802],[522,832],[439,774],[350,856],[240,831]]}]}

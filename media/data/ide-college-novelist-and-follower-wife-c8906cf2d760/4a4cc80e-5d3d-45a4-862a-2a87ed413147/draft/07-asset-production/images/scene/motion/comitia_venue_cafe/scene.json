@@ -1,0 +1,2 @@
+{"v":1,"image":"comitia_venue_cafe","size":[720,1280],"flow":{"consts":{"rays":{"factor":0.44,"originX":0.97,"slope":0.54},"tint":[1,0.85,0.63,1],"vignette":0.17}},"particles":[
+{"layer":"back","preset":"dust","totalParticles":32,"speed":17,"life":7.2,"startSize":8.5,"angle":217,"angleVar":38,"alpha":0.68,"direction":"drift","color":[255,226,178]}]}

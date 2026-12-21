@@ -1,0 +1,4 @@
+{"v":1,"image":"shinjuku_station_south_exit","size":[720,1280],
+"flow":{"consts":{"rays":{"factor":0.63,"originX":0.92,"slope":0.39},"tint":[1,0.93,0.76,1],"vignette":0.13}},
+"particles":[{"layer":"back","preset":"dust","totalParticles":42,"speed":43,"life":6.5,"startSize":7.4,"angle":17,"angleVar":29,"alpha":0.74,"direction":"drift","color":[255,247,206]},
+{"layer":"back","preset":"petal","origins":[[302,607],[346,577],[407,625],[434,659],[378,607]],"totalParticles":6,"speed":46,"life":4.9,"startSize":9,"angle":316,"angleVar":23,"alpha":0.68,"direction":"down","color":[166,165,99]}]}

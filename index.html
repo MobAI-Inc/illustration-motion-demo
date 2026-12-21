@@ -1,190 +1,126 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kiss Her, Get Eaten · 动态插画</title><link rel="icon" href="data:,">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#101014;color:#f5eee7;font:15px/1.45 system-ui;font-variant-numeric:tabular-nums;display:flex;align-items:center}
-#stage{position:relative;margin:auto;flex:none;background:#000;display:grid;place-items:center}
-iframe{display:block;border:0;width:min(56.25dvh,100vw);height:min(100dvh,177.7778vw)}
-#stage:fullscreen{width:100%;height:100%}
-body:has(#stage:fullscreen) aside{display:none}
-#fullscreen{position:absolute;top:12px;right:12px;width:44px;height:44px;display:grid;place-items:center;
- padding:0;border:1px solid #fff3;border-radius:50%;background:#101014b8;color:#f5eee7}
-#stage:hover #fullscreen,#fullscreen:focus-visible{background:#101014ed}
-#fullscreen:focus-visible{outline:2px solid #f1c892;outline-offset:3px}
-#fullscreen svg{width:24px;height:24px;grid-area:1/1}
-#fullscreen .exit-icon,#stage:fullscreen .enter-icon{display:none}
-#stage:fullscreen .exit-icon{display:block}
-aside{width:396px;flex:none;height:100dvh;overflow:auto;padding:18px 20px;background:#18181e;border-left:1px solid #303038}
-header,nav,footer,.line{display:flex;justify-content:space-between;align-items:center;gap:8px}
-header{font:italic 21px Georgia;color:#e6c59e}small,span,p{color:#bdbbc3}small{font:13px system-ui}
-nav{display:grid;grid-template-columns:repeat(2,1fr);gap:0 4px;border-bottom:1px solid #39383e;margin:12px 0 14px}
-button{color:#cbc8ce;background:none;border:0;font:inherit;cursor:pointer;min-height:44px}
-nav button{min-height:34px;text-align:left;border-bottom:2px solid transparent;padding:0 3px}
-[aria-pressed=true],button:hover,h2{color:#f1c892;border-color:currentColor}
-h1{font:600 30px/1.3 system-ui;margin:8px 0}p{margin:0}
-footer{margin:12px 0 8px}footer button{background:#29292f;border-radius:7px;padding:0 12px}footer button:first-child{background:#f1c892;color:#201918}button:disabled{opacity:.5;cursor:default}
-output{margin-left:auto;font-size:14px}
-progress{display:block;width:100%;height:4px;border:none;appearance:none}progress::-webkit-progress-bar{background:#38373c}progress::-webkit-progress-value{background:#efbf86}
-h2{font:600 14px system-ui;letter-spacing:.12em;margin:14px 0 5px}
-.line{padding:4px 0;border-bottom:1px solid #29292f}span{font-size:14px;text-align:right}b{font-weight:500}
-#stage:fullscreen #fullscreen{display:none}
-@media(max-height:940px){.line{line-height:1.28}aside{padding:10px 16px;font-size:14px}nav,footer,h1,h2{margin:6px 0}h1{font-size:25px}.line{padding:2px 0}span{font-size:13px}}
-@media(max-height:840px){nav button{min-height:29px}.line{padding:1px 0;line-height:1.23}aside{padding-block:8px}}
-@media(max-width:900px),(max-aspect-ratio:1/1){body{flex-direction:column;gap:0}aside{width:min(92vw,520px);height:auto}nav{margin:16px 0}footer button{padding:0 12px}}
-/* 手机窄屏：切换名字那一排挪到页面最上方，第一屏就能看到全部 */
-@media(max-width:900px),(orientation:portrait) and (max-width:1100px){
-body{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start;align-items:start;--navh:0px}
-aside{display:contents}
-nav{order:-1;width:100%;margin:0;padding:5px 6px;background:#18181e;border-bottom:1px solid #303038;
- display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
-nav button{min-height:30px;padding:2px 1px;font-size:12px;line-height:1.15;text-align:center;white-space:nowrap;
- border:1px solid #34343c;border-radius:6px;background:#202027}
-nav button[aria-pressed=true]{border-color:#f1c892;background:#2c2722}
-#stage{order:0}
-aside>*:not(nav){order:1;width:min(92vw,520px)}
-aside>header{margin-top:12px}
-iframe{width:min(calc((100dvh - var(--navh))*0.5625),100vw);height:min(calc(100dvh - var(--navh)),177.7778vw)}
-}
-@media(max-width:350px){nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
-</style>
-<link rel="stylesheet" href="scrollbars.css">
-<div id="stage">
- <button type="button" id="fullscreen" title="全屏" aria-label="全屏" aria-keyshortcuts="F">
-  <svg class="enter-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-   <path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/>
-  </svg>
-  <svg class="exit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-   <path d="M4 9h5V4m11 5h-5V4M4 15h5v5m11-5h-5v5"/>
-  </svg>
- </button>
- <iframe title="实时插画"></iframe>
-</div>
-<aside><header>Kiss Her, Get Eaten<small>COCOS 4.0</small></header>
-<nav aria-label="切换插画"></nav>
-<small id="episode"></small><h1></h1><p id="story"></p>
-<footer><button data-action="play">播放</button><button data-action="pause">暂停</button><button data-action="reset">重播</button><output></output></footer>
-<progress max="8" value="0" aria-label="镜头进度"></progress>
-<h2>运镜</h2><div id="camera"></div>
-<h2>粒子与氛围</h2><div id="effects"></div>
-<h2>局部流动</h2><p id="motion"></p>
-</aside>
-<script>
-const q=s=>document.querySelector(s),items={
- B:['雾中闪回',1,'Iris 说出「都杀了」，高速公路上的人倒了一地，雾里只有一人站着。',''],
- H:['烟丝缠碎片',1,'Iris 试着从指尖放出烟丝，把碎壳扣在墙缝上。','烟丝从指尖缠向碎壳，浮尘斜升，碎片仍卡在墙缝里。'],
- D:['黑鳞挡击',2,'','雨幕斜落，闪电照亮黑鳞，碎片撞击处迸出火花。',2],
- I:['雨中对峙盲点',2,'Iris 侧移半步，蛇若扫尾就会先打到 Owen。',''],
- J:['石柱砸蛇',3,'Iris 诱蛇扫断石柱，伏低避开蛇尾，争取了十秒。','斜雨落入积水，断柱砸中蛇身的一刻冷光闪过，画面短促一震。'],
- K:['雨网耳语',4,'Iris 追问昨夜的雨，Kieran 掩口提醒她，每一滴雨都能传递感知。',''],
- L:['蓝宝石项圈',5,'Iris 盯着项圈挑衅，宝石一闪，Callum 绷紧下颌反问她。',''],
- M:['发带断裂闪避',8,'拳风扯断发带，Iris 借 Calder 的步法闪入内圈，Cole 看愣了。',''],
- E:['掌心火焰',9,'','紫火在掌心翻卷，余烬和轻烟沿火焰上浮。',1],
- G:['雨中白花',9,'','薄雾掠过墓碑，雨水沿衣角滑落。',0],
- N:['莲子微光',10,'Iris 道出水灵莲只剩一颗蓝种的秘密，Callum 怔住了。','蓝光沿水纹游走，光点上浮，水幕化作薄雾向右散开。'],
- O:['床边旧债',11,'Iris 折回石床边，拇指抵住 Cole 唇边的齿痕，说这笔债先记下。',''],
- A:['灯下的拥抱',14,'Iris 追问哪句是真心话，Jasper 红着耳朵抱住她，只求她下次跳转前叫他的名字。',''],
- C:['热流入玫瑰',18,'Iris 把第二缕高热送入血玫瑰，Jasper 咬紧牙关，始终没有出声。','亮光从指尖沿热流向右传到花心，玫瑰原位增亮。发梢轻摆，束缚金线微微发光。'],
- P:['紫边火焰',19,'Iris 从火焰的紫边读出 Cole 只是在紧张和卖弄，终于放下戒心。','红焰沿掌心翻卷，紫光勾出火焰边缘，火星和光点向上飘散。'],
- Q:['拉钩约定',23,'Iris 勾紧 Jasper 的小指，他也握得更紧，答应这次一起走。','']}
-const labels={dust:'浮尘',fog:'薄雾',lightning:'冷闪',ember:'余烬',spark_burst:'火花'},dirs={dust:'向上 90°',fog:'向右',lightning:'向下 · 无电弧',ember:'右上 69°',spark_burst:'径向'}
-const controls=[...document.querySelectorAll('footer button')]
-const stage=q('#stage'),fullscreenButton=q('#fullscreen')
-let frame=q('iframe'),active,running,win
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:,"><title>已完成动态插画 &amp; 动态背景本地预览</title>
+  <link rel="stylesheet" href="./style.css?v=fs7" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <div class="side-header">
+        <div class="brand">已完成动效预览</div>
+        <div id="summary" class="summary">加载中…</div>
+      </div>
 
-function toggleFullscreen(){
- const action=document.fullscreenElement===stage ? document.exitFullscreen() : stage.requestFullscreen()
- action.catch(error=>console.warn('无法切换全屏',error))
-}
-function handleFullscreenKey(event){
- if(event.defaultPrevented||event.repeat||event.isComposing||event.altKey||event.ctrlKey||event.metaKey)return
- if(event.key==='Escape'&&document.fullscreenElement===stage){
-  toggleFullscreen()
-  return
- }
- if(event.key.toLowerCase()!=='f'||event.target.isContentEditable||event.target.closest?.('input,textarea,select'))return
- event.preventDefault()
- toggleFullscreen()
-}
-fullscreenButton.addEventListener('click',toggleFullscreen)
-document.addEventListener('keydown',handleFullscreenKey)
-document.addEventListener('fullscreenchange',()=>{
- const label=document.fullscreenElement===stage?'退出全屏':'全屏'
- fullscreenButton.title=label
- fullscreenButton.setAttribute('aria-label',label)
-})
-function showLegacy({plan,particles,extras,lightning}){
- q('#story').textContent=plan.segments.map(s=>s.cue).join('，')+'。'
- const row=(a,b)=>`<div class=line><b>${a}</b><span>${b}</span></div>`
- for(const s of plan.segments){
-  const type={drift:'微动',rack:'移焦',reveal:'拉远',snap:'急推 · 震动',follow:'上摇追随'}[s.shot_type]
-  const range=s.impact?[(s.impact-.18).toFixed(2),(s.impact+.18).toFixed(2)]:[s.t_start_s,+(s.t_end_s-s.hold_s).toFixed(2)]
-  q('#camera').innerHTML+=row(type+'　'+range.join('–')+' 秒<br>'+s.z_start.toFixed(2)+' → '+s.z_end.toFixed(2)+'×',s.impact?s.roll+'° 倾斜':s.curve+'<br>尾停 '+s.hold_s+' 秒')
- }
- 
- let html=row(['中雨 · 三层','余烬 · 上浮','大雨 · 三层'][plan.story]+'<br>上限 '+particles.map(p=>p[0]).join(' / '),particles.map(p=>p[1]).join(' / ')+' px/s')
- if(!plan.story)html+=row('薄雾','向右上飘移')
- if(plan.story===2)html+=row('闪电 · '+lightning.trigger_at.toFixed(2)+' 秒','235 ms 后余闪')
- for(const p of extras)html+=row((p.trigger_at?'火花 · '+p.trigger_at+' 秒':'轻烟 · 上浮')+' · '+p.totalParticles+' 粒',p.speed+' px/s')
- q('#effects').innerHTML=html
-}
-function select(id){
- if(active===id)return
- active=id;win=null;running=true
- controls.forEach(b=>b.disabled=true)
- for(const b of q('nav').children)b.setAttribute('aria-pressed',b.value===id)
- const [title,ep,story,flow]=items[id]
- q('h1').textContent=title;q('#episode').textContent='第 '+ep+' 集';q('#story').textContent=story;q('#motion').textContent=flow
- q('output').textContent='加载中…';q('progress').value=0
- q('#camera').replaceChildren();q('#effects').replaceChildren()
- const f=frame.cloneNode(false);f.src=items[id][4]!=null?'legacy/?scene='+items[id][4]:id+'/';frame.replaceWith(f);frame=f
- if(items[id][4]!=null)return
- fetch(id+'/scene.json').then(r=>r.json()).then(c=>{
- if(frame!==f)return
- let z=c.camera.initial.z
- for(const s of c.camera.segments){
- const type={orbit:'弧形环绕',reveal:'拉远',pan:'摇镜',follow:'跟随',ramp:'变速推近',drift:'漂停',push:'慢推',rack:'移焦 · 嘴角 → 红耳',snap:s.impact?'急推 + 震屏':'急推回弹',dutch:'倾斜 '+s.roll+'°',parallax:'视差追随'}[s.shot],curve={ramp:'变速缓动',float:'余弦缓动',creep:'渐进慢推',settle:'快速缓出',burst:'瞬间爆发',overshoot:'过冲回稳'}[s.curve]
- q('#camera').innerHTML+=`<div class=line><b>${type}　${s.start}–${s.end} 秒<br>${z} → ${s.z}×</b><span>${curve} · ${s.curve}<br>${s.hold?'尾停 '+s.hold+' 秒':s.focus}</span></div>`
- z=s.z
- }
- if(c.description)q('#motion').textContent=c.description+(c.caption?'右下角的警示在 '+c.caption.start.toFixed(2)+' 秒浮现。':'')
- for(const p of c.effects||[...c.particles,...(c.rays?[c.rays]:[])]){
- if(id>='H' && id<='Q'){
- const name={rain:'斜雨',lightning:'闪电',god_rays:'光束',smoke:'轻烟',magic:'魔法光点',ember:'火星',dust:'浮尘',fog:'薄雾'}[p.preset]
- const detail=p.preset==='god_rays' ? '强度 '+p.factor+' · 周期 '+p.period+' 秒'
-  : p.preset==='lightning' ? p.trigger_at+' 秒主闪 · 235 ms 后余闪'
-  : (p.totalParticles?'最多 '+p.totalParticles+' 粒 · ':'')+p.angle+'° · '+p.speed+' px/s'
- q('#effects').innerHTML+='<div class=line><b>'+name+'</b><span>'+detail+'</span></div>'
- continue
- }
- if(c.description){
- const level={medium:'中','medium-heavy':'中偏重'}[p.intensity]
- const [detail,dir,timing]=({
- dust:[`最多 ${p.totalParticles} 粒 · 密度 ${p.density_pct}%`,`向上 ${p.angle}°`,'常驻'],
- god_rays:[`强度 ${p.factor}`,'吊灯向下',`${p.period} 秒一轮`],
- fog:[`${p.layerSpeeds?.length} 层 · 强度 ${p.factor}`,`右上 ${p.angle}°`,`${p.layerSpeeds?.map(v=>Math.round(v*p.speed)).join(' / ')} px/s`],
- lightning:[`主闪 ${p.trigger_at?.toFixed(2)} 秒 · ${p.factor}`,'全屏蓝白',`+${p.delay*1000} ms 余闪 ${Math.round(p.echo*100)}%`]
- })[p.preset]
- q('#effects').innerHTML+=`<div class=line><b>${p.name} · ${level}<br>${detail}</b><span>${dir}<br>${timing}</span></div>`
- continue
- }
- const k=p.preset
- q('#effects').innerHTML+=`<div class=line><b>${labels[k]} · ${k}<br>轻 · 密度 ${p.density_pct}% · ${p.totalParticles?"最多 "+p.totalParticles+" 粒":"无粒子"}</b><span>${dirs[k]}<br>${p.trigger_at==null?'常驻':'trigger_at '+p.trigger_at.toFixed(2)+' 秒'}</span></div>`
- }
- if(c.glint)q('#effects').innerHTML+='<div class=line><b>宝石闪光</b><span>'+c.glint.trigger_at+' 秒 · '+Math.round(c.glint.echo*1000)+' ms 后余闪</span></div>'
- }).catch(()=>{if(frame===f)q('#camera').textContent='配置加载失败'})
-}
-for(const id in items){const b=document.createElement('button');b.textContent=String(items[id][1]).padStart(2,'0')+'　'+items[id][0];b.value=id;b.onclick=()=>select(id);q('nav').append(b)}
-controls.forEach(b=>b.onclick=()=>{win[b.dataset.action]();running=b.dataset.action!=='pause'})
-function update(){
- if(!win&&frame.contentWindow.ok){win=frame.contentWindow;if(win.details)showLegacy(win.details);controls.forEach(b=>b.disabled=false)}
- if(win){
- const t=win.clock()
- if(t>=8 && q('progress').value===8 && q('output').textContent===(running?'停镜 · 环境继续':'已暂停 · 8.0 秒'))return requestAnimationFrame(update)
- q('progress').value=t
- q('output').textContent=!running?'已暂停 · '+Math.min(t,8).toFixed(1)+' 秒':t>=8?'停镜 · 环境继续':t.toFixed(1)+' / 8 秒'
- }
- requestAnimationFrame(update)
-}
-const navEl=q('nav'),mqMobile=matchMedia('(max-width:900px),(orientation:portrait) and (max-width:1100px)')
-function fitNav(){document.body.style.setProperty('--navh',(mqMobile.matches?Math.ceil(navEl.getBoundingClientRect().height):0)+'px')}
-new ResizeObserver(fitNav).observe(navEl);mqMobile.addEventListener('change',fitNav);addEventListener('resize',fitNav);fitNav()
-select('B');update()
-</script></html>
+      <div class="controls-block">
+        <label class="field-label" for="book-select">选择作品</label>
+        <select id="book-select"></select>
+
+        <div class="filter-row" id="type-filters">
+          <button class="pill active" data-type="all">全部</button>
+          <button class="pill" data-type="illustration">动态插画</button>
+          <button class="pill" data-type="bg">动态背景</button>
+        </div>
+
+        <input id="search-input" type="search" placeholder="搜索图片名（如 ep01 / palace）…" autocomplete="off" />
+        <div id="list-meta" class="list-meta"></div>
+      </div>
+
+      <div id="item-list" class="item-list"></div>
+    </aside>
+
+    <main id="main">
+      <header class="top-bar">
+        <div class="meta-left">
+          <span id="type-badge" class="badge">--</span>
+          <span id="book-title" class="book-title">--</span>
+          <span class="sep">/</span>
+          <span id="item-name" class="item-name">--</span>
+          <span id="cover-badge" class="badge subtle hidden">含 cover_alpha</span>
+        </div>
+        <div class="meta-right">
+          <span id="item-counter" class="counter">0 / 0</span>
+          <span id="time-readout" class="time-readout">t = 0.0s</span>
+        </div>
+      </header>
+
+      <div class="workspace">
+        <section class="stage-area">
+          <div id="stage-wrap" class="stage-wrap" title="按住画面可临时对比静态原图">
+            <div id="GameDiv"><div id="Cocos3dGameContainer"><canvas id="GameCanvas" tabindex="-1" width="720" height="1280"></canvas></div></div>
+            <div id="caption"></div>
+            <div id="demo-overlay" class="demo-overlay hidden" aria-hidden="true">
+              <canvas id="k2d-canvas" class="k2d-canvas" width="720" height="1280"></canvas>
+              <div id="demo-screen" class="demo-screen" lang="en">
+                <div class="gui-btn gui-restart"></div>
+                <div class="gui-btn gui-auto"></div>
+                <div class="gui-btn gui-volume"></div>
+                <div class="gui-overlay">
+                  <div class="gui-dialog">
+                    <div class="name">Lawrence</div>
+                    <div class="txt">You came all this way just to see me?<br>Stay a little longer—the night is still young.</div>
+                  </div>
+                </div>
+                <div class="gui-next"></div>
+              </div>
+            </div>
+              </div>
+              <div class="gui-dialog">
+                <div class="gui-name">Lawrence</div>
+                <div class="gui-text">You came all this way just to see me?<br>Stay a little longer—the night is still young.</div>
+                <img class="gui-next" src="./demo-ui/story-tap-continue-2x.png" alt="">
+              </div>
+            </div>
+            <img id="original" class="hidden" alt="静态原图">
+            <img id="aux-img" class="aux-img hidden" alt="辅助贴图预览" />
+            <div id="mode-pill" class="mode-pill live">实时动态</div>
+            <div id="loading-overlay" class="loading-overlay hidden">加载中…</div>
+          </div>
+
+          <div class="control-bar">
+            <div class="btn-group">
+              <button id="btn-prev" title="上一张 (←)">← 上一张</button>
+              <button id="btn-play" class="primary" title="播放/暂停 (Space)">暂停</button>
+              <button id="btn-replay" title="从头播放 (R)">重播</button>
+              <button id="btn-next" title="下一张 (→)">下一张 →</button>
+            </div>
+            <div class="btn-group">
+              <button id="btn-compare" title="切换静态原图对比 (C / 按住画面)">静态对比</button>
+              <button id="btn-inspector" title="查看贴图与 scene.json 参数">贴图 / 参数</button>
+              <button id="btn-gameui" class="hidden" title="显示/隐藏游戏界面与动态立绘（仅动态背景）">游戏界面</button>
+              <button id="btn-fullscreen" title="全屏查看画面 (F)">⛶ 全屏</button>
+            </div>
+          </div>
+        </section>
+
+        <aside id="inspector" class="inspector hidden">
+          <div class="inspector-tabs" id="inspector-tabs">
+            <button class="tab active" data-view="live">实时动态</button>
+            <button class="tab" data-view="original">静态原图</button>
+            <button class="tab" data-view="mask">mask</button>
+            <button class="tab" data-view="mov">mov</button>
+            <button class="tab hidden" data-view="cover">cover_alpha</button>
+            <button class="tab" data-view="json">scene.json</button>
+          </div>
+          <div class="inspector-body">
+            <div id="inspector-hint" class="inspector-hint">
+              点击上方标签可在主画布查看原图 / mask / mov，下方展示当前 scene.json 参数。
+            </div>
+            <pre id="json-view" class="json-view">{}</pre>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+  <script src="./src/polyfills.bundle.js"></script>
+  <script src="./src/system.bundle.js"></script>
+  <script src="./src/import-map.json" type="systemjs-importmap"></script>
+  <script src="./helpers.js"></script>
+  <script src="./app.js?v=fs7"></script>
+  <script src="./demo-ui/k2d-assets.js?v=fs7"></script>
+  <script src="./demo-ui/player.js?v=fs7"></script>
+  <script src="./demo-ui/overlay.js?v=fs7"></script>
+</body>
+</html>

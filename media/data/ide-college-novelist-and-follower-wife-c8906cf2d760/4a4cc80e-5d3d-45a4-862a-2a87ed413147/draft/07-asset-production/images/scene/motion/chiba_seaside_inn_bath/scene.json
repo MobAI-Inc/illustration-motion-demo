@@ -1,0 +1,2 @@
+{"v":1,"image":"chiba_seaside_inn_bath","size":[720,1280],"flow":{"consts":{"fog":{"factor":0.36,"bandY":0.625,"bandH":0.145,"speed":0.76},"flicker":{"factor":0.31},"tint":[0.86,0.92,1,1],"vignette":0.21}},"particles":[
+{"layer":"back","preset":"smoke","origins":[[380,858],[418,875],[462,843],[501,887],[552,861],[603,904],[642,853],[694,882]],"totalParticles":24,"speed":39,"life":5.1,"startSize":74,"angle":107,"angleVar":18,"alpha":0.22,"direction":"up","color":[218,227,231]}]}

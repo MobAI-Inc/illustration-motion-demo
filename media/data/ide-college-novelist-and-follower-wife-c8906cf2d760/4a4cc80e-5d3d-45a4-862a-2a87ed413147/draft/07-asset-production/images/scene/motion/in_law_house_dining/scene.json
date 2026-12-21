@@ -1,0 +1,2 @@
+{"v":1,"image":"in_law_house_dining","size":[720,1280],"flow":{"consts":{"tint":[1,0.9,0.75,1],"vignette":0.26}},"particles":[
+{"layer":"back","preset":"dust","totalParticles":28,"speed":12,"life":8.4,"startSize":7,"angle":278,"angleVar":29,"alpha":0.56,"direction":"drift","color":[246,228,199]}]}

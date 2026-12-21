@@ -1,0 +1,101 @@
+{
+  "v": 1,
+  "image": "ep15_fever_towel_vigil",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.508,
+        0.537
+      ],
+      "z": 1.107,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "push",
+        "curve": "creep",
+        "end": 8,
+        "hold": 1.95,
+        "uv": [
+          0.475,
+          0.449
+        ],
+        "z": 1.363,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1.0,
+    "modules": [
+      "flow",
+      "rain"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            0.88,
+            -0.47
+          ],
+          "amplitude": 5.9,
+          "period": 2.46,
+          "phase": 0.4,
+          "wave": [
+            0,
+            -0.041
+          ]
+        },
+        "g": {
+          "direction": [
+            0.14,
+            1
+          ],
+          "amplitude": 3.6,
+          "period": 3.55,
+          "phase": 1,
+          "wave": [
+            0.005,
+            -0.014
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.9,
+            0.24
+          ],
+          "amplitude": 3.35,
+          "period": 3.46,
+          "phase": 0.2,
+          "wave": [
+            0.01,
+            -0.018
+          ]
+        }
+      },
+      "rain": {
+        "speed": 298,
+        "angle": 266,
+        "color": [
+          81,
+          117,
+          145
+        ],
+        "factor": 0.49
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

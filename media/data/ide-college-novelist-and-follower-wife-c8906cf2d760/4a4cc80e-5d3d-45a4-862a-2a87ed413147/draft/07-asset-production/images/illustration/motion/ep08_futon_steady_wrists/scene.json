@@ -1,0 +1,136 @@
+{
+  "v": 1,
+  "image": "ep08_futon_steady_wrists",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.478,
+        0.48
+      ],
+      "z": 1.19,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "drift",
+        "curve": "float",
+        "start": 0,
+        "end": 8,
+        "hold": 2.45,
+        "uv": [
+          0.528,
+          0.382
+        ],
+        "z": 1.51,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": false
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            2.2,
+            0.8
+          ],
+          "amplitude": 3.95,
+          "period": 3.6,
+          "phase": 0.4,
+          "wave": [
+            0,
+            -0.012
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.6,
+            -2
+          ],
+          "amplitude": 3.2,
+          "period": 3.52,
+          "phase": 0.1,
+          "wave": [
+            -0.003,
+            0
+          ]
+        },
+        "b": {
+          "direction": [
+            1,
+            -2.45
+          ],
+          "amplitude": 3.55,
+          "period": 3.46,
+          "phase": 0.85,
+          "wave": [
+            0.005,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 15,
+      "speed": 11,
+      "life": 4.7,
+      "startSize": 17,
+      "angle": 96,
+      "angleVar": 18,
+      "alpha": 0.87,
+      "direction": "up",
+      "color": [
+        169,
+        81,
+        28
+      ],
+      "intensity": "medium",
+      "density_pct": 42,
+      "origins": [
+        [
+          28,
+          629
+        ],
+        [
+          66,
+          651
+        ],
+        [
+          91,
+          775
+        ],
+        [
+          116,
+          697
+        ],
+        [
+          146,
+          549
+        ],
+        [
+          172,
+          679
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

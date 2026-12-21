@@ -1,0 +1,3 @@
+{"v":1,"image":"delman_estate_owen_bedroom","size":[720,1280],
+"flow":{"consts":{"tint":[1,0.92,0.8,1],"vignette":0.26}},
+"particles":[{"layer":"back","preset":"dust","totalParticles":36,"speed":17,"life":9.6,"startSize":7.8,"angle":282,"angleVar":29,"alpha":0.56,"direction":"drift","color":[250,230,197]}]}

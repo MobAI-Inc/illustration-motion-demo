@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "image": "ep07_terra_quirk_log",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.548,
+        0.425
+      ],
+      "z": 1.21,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "settle",
+        "end": 4.65,
+        "hold": 0.48,
+        "uv": [
+          0.466,
+          0.536
+        ],
+        "z": 1.16,
+        "roll": 0,
+        "rack": 0,
+        "start": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "end": 8,
+        "hold": 1.27,
+        "uv": [
+          0.442,
+          0.55
+        ],
+        "z": 1.22,
+        "roll": 0,
+        "rack": 0,
+        "start": 4.65
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "rain",
+      "flow"
+    ],
+    "consts": {
+      "rain": {
+        "speed": 195,
+        "angle": 274,
+        "color": [
+          210,
+          223,
+          230
+        ],
+        "factor": 0.24
+      },
+      "displace": {
+        "r": {
+          "direction": [
+            -0.84,
+            0.43
+          ],
+          "amplitude": 3.87,
+          "period": 3.32,
+          "phase": 0.5,
+          "wave": [
+            0.005,
+            -0.012
+          ]
+        },
+        "g": {
+          "direction": [
+            0.85,
+            -0.54
+          ],
+          "amplitude": 3.25,
+          "period": 3.56,
+          "phase": 1.4,
+          "wave": [
+            0.003,
+            -0.007
+          ]
+        },
+        "b": {
+          "direction": [
+            -0.91,
+            0.16
+          ],
+          "amplitude": 3.09,
+          "period": 3.45,
+          "phase": 0.3,
+          "wave": [
+            0.004,
+            -0.009
+          ]
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

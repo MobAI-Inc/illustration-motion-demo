@@ -1,0 +1,8 @@
+{
+  "v":1,"image":"sunshine_aquarium","size":[720,1280],
+  "flow":{"consts":{"rays":{"factor":0.44,"originX":0.79,"slope":0.41},"fog":{"factor":0.13,"bandY":0.52,"bandH":0.09,"speed":0.46},"tint":[1,0.97,0.87,1],"vignette":0.13}},
+  "particles":[
+    {"layer":"back","preset":"dust","totalParticles":31,"speed":38,"life":6.6,"startSize":7.8,"angle":157,"angleVar":24,"alpha":0.64,"direction":"up","color":[255,247,218],
+     "origins":[[683,645],[637,766],[578,704],[502,812],[439,731],[341,847],[285,694],[250,583],[421,538],[532,485],[302,440],[226,915],[605,949]]}
+  ]
+}

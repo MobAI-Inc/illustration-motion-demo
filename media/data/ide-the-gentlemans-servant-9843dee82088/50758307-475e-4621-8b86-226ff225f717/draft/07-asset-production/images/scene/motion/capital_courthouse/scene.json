@@ -1,0 +1,3 @@
+{"v":1,"image":"capital_courthouse","size":[720,1280],
+"flow":{"consts":{"rays":{"factor":0.21,"originX":1,"slope":0.76},"tint":[0.73,0.84,1,1],"vignette":0.52}},
+"particles":[{"layer":"back","preset":"dust","totalParticles":36,"speed":23,"life":8,"startSize":7,"angle":218,"angleVar":25,"alpha":0.62,"direction":"down","color":[203,223,245],"origins":[[690,381],[645,439],[595,483],[552,497],[679,550],[600,611],[513,654],[462,587],[412,640],[564,705]]}]}

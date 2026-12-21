@@ -1,0 +1,111 @@
+{
+ "v": 1,
+ "image": "ep09_doll_collar_glance",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.524,
+    0.444
+   ],
+   "z": 1.36,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "snap",
+    "curve": "burst",
+    "start": 0,
+    "end": 1.85,
+    "hold": 1.39,
+    "uv": [
+     0.546,
+     0.462
+    ],
+    "z": 1.61,
+    "roll": 0,
+    "rack": 0
+   },
+   {
+    "shot": "follow",
+    "curve": "settle",
+    "start": 1.85,
+    "end": 8,
+    "hold": 2.05,
+    "uv": [
+     0.527,
+     0.402
+    ],
+    "z": 1.46,
+    "roll": 0,
+    "rack": 0
+   }
+  ]
+ },
+ "layers": {
+  "overlay": false
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "advect",
+   "flow",
+   "fog",
+   "rain"
+  ],
+  "consts": {
+   "displace": {
+    "r": {
+     "direction": [
+      3.7,
+      0.0
+     ],
+     "amplitude": 3.7,
+     "period": 4.7,
+     "wave": [
+      0.0,
+      -0.015
+     ]
+    }
+   },
+   "advect": {
+    "g": {
+     "direction": [
+      14.0,
+      -2.0
+     ],
+     "amplitude": 14.142135623730951,
+     "period": 6.8
+    }
+   },
+   "fog": {
+    "color": [
+     213,
+     223,
+     234
+    ],
+    "angle": 0,
+    "speed": 34,
+    "factor": 0.45080000000000003,
+    "scale": 280
+   },
+   "rain": {
+    "color": [
+     213,
+     223,
+     236
+    ],
+    "angle": 269.64,
+    "speed": 655,
+    "factor": 0.3444
+   }
+  }
+ },
+ "particles": [],
+ "caption": null
+}

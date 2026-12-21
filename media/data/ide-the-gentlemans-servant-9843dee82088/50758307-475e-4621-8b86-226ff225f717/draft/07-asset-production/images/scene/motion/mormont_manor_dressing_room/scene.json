@@ -1,0 +1,4 @@
+{"v":1,"image":"mormont_manor_dressing_room","size":[720,1280],
+"flow":{"consts":{"rays":{"factor":0.35,"originX":0.99,"slope":0.42},"flicker":{"factor":0.65},"tint":[0.83,0.89,1,1],"vignette":0.25}},
+"particles":[{"layer":"back","preset":"dust","totalParticles":28,"speed":17,"life":8,"startSize":7,"angle":224,"angleVar":40,"alpha":0.58,"direction":"drift","color":[215,228,245]},
+{"layer":"back","preset":"ember","origins":[[546,820],[572,824],[561,813]],"totalParticles":5,"speed":23,"life":2.8,"startSize":5,"angle":95,"angleVar":14,"alpha":0.55,"direction":"up","color":[247,126,67]}]}

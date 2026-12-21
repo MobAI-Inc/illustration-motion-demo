@@ -1,0 +1,8 @@
+{
+  "v":1,"image":"stella_apartment_alder_cove","size":[720,1280],
+  "flow":{"consts":{"rays":{"factor":0.38,"originX":0.21,"slope":-0.55},"tint":[1,0.91,0.77,1],"vignette":0.16}},
+  "particles":[
+    {"layer":"back","preset":"dust","totalParticles":35,"speed":32,"life":8,"startSize":7.4,"angle":350,"angleVar":26,"alpha":0.66,"direction":"drift","color":[255,237,203],
+     "origins":[[24,190],[108,258],[67,382],[166,334],[30,509],[154,467],[222,544],[95,590],[259,637],[334,713],[401,580],[375,877],[202,796]]}
+  ]
+}

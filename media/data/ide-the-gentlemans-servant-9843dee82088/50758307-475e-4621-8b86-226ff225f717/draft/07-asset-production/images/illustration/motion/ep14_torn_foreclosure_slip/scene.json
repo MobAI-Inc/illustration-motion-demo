@@ -1,0 +1,104 @@
+{
+  "v": 1,
+  "image": "ep14_torn_foreclosure_slip",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.542,
+        0.481
+      ],
+      "z": 1.184,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "dutch",
+        "curve": "creep",
+        "end": 2.32,
+        "hold": 0.21,
+        "uv": [
+          0.53,
+          0.449
+        ],
+        "z": 1.234,
+        "roll": -1.42,
+        "rack": 0,
+        "start": 0
+      },
+      {
+        "shot": "snap",
+        "curve": "snap",
+        "end": 8,
+        "hold": 3.95,
+        "uv": [
+          0.492,
+          0.369
+        ],
+        "z": 1.38,
+        "roll": 0.28,
+        "rack": 0,
+        "start": 2.32
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1.0,
+    "modules": [
+      "flow"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            1,
+            0.34
+          ],
+          "amplitude": 4.6,
+          "period": 3.08,
+          "phase": 0.3,
+          "wave": [
+            0,
+            -0.021
+          ]
+        },
+        "g": {
+          "direction": [
+            -0.24,
+            1
+          ],
+          "amplitude": 3.8,
+          "period": 3.27,
+          "phase": 1.2,
+          "wave": [
+            0.014,
+            -0.008
+          ]
+        },
+        "b": {
+          "direction": [
+            1,
+            -0.26
+          ],
+          "amplitude": 5.5,
+          "period": 2.24,
+          "phase": 0.7,
+          "wave": [
+            0,
+            0.05
+          ]
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

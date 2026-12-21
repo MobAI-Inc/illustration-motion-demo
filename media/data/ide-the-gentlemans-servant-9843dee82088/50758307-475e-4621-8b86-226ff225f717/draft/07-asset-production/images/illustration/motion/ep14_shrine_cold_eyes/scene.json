@@ -1,0 +1,164 @@
+{
+  "v": 1,
+  "image": "ep14_shrine_cold_eyes",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.568,
+        0.55
+      ],
+      "z": 1.24,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "rack",
+        "curve": "float",
+        "end": 4.22,
+        "hold": 0.65,
+        "uv": [
+          0.509,
+          0.406
+        ],
+        "z": 1.29,
+        "roll": 0,
+        "rack": 1,
+        "start": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "end": 8,
+        "hold": 1.66,
+        "uv": [
+          0.522,
+          0.38
+        ],
+        "z": 1.37,
+        "roll": 0,
+        "rack": 1,
+        "start": 4.22
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1.0,
+    "modules": [
+      "flow",
+      "rack_blur"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "amplitude": 4.18,
+          "period": 3.39,
+          "direction": [
+            1,
+            -0.32
+          ],
+          "phase": 0.47,
+          "wave": [
+            0.002,
+            -0.016
+          ]
+        },
+        "g": {
+          "amplitude": 3.87,
+          "period": 3.56,
+          "direction": [
+            0.94,
+            0.29
+          ],
+          "phase": 1.05,
+          "wave": [
+            0.006,
+            -0.012
+          ]
+        },
+        "b": {
+          "amplitude": 3.33,
+          "period": 3.6,
+          "direction": [
+            0.99,
+            0.21
+          ],
+          "phase": 0.24,
+          "wave": [
+            0.003,
+            -0.009
+          ]
+        }
+      },
+      "rack": {
+        "from": [
+          355,
+          304,
+          212,
+          174
+        ],
+        "to": [
+          540,
+          792,
+          190,
+          182
+        ],
+        "radius": 1.65
+      }
+    }
+  },
+  "particles": [
+    {
+      "preset": "dust",
+      "renderer": "ParticleSystem2D",
+      "totalParticles": 15,
+      "speed": 16,
+      "life": 4,
+      "startSize": 13,
+      "angle": 97,
+      "angleVar": 13,
+      "alpha": 0.71,
+      "direction": "up",
+      "color": [
+        255,
+        251,
+        217
+      ],
+      "origins": [
+        [
+          97,
+          810
+        ],
+        [
+          123,
+          778
+        ],
+        [
+          71,
+          729
+        ],
+        [
+          135,
+          849
+        ],
+        [
+          86,
+          884
+        ],
+        [
+          109,
+          700
+        ]
+      ]
+    }
+  ],
+  "caption": null
+}

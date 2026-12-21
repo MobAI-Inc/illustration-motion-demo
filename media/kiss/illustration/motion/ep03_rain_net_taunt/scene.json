@@ -1,0 +1,120 @@
+{
+ "v": 1,
+ "image": "ep03_rain_net_taunt",
+ "duration": 8,
+ "size": [
+  720,
+  1280
+ ],
+ "camera": {
+  "initial": {
+   "uv": [
+    0.565,
+    0.526
+   ],
+   "z": 1.26,
+   "roll": 0,
+   "rack": 0
+  },
+  "segments": [
+   {
+    "shot": "push",
+    "curve": "creep",
+    "start": 0,
+    "end": 3.14,
+    "hold": 0.58,
+    "uv": [
+     0.568,
+     0.513
+    ],
+    "z": 1.46,
+    "roll": 0,
+    "rack": 0
+   },
+   {
+    "shot": "pan",
+    "curve": "settle",
+    "start": 3.14,
+    "end": 8,
+    "hold": 2.12,
+    "uv": [
+     0.482,
+     0.367
+    ],
+    "z": 1.48,
+    "roll": 0,
+    "rack": 0
+   }
+  ]
+ },
+ "layers": {
+  "overlay": false
+ },
+ "flow": {
+  "movement": 1,
+  "modules": [
+   "advect",
+   "flow",
+   "lightning",
+   "rain"
+  ],
+  "consts": {
+   "displace": {
+    "g": {
+     "direction": [
+      1.1,
+      0.0
+     ],
+     "amplitude": 1.1,
+     "period": 1.8,
+     "wave": [
+      0.0,
+      0.21
+     ]
+    }
+   },
+   "advect": {
+    "r": {
+     "direction": [
+      -3.5,
+      22.0
+     ],
+     "amplitude": 22.276669409945466,
+     "period": 1.35
+    },
+    "b": {
+     "direction": [
+      0.0,
+      11.0
+     ],
+     "amplitude": 11.0,
+     "period": 1.35
+    }
+   },
+   "rain": {
+    "color": [
+     232,
+     222,
+     236
+    ],
+    "angle": 254,
+    "speed": 946,
+    "factor": 0.5238
+   },
+   "lightning": {
+    "trigger_at": 3.14,
+    "echoDelay": 0.235,
+    "echoGain": 0.51,
+    "duration": 0.68,
+    "factor": 0.44,
+    "color": [
+     171,
+     205,
+     246
+    ]
+   }
+  }
+ },
+ "particles": [],
+ "caption": null
+}

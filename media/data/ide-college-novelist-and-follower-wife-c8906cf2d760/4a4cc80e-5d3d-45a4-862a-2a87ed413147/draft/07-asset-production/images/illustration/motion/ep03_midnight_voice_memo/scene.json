@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "image": "ep03_midnight_voice_memo",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.563,
+        0.554
+      ],
+      "z": 1.155,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "rack",
+        "curve": "float",
+        "start": 0,
+        "end": 3.56,
+        "hold": 0.24,
+        "uv": [
+          0.519,
+          0.514
+        ],
+        "z": 1.19,
+        "roll": 0,
+        "rack": 1
+      },
+      {
+        "shot": "push",
+        "curve": "ramp",
+        "start": 3.56,
+        "end": 8,
+        "hold": 1.74,
+        "uv": [
+          0.449,
+          0.482
+        ],
+        "z": 1.39,
+        "roll": 0,
+        "rack": 1
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "rack_blur"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            -2.19,
+            0.57
+          ],
+          "amplitude": 4.08,
+          "period": 3.19,
+          "phase": 0.8,
+          "wave": [
+            0.006,
+            -0.018
+          ]
+        },
+        "g": {
+          "direction": [
+            0.63,
+            -2.92
+          ],
+          "amplitude": 3.69,
+          "period": 3.42,
+          "phase": 1,
+          "wave": [
+            0.006,
+            -0.005
+          ]
+        },
+        "b": {
+          "direction": [
+            -1.6,
+            4.95
+          ],
+          "amplitude": 3.28,
+          "period": 3.0,
+          "phase": 0.36,
+          "wave": [
+            -0.088,
+            0.009
+          ]
+        }
+      },
+      "rack": {
+        "to": [
+          660,
+          862,
+          134,
+          127
+        ],
+        "from": [
+          337,
+          560,
+          188,
+          182
+        ],
+        "radius": 1.55
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}

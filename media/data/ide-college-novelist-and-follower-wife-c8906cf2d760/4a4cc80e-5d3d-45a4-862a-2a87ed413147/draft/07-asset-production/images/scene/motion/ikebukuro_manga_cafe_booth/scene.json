@@ -1,0 +1,2 @@
+{"v":1,"image":"ikebukuro_manga_cafe_booth","size":[720,1280],"flow":{"consts":{"flicker":{"factor":0.25},"tint":[1,0.79,0.54,1],"vignette":0.28}},"particles":[
+{"layer":"back","preset":"dust","origins":[[44,523],[62,420],[97,619],[113,558],[149,469],[184,531],[201,389],[254,497],[289,412],[332,469],[415,414],[478,454],[563,393],[622,362],[660,312],[691,271],[35,693],[133,743]],"totalParticles":25,"speed":13,"life":6.6,"startSize":7,"angle":59,"angleVar":54,"alpha":0.57,"direction":"up","color":[255,209,150]}]}

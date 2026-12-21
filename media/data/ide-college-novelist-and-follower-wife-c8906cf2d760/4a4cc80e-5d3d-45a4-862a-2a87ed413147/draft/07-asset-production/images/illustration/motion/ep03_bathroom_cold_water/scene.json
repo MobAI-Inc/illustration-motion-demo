@@ -1,0 +1,103 @@
+{
+  "v": 1,
+  "image": "ep03_bathroom_cold_water",
+  "duration": 8,
+  "size": [
+    720,
+    1280
+  ],
+  "camera": {
+    "initial": {
+      "uv": [
+        0.46,
+        0.58
+      ],
+      "z": 1.21,
+      "roll": 0,
+      "rack": 0
+    },
+    "segments": [
+      {
+        "shot": "pan",
+        "curve": "settle",
+        "start": 0,
+        "end": 3.94,
+        "hold": 0.38,
+        "uv": [
+          0.46,
+          0.445
+        ],
+        "z": 1.15,
+        "roll": 0,
+        "rack": 0
+      },
+      {
+        "shot": "push",
+        "curve": "creep",
+        "start": 3.94,
+        "end": 8,
+        "hold": 1.55,
+        "uv": [
+          0.464,
+          0.412
+        ],
+        "z": 1.166,
+        "roll": 0,
+        "rack": 0
+      }
+    ]
+  },
+  "layers": {
+    "overlay": true
+  },
+  "flow": {
+    "movement": 1,
+    "modules": [
+      "flow",
+      "advect"
+    ],
+    "consts": {
+      "displace": {
+        "r": {
+          "direction": [
+            2.42,
+            0.72
+          ],
+          "amplitude": 3.85,
+          "period": 3.27,
+          "phase": 0.6,
+          "wave": [
+            0,
+            -0.024
+          ]
+        },
+        "g": {
+          "direction": [
+            -1.24,
+            -2.71
+          ],
+          "amplitude": 4.38,
+          "period": 3.02,
+          "phase": 0.35,
+          "wave": [
+            0.006,
+            -0.004
+          ]
+        }
+      },
+      "advect": {
+        "b": {
+          "direction": [
+            1.55,
+            10.4
+          ],
+          "amplitude": 10.515,
+          "period": 0.68,
+          "phase": 0.4
+        }
+      }
+    }
+  },
+  "particles": [],
+  "caption": null
+}
