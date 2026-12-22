@@ -77,7 +77,7 @@
     ],
     "angle": 6,
     "speed": 32,
-    "factor": 0.78,
+    "factor": 0.36,
     "scale": 200
    },
    "lightning": {
@@ -96,12 +96,12 @@
  },
  "particles": [],
  "caption": {
-  "text": "[Unnatural Aberrant Outbreak · High-Risk Purge Zone]",
+  "text": "[Unnatural Aberrant Outbreak \u00b7 High-Risk Purge Zone]",
   "start": 6.2,
   "fade": 0.85,
   "lines": [
    "[Unnatural Aberrant Outbreak",
-   "· High-Risk Purge Zone]"
+   "\u00b7 High-Risk Purge Zone]"
   ],
   "center": [
    0.71,

@@ -55,8 +55,8 @@
           "type": "illustration",
           "name": "ep01_mist_vision",
           "imageUrl": "./media/data/ide-kiss-her-get-eaten-33ac38835a6f/68f07229-a627-4e22-8b99-b734c82e742f/illustration/ep01_mist_vision.webp",
-          "sceneUrl": "./media/kiss/illustration/motion/ep01_mist_vision/scene.json",
-          "maskUrl": "./media/kiss/illustration/motion/ep01_mist_vision/mask.webp",
+          "sceneUrl": "./media/kiss/illustration/motion/ep01_mist_vision/scene.json?v=1222",
+          "maskUrl": "./media/kiss/illustration/motion/ep01_mist_vision/mask.webp?v=1222",
           "movUrl": "./media/kiss/illustration/motion/ep01_mist_vision/mov.webp",
           "coverUrl": null
         },
@@ -496,7 +496,7 @@
           "name": "ep09_doll_collar_glance",
           "imageUrl": "./media/data/ide-kiss-her-get-eaten-33ac38835a6f/68f07229-a627-4e22-8b99-b734c82e742f/illustration/ep09_doll_collar_glance.webp",
           "sceneUrl": "./media/kiss/illustration/motion/ep09_doll_collar_glance/scene.json",
-          "maskUrl": "./media/kiss/illustration/motion/ep09_doll_collar_glance/mask.webp",
+          "maskUrl": "./media/kiss/illustration/motion/ep09_doll_collar_glance/mask.webp?v=1222",
           "movUrl": "./media/kiss/illustration/motion/ep09_doll_collar_glance/mov.webp",
           "coverUrl": null
         },
@@ -507,7 +507,7 @@
           "name": "ep09_earth_mourning_dais",
           "imageUrl": "./media/data/ide-kiss-her-get-eaten-33ac38835a6f/68f07229-a627-4e22-8b99-b734c82e742f/illustration/ep09_earth_mourning_dais.webp",
           "sceneUrl": "./media/kiss/illustration/motion/ep09_earth_mourning_dais/scene.json",
-          "maskUrl": "./media/kiss/illustration/motion/ep09_earth_mourning_dais/mask.webp",
+          "maskUrl": "./media/kiss/illustration/motion/ep09_earth_mourning_dais/mask.webp?v=1222",
           "movUrl": "./media/kiss/illustration/motion/ep09_earth_mourning_dais/mov.webp",
           "coverUrl": "./media/kiss/illustration/motion/ep09_earth_mourning_dais/cover_alpha.webp"
         },
@@ -518,7 +518,7 @@
           "name": "ep09_water_clan_empty_stele",
           "imageUrl": "./media/data/ide-kiss-her-get-eaten-33ac38835a6f/68f07229-a627-4e22-8b99-b734c82e742f/illustration/ep09_water_clan_empty_stele.webp",
           "sceneUrl": "./media/kiss/illustration/motion/ep09_water_clan_empty_stele/scene.json",
-          "maskUrl": "./media/kiss/illustration/motion/ep09_water_clan_empty_stele/mask.webp",
+          "maskUrl": "./media/kiss/illustration/motion/ep09_water_clan_empty_stele/mask.webp?v=1222",
           "movUrl": "./media/kiss/illustration/motion/ep09_water_clan_empty_stele/mov.webp",
           "coverUrl": null
         },
@@ -914,7 +914,7 @@
           "name": "ep16_mobile_er_tag",
           "imageUrl": "./media/data/ide-kiss-her-get-eaten-33ac38835a6f/68f07229-a627-4e22-8b99-b734c82e742f/illustration/ep16_mobile_er_tag.webp",
           "sceneUrl": "./media/kiss/illustration/motion/ep16_mobile_er_tag/scene.json",
-          "maskUrl": "./media/kiss/illustration/motion/ep16_mobile_er_tag/mask.webp",
+          "maskUrl": "./media/kiss/illustration/motion/ep16_mobile_er_tag/mask.webp?v=1222",
           "movUrl": "./media/kiss/illustration/motion/ep16_mobile_er_tag/mov.webp",
           "coverUrl": "./media/kiss/illustration/motion/ep16_mobile_er_tag/cover_alpha.webp"
         },
@@ -958,7 +958,7 @@
           "name": "ep17_black_van_glasses",
           "imageUrl": "./media/data/ide-kiss-her-get-eaten-33ac38835a6f/68f07229-a627-4e22-8b99-b734c82e742f/illustration/ep17_black_van_glasses.webp",
           "sceneUrl": "./media/kiss/illustration/motion/ep17_black_van_glasses/scene.json",
-          "maskUrl": "./media/kiss/illustration/motion/ep17_black_van_glasses/mask.webp",
+          "maskUrl": "./media/kiss/illustration/motion/ep17_black_van_glasses/mask.webp?v=1222",
           "movUrl": "./media/kiss/illustration/motion/ep17_black_van_glasses/mov.webp",
           "coverUrl": "./media/kiss/illustration/motion/ep17_black_van_glasses/cover_alpha.webp"
         },
@@ -1288,7 +1288,7 @@
           "name": "ep22_stele_inspector_glint",
           "imageUrl": "./media/data/ide-kiss-her-get-eaten-33ac38835a6f/68f07229-a627-4e22-8b99-b734c82e742f/illustration/ep22_stele_inspector_glint.webp",
           "sceneUrl": "./media/kiss/illustration/motion/ep22_stele_inspector_glint/scene.json",
-          "maskUrl": "./media/kiss/illustration/motion/ep22_stele_inspector_glint/mask.webp",
+          "maskUrl": "./media/kiss/illustration/motion/ep22_stele_inspector_glint/mask.webp?v=1222",
           "movUrl": "./media/kiss/illustration/motion/ep22_stele_inspector_glint/mov.webp",
           "coverUrl": "./media/kiss/illustration/motion/ep22_stele_inspector_glint/cover_alpha.webp"
         },
