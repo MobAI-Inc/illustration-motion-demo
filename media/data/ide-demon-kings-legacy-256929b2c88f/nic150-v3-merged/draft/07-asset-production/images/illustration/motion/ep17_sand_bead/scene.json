@@ -48,7 +48,7 @@
     ]
   },
   "layers": {
-    "overlay": true
+    "overlay": false
   },
   "flow": {
     "movement": 1,
@@ -60,14 +60,26 @@
       "displace": {
         "r": {
           "direction": [
-            2.1,
-            0.62
+            3.9,
+            0.9
           ],
-          "amplitude": 2.18961183774659,
-          "period": 4.45,
+          "amplitude": 4.0,
+          "period": 3.25,
+          "wave": [
+            0.008,
+            0.019
+          ]
+        },
+        "g": {
+          "direction": [
+            3.3,
+            0.6
+          ],
+          "amplitude": 3.35,
+          "period": 3.55,
           "wave": [
             0.006,
-            0.014
+            0.015
           ]
         }
       },

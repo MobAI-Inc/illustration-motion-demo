@@ -7,7 +7,7 @@
   ],
   "duration": 8,
   "layers": {
-    "overlay": true
+    "overlay": false
   },
   "camera": {
     "initial": {
@@ -46,25 +46,37 @@
       "displace": {
         "r": {
           "direction": [
-            1.4,
-            -0.2
+            3.8,
+            0.5
           ],
-          "amplitude": 1.4142135623730951,
-          "period": 6.2,
+          "amplitude": 3.83,
+          "period": 3.35,
           "wave": [
-            0,
-            0.018
+            0.008,
+            0.02
+          ]
+        },
+        "g": {
+          "direction": [
+            3.1,
+            0.6
+          ],
+          "amplitude": 3.16,
+          "period": 3.55,
+          "wave": [
+            0.006,
+            0.016
           ]
         }
       },
       "advect": {
-        "g": {
+        "b": {
           "direction": [
-            2,
-            -14
+            0.5,
+            -9.0
           ],
-          "amplitude": 14.14,
-          "period": 2.25
+          "amplitude": 9.01,
+          "period": 2.5
         }
       }
     }

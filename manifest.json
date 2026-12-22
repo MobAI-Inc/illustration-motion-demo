@@ -4609,10 +4609,9 @@
           "type": "illustration",
           "name": "ep17_sand_bead",
           "imageUrl": "./media/data/ide-demon-kings-legacy-256929b2c88f/nic150-v3-merged/illustration/ep17_sand_bead.webp",
-          "sceneUrl": "./media/data/ide-demon-kings-legacy-256929b2c88f/nic150-v3-merged/draft/07-asset-production/images/illustration/motion/ep17_sand_bead/scene.json",
-          "maskUrl": "./media/data/ide-demon-kings-legacy-256929b2c88f/nic150-v3-merged/draft/07-asset-production/images/illustration/motion/ep17_sand_bead/mask.png",
-          "movUrl": "./media/data/ide-demon-kings-legacy-256929b2c88f/nic150-v3-merged/draft/07-asset-production/images/illustration/motion/ep17_sand_bead/mov.png",
-          "coverUrl": "./media/data/ide-demon-kings-legacy-256929b2c88f/nic150-v3-merged/draft/07-asset-production/images/illustration/motion/ep17_sand_bead/cover_alpha.png"
+          "sceneUrl": "./media/data/ide-demon-kings-legacy-256929b2c88f/nic150-v3-merged/draft/07-asset-production/images/illustration/motion/ep17_sand_bead/scene.json?v=1222hold",
+          "maskUrl": "./media/data/ide-demon-kings-legacy-256929b2c88f/nic150-v3-merged/draft/07-asset-production/images/illustration/motion/ep17_sand_bead/mask.png?v=1222hold",
+          "movUrl": "./media/data/ide-demon-kings-legacy-256929b2c88f/nic150-v3-merged/draft/07-asset-production/images/illustration/motion/ep17_sand_bead/mov.png?v=1222hold"
         },
         {
           "id": "ide-demon-kings-legacy-256929b2c88f::ill::ep17_scale_wrist",
@@ -7854,10 +7853,9 @@
           "type": "illustration",
           "name": "ep14_bedside_congee",
           "imageUrl": "./media/data/ide-despicable-lover-65cfce41b8d4/2c8514f2-e617-469a-b09f-b7232f13beae/illustration/ep14_bedside_congee.webp",
-          "sceneUrl": "./media/data/ide-despicable-lover-65cfce41b8d4/2c8514f2-e617-469a-b09f-b7232f13beae/draft/07-asset-production/images/illustration/motion/ep14_bedside_congee/scene.json",
-          "maskUrl": "./media/data/ide-despicable-lover-65cfce41b8d4/2c8514f2-e617-469a-b09f-b7232f13beae/draft/07-asset-production/images/illustration/motion/ep14_bedside_congee/mask.png",
-          "movUrl": "./media/data/ide-despicable-lover-65cfce41b8d4/2c8514f2-e617-469a-b09f-b7232f13beae/draft/07-asset-production/images/illustration/motion/ep14_bedside_congee/mov.png",
-          "coverUrl": "./media/data/ide-despicable-lover-65cfce41b8d4/2c8514f2-e617-469a-b09f-b7232f13beae/draft/07-asset-production/images/illustration/motion/ep14_bedside_congee/cover_alpha.png"
+          "sceneUrl": "./media/data/ide-despicable-lover-65cfce41b8d4/2c8514f2-e617-469a-b09f-b7232f13beae/draft/07-asset-production/images/illustration/motion/ep14_bedside_congee/scene.json?v=1222hold",
+          "maskUrl": "./media/data/ide-despicable-lover-65cfce41b8d4/2c8514f2-e617-469a-b09f-b7232f13beae/draft/07-asset-production/images/illustration/motion/ep14_bedside_congee/mask.png?v=1222hold",
+          "movUrl": "./media/data/ide-despicable-lover-65cfce41b8d4/2c8514f2-e617-469a-b09f-b7232f13beae/draft/07-asset-production/images/illustration/motion/ep14_bedside_congee/mov.png?v=1222hold"
         },
         {
           "id": "ide-despicable-lover-65cfce41b8d4::ill::ep14_car_red_notes",
@@ -10989,10 +10987,10 @@
           "type": "illustration",
           "name": "ep05_dream_scarf_overlap",
           "imageUrl": "./media/data/dead-company-walking/f0ef25c6-addb-4b88-9c95-a57654d71ebf/illustration/ep05_dream_scarf_overlap.webp",
-          "sceneUrl": "./media/data/dead-company-walking/f0ef25c6-addb-4b88-9c95-a57654d71ebf/draft/07-asset-production/images/illustration/motion/ep05_dream_scarf_overlap/scene.json",
-          "maskUrl": "./media/data/dead-company-walking/f0ef25c6-addb-4b88-9c95-a57654d71ebf/draft/07-asset-production/images/illustration/motion/ep05_dream_scarf_overlap/mask.png",
-          "movUrl": "./media/data/dead-company-walking/f0ef25c6-addb-4b88-9c95-a57654d71ebf/draft/07-asset-production/images/illustration/motion/ep05_dream_scarf_overlap/mov.png",
-          "coverUrl": "./media/data/dead-company-walking/f0ef25c6-addb-4b88-9c95-a57654d71ebf/draft/07-asset-production/images/illustration/motion/ep05_dream_scarf_overlap/cover_alpha.png"
+          "sceneUrl": "./media/data/dead-company-walking/f0ef25c6-addb-4b88-9c95-a57654d71ebf/draft/07-asset-production/images/illustration/motion/ep05_dream_scarf_overlap/scene.json?v=1222hold",
+          "maskUrl": "./media/data/dead-company-walking/f0ef25c6-addb-4b88-9c95-a57654d71ebf/draft/07-asset-production/images/illustration/motion/ep05_dream_scarf_overlap/mask.png?v=1222hold",
+          "movUrl": "./media/data/dead-company-walking/f0ef25c6-addb-4b88-9c95-a57654d71ebf/draft/07-asset-production/images/illustration/motion/ep05_dream_scarf_overlap/mov.png?v=1222hold",
+          "coverUrl": "./media/data/dead-company-walking/f0ef25c6-addb-4b88-9c95-a57654d71ebf/draft/07-asset-production/images/illustration/motion/ep05_dream_scarf_overlap/cover_alpha.png?v=1222hold"
         },
         {
           "id": "dead-company-walking::ill::ep05_helipad_jammer_handover",
